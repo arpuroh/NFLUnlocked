@@ -2441,5 +2441,231 @@ WEEK11 = {
     ),
 }
 
+WEEK12 = {
+    "headline": "Maclane Scored 181.76. Jon Benched Bijan And Scored 58.36.",
+    "video": {
+        "src": "video/2026-wk12.mp4",
+        "poster": "video/2026-wk12.jpg",
+        "seconds": 70,
+        "title": "Week 12, narrated",
+        "blurb": "The season high and the season low on the same Sunday, a median split by twenty cents both "
+                 "ways, Darrius taking our advice, and all fourteen teams. Sound on. "
+                 "Music: Funk Game Loop by Kevin MacLeod (incompetech.com), CC BY 4.0.",
+    },
+    "kicker": "(Highest score of 2026, lowest score of 2026, one week apart on the calendar and zero weeks apart "
+              "in reality. The median was 131.22 and two teams missed it by twenty cents in opposite directions.)",
+    "tldr": [
+        ["🚀", "Maclane: 181.76, the season high. Five-game losing streak over. Won by 82.80."],
+        ["🪑", "Jon benched Bijan Robinson (27.3) and started two players projected for zero. 58.36, the season low."],
+        ["🪞", "Last week Darrius benched Kamara for 6.7. We said start Kamara. He did: 1.8. Metcalf scored 11.1 on the bench."],
+        ["🎯", "Median 131.22. Nathan cleared it by 0.20, Chris missed it by 0.20 with Shough on his bench again."],
+        ["👑", "Barrett: 22-2, 12-0 against the median. Clinched."],
+    ],
+    "lede": (
+        "Maclane had lost five straight. Then DeVonta Smith caught eleven balls for 200 yards and two "
+        "touchdowns, Jonathan Taylor went from 4.7 to 32.4, and the Commanders, a $0 waiver claim, "
+        "intercepted four passes: 23.12. 181.76, the highest score of the season, 2.48 clear of Barrett's "
+        "179.28 in Week 9. Tom, the high score last week, lost to him by 82.80, the second-biggest margin "
+        "of 2026. At the other end, Jon finally broke his perfect-lineup streak. He left Bijan Robinson "
+        "($69) on the bench, where he ran for 151 yards and scored 27.3, and started Juwan Johnson and "
+        "Colston Loveland, both projected by Yahoo for exactly zero. They scored 0 and -1. 58.36, the "
+        "lowest score of the season, beating his own 68.94 from Week 6. Efficiency 56.9 percent, the "
+        "worst of the year by eleven points. The median was 131.22. Nathan scored 131.42 and Chris "
+        "131.02. Chris benched Tyler Shough again, again Shough outscored Josh Allen (14.22 to 5.54), "
+        "and he has now missed the median two weeks running. Barrett is 22-2 and has still never lost to it."
+    ),
+
+    "games": {
+        8: "Five straight losses, and then the best score anybody has posted all year. DeVonta Smith, "
+           "13.37 projected, caught 11 for 200 yards and two touchdowns: 40.5. Jonathan Taylor ($62), 4.7 "
+           "last week, ran for 133 and two scores: 32.4. The Commanders, claimed for $0 on Wednesday, picked "
+           "off four passes and scored a touchdown: 23.12. Geno Smith, also $0, 13.52. KaVontae Turpin, "
+           "benched last week for 16.46, started this time: 16.36. Anthony Gould, added at 12:49 on "
+           "Sunday, 10.36. Carson Schwesinger 15.5 at IDP. He still left Tyler Allgeier's 16.1 on the "
+           "bench. 181.76, 2-0, 13-0 in all-play, up seven. Tom won by 75.56 last week and lost by 82.80 "
+           "this week. Patrick Mahomes, $3 and 24.96 last week, threw for 174 yards: 7.16. Breece Hall "
+           "($29) ran 23 yards: 2.3. Deebo Samuel 13.9 on the bench. Chris Godwin, added Sunday at 1:20, "
+           "6.4 on the bench. 98.96, 0-2, down four.",
+        4: "Jon's streak of perfect lineups ended at four, and it ended loudly. Bijan Robinson ($69) "
+           "scored zero on his bench last week and stayed there: 151 yards, a touchdown, 27.3. In his "
+           "place Jon started Juwan Johnson, who scored zero last week too, and Colston Loveland ($22), "
+           "both projected for zero. Johnson 0.0, Loveland -1.0 on a fumble. Bo Nix threw two "
+           "interceptions and lost a fumble: 3.46. Courtland Sutton 0.9. Chase McLaughlin kicked two "
+           "extra points: 2.0. 58.36, the season low, 56.9 percent, the worst lineup of the year. 4-20, "
+           "1-11 against the median, three straight losses. Nathan needed only to show up and nearly "
+           "didn't: 131.42, 0.20 over the median. He benched Malachi Fields ($1), 140 yards and a "
+           "touchdown, 24.0, and Devaughn Vele, added Wednesday morning, 11.2. The Cousins file, solved "
+           "twice: benched him again for 10.24, started Jayden Daniels for 8.1. Wrong this time. 18.54 "
+           "of regret, 2-0 anyway.",
+        9: "Rhamondre Stevenson, flex, 12.45 projected: three rushing touchdowns, a receiving touchdown, "
+           "109 yards, 41.0. Bucky Irving 29.7. Dak Prescott 26.54. Emmett Johnson started for the third "
+           "straight week, 17.6. Sam LaPorta 12.4. 169.92, the second-best score of the week, 97.0 "
+           "percent, 2-0, two straight. Up three to sixth. Will lost by 68.44. Ja'Marr Chase ($63), 20.41 "
+           "projected, caught one ball for 15 yards: 2.0, the worst start of the week against projection "
+           "for the second week running. Last week 5.6. Malik Washington started at flex projected for "
+           "zero, 2.3. Mack Hollins, his only add, picked up at noon on Sunday and started: 10.7. 101.48, 98.1 "
+           "percent. His bench held 7.84. There was nothing to start. 0-2, two straight, 3-9 head to head.",
+        1: "The Vikings ($2) intercepted three passes and returned one for a touchdown: 22.26. Chris "
+           "Rodriguez Jr. ran in three from flex: 21.8. D'Andre Swift 25.7, Caleb Williams 25.3. 153.70, "
+           "2-0, up two to third. And the one that got away: Michael Mayer, Andrew's $0 tight end who "
+           "scored 0.9 for him last week, got cut, picked up by Barrett on Sunday, started, 15.8. Andrew "
+           "started Harold Fannin at tight end: 7.9. Trevor Etienne, added Sunday at 7:46 pm, -0.74 on "
+           "the bench. 53 moves, tied for the most in the league. Nishil also has 53. He claimed J.J. "
+           "McCarthy for $0 and started him, 13.62, then added Sam Darnold at 9:28 Sunday morning and "
+           "benched him: 18.04. Justice Hill, who scored 15.6 when Nishil started him, scored 13.5 on his "
+           "bench. Chase Brown 3.5, DJ Moore 2.5. 19.32 of regret. 111.84, 0-2, two straight, 7-17.",
+        2: "Barrett cut Cam Ward, his $1 bye-week quarterback, and somebody else started him for 24.42. "
+           "Barrett's own quarterback, Jordan Love, threw two picks: 10.62. It did not matter. Chuba "
+           "Hubbard ran for 198 yards and three touchdowns: 44.0, 29.17 over projection, the best start "
+           "of the week against projection. Michael Mayer, Andrew's discard, 15.8 at tight end. Spencer "
+           "Shrader 16.1, Amon-Ra St. Brown 19.1, the Patriots (free, Thursday) 14.12. The one miss: "
+           "$15 on Brandon Aiyuk, not active, benched, 0.0, and $6 on Jack Bech, benched, 0.8. $21 for 0.8 "
+           "points. 151.54, 2-0, 22-2, 12-0 against the median, clinched. Abhishek played a 98.9 percent "
+           "lineup and lost by 36.14. Saquon Barkley ($52) ran seven yards: 0.7. Isaiah Likely 3.5 at "
+           "tight end. Ka'imi Fairbairn kicked 171 yards of field goals, 19.1, the only reason this was "
+           "close. Three adds, Kyle Pitts 3.4 and Brian Thomas Jr. 1.2 on the bench, David Bailey 7.5. "
+           "His best possible lineup was 116.70. 0-2, down three.",
+        10: "Same file, third week. Chris started Josh Allen: 81 passing yards, two interceptions, 5.54. "
+            "Tyler Shough scored 14.22 on his bench. Last week it was 14.16 to 15.28. Jahmyr Gibbs ran "
+            "for 205 yards and three touchdowns: 48.7, the best start of Week 12. The Giants ($2) "
+            "returned one for a score, 13.94. 131.02, 0.20 under the median, 1-1. Two straight weeks "
+            "sunk by it after missing it once in ten. Darrius lost by 12.80 and it is partly our fault. "
+            "Last week he started DK Metcalf over Alvin Kamara and Metcalf scored 0.7. We told him, in "
+            "writing, to start Kamara. He started Kamara: 1.8. Metcalf scored 11.1 on the bench. Pat "
+            "Freiermuth started at the other flex: 0.6. C.J. Stroud ($1) 24.54, Jaxon Smith-Njigba "
+            "24.3. 118.22, 0-2, two straight. 96-60 in all-play, third in the league. 5-7 head to head.",
+        11: "The Greg Bowl. Greg (Miley) has started Jared Goff over Bryce Young three weeks running and "
+            "was right twice. Not this time: Goff 16.82, Young 20.16 on the bench. Nick Bolton 13.0 on "
+            "the bench too. 54.16 of bench points, 13.74 of regret, and still enough: Javonte Williams "
+            "32.8, Rome Odunze 23.7, the 49ers sacked somebody nine times, 17.52. 152.74, 2-0, three "
+            "straight, $90 of FAAB untouched. Greg (IR) lost by 8.80 with 29.00 points of regret, the "
+            "second most in the league. Last week he benched Jalen Coker for 6.7. This week he benched "
+            "him for 27.2, and Kyle Monangai for 15.4, and started Jordyn Tyson for 5.3. Cam Ward, "
+            "Barrett's leftover, added Sunday at 9:01, 24.42. Blake Corum 29.5. 143.94, 1-1, saved by "
+            "the median. Both Gregs: real record 11-13, best-lineup record 18-6. Seven wins each left "
+            "on the bench, tied for the most in the league.",
+    },
+
+    "sections": {
+        "awards": "Fourteen teams, fourteen awards. Somebody had to get the 58.36 one.",
+        "power": "Season to date. Best lineup is your record if you had started your best possible lineup "
+                 "every week. The tax is the wins you left on your own bench.",
+        "median": "Week 12's line was 131.22, the third-highest of the season. Nathan cleared it by 0.20 "
+                  "and Chris missed it by 0.20. Greg (IR) lost his game and got a win here. Six swept, six "
+                  "got swept. Right of the line is a win.",
+        "standings": "Week 12 scoring, both results, and how much of your own roster you managed to start. "
+                     "Efficiency is what you scored over what your best legal lineup would have scored. "
+                     "Nobody was perfect. Jon was 56.9 percent.",
+        "bench": "194.66 points of lineup regret, up from 82.56. Jon leads with 44.14, most of it Bijan.",
+        "faab": "Every dollar of Week 12, audited. $38 on 30 adds. The biggest bid, $15 on Brandon Aiyuk, "
+                "bought a bench zero. The $0 Commanders scored 23.12.",
+        "money": "Auction dollars against everything each player has scored so far, started or not. "
+                 "C.J. Stroud: $1, 233.48 points. A.J. Brown: $45, 18.3.",
+        "studs": "The best and worst starts of Week 12 against what Yahoo expected. Chuba Hubbard beat "
+                 "his projection by 29.17. Ja'Marr Chase missed his by 18.41.",
+        "games": "The long version, closest game first.",
+    },
+
+    "blurbs": {
+        2: "22-2, 12-0 against the median, clinched. Cut Cam Ward, signed Andrew's tight end. Fine.",
+        10: "Shough over Allen on the bench, third week running. Sunk by the median twice in a row.",
+        1: "Vikings ($2) 22.26, three Rodriguez touchdowns. Cut Michael Mayer, who scored 15.8 for Barrett. Up two.",
+        6: "Took our advice. Started Kamara: 1.8. Metcalf 11.1 on the bench. Sorry. 0-2.",
+        8: "181.76, the season high. DeVonta 40.5, $0 Commanders 23.12. Streak over. Up seven.",
+        9: "Rhamondre 41.0 at flex. 169.92, 2-0, two straight. Up three.",
+        4: "Benched Malachi Fields for 24.0 and Cousins for 10.24. Cleared the median by 0.20. 2-0.",
+        5: "Won by 75.56, then lost by 82.80. Mahomes 7.16. Down four.",
+        14: "Benched Coker again, this time for 27.2. 29.00 of regret. Saved by the median.",
+        11: "Wrong about Goff for once. Won the Greg Bowl anyway. $90, still untouched.",
+        12: "98.9 percent and lost by 36.14. Saquon ($52) 0.7. The lineup was right. The roster was the problem.",
+        3: "Chase ($63) 2.0, worst start of the week, again. Bench held 7.84. Nothing to fix.",
+        7: "Added Darnold Sunday, benched him for 18.04. Justice Hill 13.5 on the bench. 7-17.",
+        13: "Benched Bijan for 27.3, started two zeros. 58.36, the season low. 56.9 percent.",
+    },
+
+    "awards": [
+        {"title": "Projected Zero, Delivered", "emoji": "🪑",
+         "winner": "Fwamming Gwaggon",
+         "line": "Benched Bijan Robinson ($69): 27.3. Started Juwan Johnson and Colston Loveland, both "
+                 "projected for zero: 0.0 and -1.0. 58.36, the season low."},
+        {"title": "Two Hundred Yards Of Therapy", "emoji": "🚀",
+         "winner": "Mac Daddy",
+         "line": "Five straight losses, then 181.76, the highest score of 2026. DeVonta Smith 40.5. $0 "
+                 "Commanders 23.12."},
+        {"title": "We Said Start Kamara", "emoji": "🪞",
+         "winner": "Bend The Knee 🐲🔥",
+         "line": "Last week Kamara scored 6.7 on the bench. This week he started: 1.8. Metcalf, benched, "
+                 "11.1. Our fault. 0-2."},
+        {"title": "Shough, Again", "emoji": "🔂",
+         "winner": "Leo the Cleo",
+         "line": "Allen started: 81 yards, two picks, 5.54. Shough benched: 14.22. Missed the median by "
+                 "0.20. Gibbs scored 48.7 for nothing."},
+        {"title": "Clinched, With Spare Parts", "emoji": "🔒",
+         "winner": "A dad",
+         "line": "22-2. Hubbard 44.0. Andrew's discarded tight end 15.8. $21 on two bench players who "
+                 "scored 0.8. Still clinched."},
+        {"title": "Donor Of The Week", "emoji": "🎁",
+         "winner": "Hail Mary",
+         "line": "Cut Michael Mayer after 0.9. Barrett started him for 15.8. Won by 41.86 anyway behind "
+                 "a $2 defense: 22.26."},
+        {"title": "Twenty Cents Of Margin", "emoji": "🎯",
+         "winner": "Kim Jong Nate",
+         "line": "131.42 against a 131.22 line with Malachi Fields (24.0) and Kirk Cousins (10.24) on "
+                 "the bench. 2-0, $0 FAAB."},
+        {"title": "The Flex Of God", "emoji": "🙌",
+         "winner": "Whole Milk 🥛",
+         "line": "Rhamondre Stevenson, projected 12.45, scored four touchdowns: 41.0. 169.92, two straight "
+                 "2-0 weeks."},
+        {"title": "Boom, Then Bust", "emoji": "🎢",
+         "winner": "The Asshouse Always Wins",
+         "line": "Won by 75.56 last week. Lost by 82.80 this week. Mahomes 7.16, Breece Hall 2.3."},
+        {"title": "Benched The Winner, Twice", "emoji": "🔄",
+         "winner": "The Injured Reserved",
+         "line": "Jalen Coker on the bench: 6.7 last week, 27.2 this week. Lost the Greg Bowl by 8.80 "
+                 "with 29.00 of regret."},
+        {"title": "The Untouchable Ninety", "emoji": "🏦",
+         "winner": "Miley 💨LEO 5K Speedo Fan Club",
+         "line": "$90 of FAAB, still. Benched Bryce Young for 20.16. Won the Greg Bowl by 8.80 anyway."},
+        {"title": "Perfect Lineup, Wrong Players", "emoji": "📐",
+         "winner": "ShakeNBake",
+         "line": "98.9 percent efficient. Best possible lineup: 116.70. Lost by 36.14. Saquon ($52) 0.7."},
+        {"title": "Sixty-Three Dollars, Two Points", "emoji": "🧾",
+         "winner": "Good Will Hunting",
+         "line": "Ja'Marr Chase: one catch, 15 yards, 2.0. Worst start of the week against projection, "
+                 "two weeks running."},
+        {"title": "Sunday Pickup, Sunday Bench", "emoji": "🛒",
+         "winner": "FreeGucci",
+         "line": "Added Sam Darnold at 9:28 Sunday. Benched him: 18.04. Started the $0 McCarthy: 13.62. "
+                 "Lost by 41.86."},
+    ],
+
+    # Unlocked & Loaded (newsletter.html, archived off the nav). The Rivalry Index reads `next`.
+    "newsletter": {
+        "intro": "Maclane set the season high, Jon set the season low, and Darrius took our lineup advice. "
+                 "We apologise to one of them. Find your team below; everyone got one.",
+        "next": [
+            [12, 10, "Abhishek played a 98.9 percent lineup and lost by 36. Chris keeps benching the "
+                     "quarterback who outscores Josh Allen. One of these habits will win."],
+            [1, 14, "Andrew has 53 moves. Greg (IR) has benched Jalen Coker for 33.9 points over two "
+                    "weeks. Start the receiver, Greg."],
+            [2, 13, "22-2 against 4-20. Barrett has never lost to the median. Jon has beaten it once."],
+            [3, 6, "Will's Chase has scored 7.6 in two weeks. Darrius has asked us to stop giving advice. "
+                   "Granted."],
+            [4, 8, "Nathan cleared the median by twenty cents. Maclane cleared it by fifty points. Nathan "
+                   "has $0 to fix that."],
+            [5, 11, "Tom went from +75.56 to -82.80 in seven days. Greg (Miley) has $90 and the patience "
+                    "of a man who will never spend it."],
+            [7, 9, "Nishil benches the quarterback he just added. Anuj has scored 313.98 in two weeks. "
+                   "Nishil, start the Sunday pickup this time."],
+        ],
+    },
+
+    "waiver_note": (
+        "Week 13 waivers process Tuesday night. Greg (Miley) still has $90, Chris $84, Andrew $65, "
+        "Darrius $64, Nishil $40. Nathan has $0. The trade deadline moved to Dec 5. "
+        "None of this is advice. Ask Darrius."
+    ),
+}
+
 NOTES = {1: WEEK1, 2: WEEK2, 3: WEEK3, 4: WEEK4, 5: WEEK5, 6: WEEK6, 7: WEEK7, 8: WEEK8, 9: WEEK9,
-         10: WEEK10, 11: WEEK11}
+         10: WEEK10, 11: WEEK11, 12: WEEK12}
