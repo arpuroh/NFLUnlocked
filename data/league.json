@@ -13,7 +13,7 @@
   "uses_faab": true,
   "faab_budget": 100,
   "demo": false,
-  "last_updated": "2026-12-01T22:09:43.711444+00:00"
+  "last_updated": "2026-12-02T08:23:06.406726+00:00"
  },
  "teams": [
   {
@@ -353,8 +353,8 @@
    "luck_index": 0.583,
    "recent_form": 0.0,
    "rank": 4,
-   "prev_rank": 5,
-   "movement": 1
+   "prev_rank": 4,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.5",
@@ -364,8 +364,8 @@
    "luck_index": 0.583,
    "recent_form": 0.0,
    "rank": 5,
-   "prev_rank": 4,
-   "movement": -1
+   "prev_rank": 5,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.4",
@@ -397,8 +397,8 @@
    "luck_index": 0.458,
    "recent_form": 0.0,
    "rank": 8,
-   "prev_rank": 11,
-   "movement": 3
+   "prev_rank": 8,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.11",
@@ -408,8 +408,8 @@
    "luck_index": 0.458,
    "recent_form": 0.0,
    "rank": 9,
-   "prev_rank": 10,
-   "movement": 1
+   "prev_rank": 9,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.9",
@@ -419,8 +419,8 @@
    "luck_index": 0.417,
    "recent_form": 0.0,
    "rank": 10,
-   "prev_rank": 12,
-   "movement": 2
+   "prev_rank": 10,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.12",
@@ -430,8 +430,8 @@
    "luck_index": 0.417,
    "recent_form": 0.0,
    "rank": 11,
-   "prev_rank": 8,
-   "movement": -3
+   "prev_rank": 11,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.3",
@@ -441,8 +441,8 @@
    "luck_index": 0.333,
    "recent_form": 0.0,
    "rank": 12,
-   "prev_rank": 9,
-   "movement": -3
+   "prev_rank": 12,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.7",
@@ -558,48 +558,7 @@
   ],
   "closing": "Connect the Yahoo league and the Executioner starts publishing for real. Until then, these demo managers take the bullets meant for you."
  },
- "feed": [
-  {
-   "id": "rank-scrape.l.675504.t.8-8",
-   "kind": "rankings",
-   "title": "Mac Daddy jumps 3 spots to #8",
-   "body": "All-play 0-0 and a luck index of +0.458. The model likes them more than the standings do.",
-   "timestamp": 1796162983,
-   "team_key": "scrape.l.675504.t.8",
-   "reactions": {},
-   "reacted_by": 0
-  },
-  {
-   "id": "rank-scrape.l.675504.t.9-10",
-   "kind": "rankings",
-   "title": "Whole Milk \ud83e\udd5b jumps 2 spots to #10",
-   "body": "All-play 0-0 and a luck index of +0.417. The model likes them more than the standings do.",
-   "timestamp": 1796162983,
-   "team_key": "scrape.l.675504.t.9",
-   "reactions": {},
-   "reacted_by": 0
-  },
-  {
-   "id": "rank-scrape.l.675504.t.12-11",
-   "kind": "rankings",
-   "title": "ShakeNBake drops 3 spots to #11",
-   "body": "All-play 0-0 and a luck index of +0.417. The model trusts them less than the standings do.",
-   "timestamp": 1796162983,
-   "team_key": "scrape.l.675504.t.12",
-   "reactions": {},
-   "reacted_by": 0
-  },
-  {
-   "id": "rank-scrape.l.675504.t.3-12",
-   "kind": "rankings",
-   "title": "Good Will Hunting drops 3 spots to #12",
-   "body": "All-play 0-0 and a luck index of +0.333. The model trusts them less than the standings do.",
-   "timestamp": 1796162983,
-   "team_key": "scrape.l.675504.t.3",
-   "reactions": {},
-   "reacted_by": 0
-  }
- ],
+ "feed": [],
  "most_clowned": [],
  "history": {
   "established": 2016,
