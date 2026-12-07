@@ -13,7 +13,7 @@
   "uses_faab": true,
   "faab_budget": 100,
   "demo": false,
-  "last_updated": "2026-12-06T18:58:35.881534+00:00"
+  "last_updated": "2026-12-07T02:11:42.955674+00:00"
  },
  "teams": [
   {
@@ -64,7 +64,7 @@
    "name": "Hail Mary",
    "manager": "",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/25205944781_f55b83a6fa.jpg",
-   "moves": 59,
+   "moves": 61,
    "trades": 0,
    "faab_balance": 54,
    "clinched_playoffs": false,
@@ -274,7 +274,7 @@
    "name": "FreeGucci",
    "manager": "",
    "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/3e2185d5692aabbcb23e288139db28c90871d64e1046faac8f407f3bdcef814f.jpg",
-   "moves": 55,
+   "moves": 56,
    "trades": 0,
    "faab_balance": 40,
    "clinched_playoffs": false,
