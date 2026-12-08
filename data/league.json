@@ -13,7 +13,7 @@
   "uses_faab": true,
   "faab_budget": 100,
   "demo": false,
-  "last_updated": "2026-12-08T15:06:36.982065+00:00"
+  "last_updated": "2026-12-08T22:09:59.625261+00:00"
  },
  "teams": [
   {
@@ -342,8 +342,8 @@
    "luck_index": 0.577,
    "recent_form": 0.0,
    "rank": 3,
-   "prev_rank": 4,
-   "movement": 1
+   "prev_rank": 3,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.6",
@@ -353,8 +353,8 @@
    "luck_index": 0.462,
    "recent_form": 0.0,
    "rank": 4,
-   "prev_rank": 3,
-   "movement": -1
+   "prev_rank": 4,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.5",
@@ -386,8 +386,8 @@
    "luck_index": 0.5,
    "recent_form": 0.0,
    "rank": 7,
-   "prev_rank": 9,
-   "movement": 2
+   "prev_rank": 7,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.14",
@@ -397,8 +397,8 @@
    "luck_index": 0.423,
    "recent_form": 0.0,
    "rank": 8,
-   "prev_rank": 7,
-   "movement": -1
+   "prev_rank": 8,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.12",
@@ -408,8 +408,8 @@
    "luck_index": 0.462,
    "recent_form": 0.0,
    "rank": 9,
-   "prev_rank": 11,
-   "movement": 2
+   "prev_rank": 9,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.3",
@@ -419,8 +419,8 @@
    "luck_index": 0.385,
    "recent_form": 0.0,
    "rank": 10,
-   "prev_rank": 12,
-   "movement": 2
+   "prev_rank": 10,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.9",
@@ -430,8 +430,8 @@
    "luck_index": 0.423,
    "recent_form": 0.0,
    "rank": 11,
-   "prev_rank": 10,
-   "movement": -1
+   "prev_rank": 11,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.8",
@@ -441,8 +441,8 @@
    "luck_index": 0.423,
    "recent_form": 0.0,
    "rank": 12,
-   "prev_rank": 8,
-   "movement": -4
+   "prev_rank": 12,
+   "movement": 0
   },
   {
    "team_key": "scrape.l.675504.t.7",
@@ -558,48 +558,7 @@
   ],
   "closing": "Connect the Yahoo league and the Executioner starts publishing for real. Until then, these demo managers take the bullets meant for you."
  },
- "feed": [
-  {
-   "id": "rank-scrape.l.675504.t.11-7",
-   "kind": "rankings",
-   "title": "Miley \ud83d\udca8LEO 5K Speedo Fan Club jumps 2 spots to #7",
-   "body": "All-play 0-0 and a luck index of +0.500. The model likes them more than the standings do.",
-   "timestamp": 1796742396,
-   "team_key": "scrape.l.675504.t.11",
-   "reactions": {},
-   "reacted_by": 0
-  },
-  {
-   "id": "rank-scrape.l.675504.t.12-9",
-   "kind": "rankings",
-   "title": "ShakeNBake jumps 2 spots to #9",
-   "body": "All-play 0-0 and a luck index of +0.462. The model likes them more than the standings do.",
-   "timestamp": 1796742396,
-   "team_key": "scrape.l.675504.t.12",
-   "reactions": {},
-   "reacted_by": 0
-  },
-  {
-   "id": "rank-scrape.l.675504.t.3-10",
-   "kind": "rankings",
-   "title": "Good Will Hunting jumps 2 spots to #10",
-   "body": "All-play 0-0 and a luck index of +0.385. The model likes them more than the standings do.",
-   "timestamp": 1796742396,
-   "team_key": "scrape.l.675504.t.3",
-   "reactions": {},
-   "reacted_by": 0
-  },
-  {
-   "id": "rank-scrape.l.675504.t.8-12",
-   "kind": "rankings",
-   "title": "Mac Daddy drops 4 spots to #12",
-   "body": "All-play 0-0 and a luck index of +0.423. The model trusts them less than the standings do.",
-   "timestamp": 1796742396,
-   "team_key": "scrape.l.675504.t.8",
-   "reactions": {},
-   "reacted_by": 0
-  }
- ],
+ "feed": [],
  "most_clowned": [],
  "history": {
   "established": 2016,
