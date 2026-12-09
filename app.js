@@ -173,6 +173,15 @@ const NU = (() => {
     // bring the current page's tab into view
     const onTab = mt.querySelector("a.on");
     if (onTab && mt.scrollWidth > mt.clientWidth) mt.scrollLeft = onTab.offsetLeft - (mt.clientWidth - onTab.clientWidth) / 2;
+    // fade whichever edge has more tabs behind it, so a phone reader can tell the bar scrolls
+    const edges = () => {
+      const max = mt.scrollWidth - mt.clientWidth;
+      mt.classList.toggle("more-l", max > 1 && mt.scrollLeft > 4);
+      mt.classList.toggle("more-r", max > 1 && mt.scrollLeft < max - 4);
+    };
+    edges();
+    mt.addEventListener("scroll", edges, { passive: true });
+    window.addEventListener("resize", edges);
 
     if (meta.demo) {
       const bar = document.createElement("div");
