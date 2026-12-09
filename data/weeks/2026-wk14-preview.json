@@ -1,0 +1,2150 @@
+{
+ "season": 2026,
+ "week": 14,
+ "source": "Yahoo matchup pages, scraped 2026-12-09 ~02:20 UTC (Tuesday night, before waivers)",
+ "projected_median": 119.01,
+ "teams": {
+  "1": {
+   "team_id": "1",
+   "opp": "5",
+   "proj": 117.14,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Caleb Williams",
+     "nfl": "Chi",
+     "inj": "Q",
+     "proj": 20.37,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "D'Andre Swift",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 12.98,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Mike Washington Jr.",
+     "nfl": "LV",
+     "inj": "",
+     "proj": 5.62,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Luther Burden III",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 12.27,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Christian Watson",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 13.99,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Harold Fannin Jr.",
+     "nfl": "Cle",
+     "inj": "",
+     "proj": 8.4,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Dylan Sampson",
+     "nfl": "Cle",
+     "inj": "",
+     "proj": 7.52,
+     "pos": "RB"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Emanuel Wilson",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 6.03,
+     "pos": "RB"
+    },
+    {
+     "slot": "K",
+     "name": "Will Reichard",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 9.7,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Vikings",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 12.34,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Alex Singleton",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 7.92,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Chris Rodriguez Jr.",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 5.23,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Devin Singletary",
+     "nfl": "NYG",
+     "inj": "",
+     "proj": 5.03,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Myles Price",
+     "nfl": "Min",
+     "inj": "Q",
+     "proj": 5.37,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Ray Davis",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 2.73,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "TreVeyon Henderson",
+     "nfl": "NE",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "IR",
+     "name": "Antonio Williams",
+     "nfl": "Was",
+     "inj": "O",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "Jeremiyah Love",
+     "nfl": "Ari",
+     "inj": "IR-R",
+     "proj": 0.0,
+     "pos": "RB"
+    }
+   ]
+  },
+  "2": {
+   "team_id": "2",
+   "opp": "8",
+   "proj": 138.51,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Jordan Love",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 18.22,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Chuba Hubbard",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 18.37,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Kenneth Walker III",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 19.94,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Tre' Harris",
+     "nfl": "LAC",
+     "inj": "",
+     "proj": 6.44,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Matthew Golden",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 14.6,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "AJ Barner",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 5.33,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Amon-Ra St. Brown",
+     "nfl": "Det",
+     "inj": "",
+     "proj": 18.06,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Ladd McConkey",
+     "nfl": "LAC",
+     "inj": "",
+     "proj": 11.42,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Eddy Pineiro",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 9.45,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Packers",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 9.88,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Sonny Styles",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 6.8,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Brock Bowers",
+     "nfl": "LV",
+     "inj": "Q",
+     "proj": 14.78,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Braelon Allen",
+     "nfl": "NYJ",
+     "inj": "",
+     "proj": 8.3,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Brandon Aiyuk",
+     "nfl": "Was",
+     "inj": "NA",
+     "proj": 3.4,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Jerry Jeudy",
+     "nfl": "Cle",
+     "inj": "",
+     "proj": 3.77,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "BN",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "BN",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "IR",
+     "name": "Brian Robinson Jr.",
+     "nfl": "Atl",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "IR",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    }
+   ]
+  },
+  "3": {
+   "team_id": "3",
+   "opp": "7",
+   "proj": 123.4,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Joe Burrow",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 19.74,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Christian McCaffrey",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 16.82,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Aaron Jones Sr.",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 9.05,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Ja'Marr Chase",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 14.7,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Josh Downs",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 8.35,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Dalton Kincaid",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 7.48,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Denzel Boston",
+     "nfl": "Cle",
+     "inj": "",
+     "proj": 8.53,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Mack Hollins",
+     "nfl": "NE",
+     "inj": "",
+     "proj": 7.05,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Cairo Santos",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 10.42,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Bears",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 13.85,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Evan Williams",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 7.41,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Kaelon Black",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 4.2,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Gunnar Helm",
+     "nfl": "Ten",
+     "inj": "",
+     "proj": 5.36,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Keaton Mitchell",
+     "nfl": "LAC",
+     "inj": "",
+     "proj": 6.55,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "BN",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "IR",
+     "name": "Malik Washington",
+     "nfl": "Mia",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    }
+   ]
+  },
+  "4": {
+   "team_id": "4",
+   "opp": "11",
+   "proj": 102.78,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Jayden Daniels",
+     "nfl": "Was",
+     "inj": "Q",
+     "proj": 18.89,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Ollie Gordon II",
+     "nfl": "Mia",
+     "inj": "Q",
+     "proj": 10.49,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Jacory Croskey-Merritt",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 10.1,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "CeeDee Lamb",
+     "nfl": "Dal",
+     "inj": "Q",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Justin Jefferson",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 15.74,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Tyler Warren",
+     "nfl": "Ind",
+     "inj": "",
+     "proj": 8.74,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Emeka Egbuka",
+     "nfl": "TB",
+     "inj": "",
+     "proj": 8.23,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Quinshon Judkins",
+     "nfl": "Cle",
+     "inj": "",
+     "proj": 11.37,
+     "pos": "RB"
+    },
+    {
+     "slot": "K",
+     "name": "Brandon Aubrey",
+     "nfl": "Dal",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Broncos",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 11.52,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Fred Warner",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 7.7,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Colby Parkinson",
+     "nfl": "LAR",
+     "inj": "",
+     "proj": 5.39,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Ashton Dulin",
+     "nfl": "Ind",
+     "inj": "",
+     "proj": 5.54,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Malachi Fields",
+     "nfl": "NYG",
+     "inj": "",
+     "proj": 6.29,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Kirk Cousins",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 16.55,
+     "pos": "QB"
+    },
+    {
+     "slot": "BN",
+     "name": "Devaughn Vele",
+     "nfl": "NO",
+     "inj": "",
+     "proj": 7.48,
+     "pos": "WR"
+    }
+   ]
+  },
+  "5": {
+   "team_id": "5",
+   "opp": "1",
+   "proj": 120.87,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Patrick Mahomes",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 19.53,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Derrick Henry",
+     "nfl": "Bal",
+     "inj": "",
+     "proj": 14.31,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Breece Hall",
+     "nfl": "NYJ",
+     "inj": "",
+     "proj": 11.38,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Chris Olave",
+     "nfl": "NO",
+     "inj": "",
+     "proj": 11.59,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Drake London",
+     "nfl": "Atl",
+     "inj": "",
+     "proj": 10.63,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Brenton Strange",
+     "nfl": "Jax",
+     "inj": "Q",
+     "proj": 7.16,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "KC Concepcion Jr.",
+     "nfl": "Cle",
+     "inj": "",
+     "proj": 10.54,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Khalil Shakir",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 8.36,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Evan McPherson",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 9.04,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Eagles",
+     "nfl": "Phi",
+     "inj": "",
+     "proj": 11.06,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Ernest Jones IV",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 7.27,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Will Shipley",
+     "nfl": "Phi",
+     "inj": "",
+     "proj": 6.61,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Samaje Perine",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 7.88,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Konata Mumpfield",
+     "nfl": "LAR",
+     "inj": "",
+     "proj": 9.12,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Deebo Samuel Sr.",
+     "nfl": "SF",
+     "inj": "Q",
+     "proj": 8.96,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Texans",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 9.6,
+     "pos": "DEF"
+    },
+    {
+     "slot": "IR",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "IR",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    }
+   ]
+  },
+  "6": {
+   "team_id": "6",
+   "opp": "12",
+   "proj": 121.25,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "C.J. Stroud",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 18.99,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "James Cook III",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 15.06,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Ameer Abdullah",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 6.14,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Stefon Diggs",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 10.67,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Jaxon Smith-Njigba",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 19.44,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Travis Kelce",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 9.91,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "DK Metcalf",
+     "nfl": "Pit",
+     "inj": "",
+     "proj": 8.06,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "RJ Harvey",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 7.79,
+     "pos": "RB"
+    },
+    {
+     "slot": "K",
+     "name": "Drew Stevens",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 8.52,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Bills",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 10.03,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Anthony Hill Jr.",
+     "nfl": "Ten",
+     "inj": "",
+     "proj": 6.64,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Pat Freiermuth",
+     "nfl": "Pit",
+     "inj": "",
+     "proj": 6.11,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Alvin Kamara",
+     "nfl": "NO",
+     "inj": "",
+     "proj": 3.34,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Keenan Allen",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 5.79,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Tyreek Hill",
+     "nfl": "Mia",
+     "inj": "NA",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Jonathon Brooks",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 5.01,
+     "pos": "RB"
+    },
+    {
+     "slot": "IR",
+     "name": "Parker Washington",
+     "nfl": "Jax",
+     "inj": "Q",
+     "proj": 12.21,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "Michael Wilson",
+     "nfl": "Ari",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "WR"
+    }
+   ]
+  },
+  "7": {
+   "team_id": "7",
+   "opp": "3",
+   "proj": 100.71,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Sam Darnold",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 15.35,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Jordan Mason",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 8.98,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Zach Charbonnet",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 14.24,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "DJ Moore",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 10.38,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Caleb Douglas",
+     "nfl": "Mia",
+     "inj": "",
+     "proj": 9.14,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "T.J. Hockenson",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 9.23,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "George Pickens",
+     "nfl": "Dal",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Makai Lemon",
+     "nfl": "Phi",
+     "inj": "",
+     "proj": 6.77,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Cam Little",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 10.21,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Seahawks",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 12.0,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Jeremiah Trotter Jr.",
+     "nfl": "Phi",
+     "inj": "Q",
+     "proj": 4.41,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Chase Brown",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 9.68,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Justice Hill",
+     "nfl": "Bal",
+     "inj": "",
+     "proj": 6.29,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Woody Marks",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 8.74,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "J.K. Dobbins",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 1.82,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Michael Pittman Jr.",
+     "nfl": "Pit",
+     "inj": "",
+     "proj": 4.67,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "Omar Cooper Jr.",
+     "nfl": "NYJ",
+     "inj": "Q",
+     "proj": 7.61,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "Drake Maye",
+     "nfl": "NE",
+     "inj": "O",
+     "proj": 0.0,
+     "pos": "QB"
+    }
+   ]
+  },
+  "8": {
+   "team_id": "8",
+   "opp": "2",
+   "proj": 93.54,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Joe Milton",
+     "nfl": "Phi",
+     "inj": "",
+     "proj": 16.84,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Jonathan Taylor",
+     "nfl": "Ind",
+     "inj": "",
+     "proj": 14.16,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "DeVonta Smith",
+     "nfl": "Phi",
+     "inj": "",
+     "proj": 13.96,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Anthony Gould",
+     "nfl": "Ind",
+     "inj": "",
+     "proj": 8.06,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "George Kittle",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 10.6,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Garrett Wilson",
+     "nfl": "NYJ",
+     "inj": "",
+     "proj": 10.95,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "K",
+     "name": "Cameron Dicker",
+     "nfl": "LAC",
+     "inj": "",
+     "proj": 8.6,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Lions",
+     "nfl": "Det",
+     "inj": "",
+     "proj": 10.37,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Rico Dowdle",
+     "nfl": "Pit",
+     "inj": "Q",
+     "proj": 6.95,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Simi Fehoko",
+     "nfl": "Ari",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Ryan Flournoy",
+     "nfl": "Dal",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Tyler Allgeier",
+     "nfl": "Ari",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Tee Higgins",
+     "nfl": "Cin",
+     "inj": "Q",
+     "proj": 12.16,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "KaVontae Turpin",
+     "nfl": "Dal",
+     "inj": "O",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Commanders",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 9.88,
+     "pos": "DEF"
+    },
+    {
+     "slot": "IR",
+     "name": "Kenny Gainwell",
+     "nfl": "TB",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "IR",
+     "name": "Lamar Jackson",
+     "nfl": "Bal",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "QB"
+    }
+   ]
+  },
+  "9": {
+   "team_id": "9",
+   "opp": "14",
+   "proj": 93.06,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Emmett Johnson",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 6.39,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Bucky Irving",
+     "nfl": "TB",
+     "inj": "",
+     "proj": 16.82,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Jameson Williams",
+     "nfl": "Det",
+     "inj": "",
+     "proj": 11.53,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Tre Tucker",
+     "nfl": "LV",
+     "inj": "",
+     "proj": 8.75,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Sam LaPorta",
+     "nfl": "Det",
+     "inj": "",
+     "proj": 10.04,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Rhamondre Stevenson",
+     "nfl": "NE",
+     "inj": "",
+     "proj": 13.93,
+     "pos": "RB"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Hunter Henry",
+     "nfl": "NE",
+     "inj": "",
+     "proj": 6.0,
+     "pos": "TE"
+    },
+    {
+     "slot": "K",
+     "name": "Jake Bates",
+     "nfl": "Det",
+     "inj": "",
+     "proj": 10.55,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Chiefs",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 9.05,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Caleb Downs",
+     "nfl": "Dal",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "DeMario Douglas",
+     "nfl": "NE",
+     "inj": "Q",
+     "proj": 6.51,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Dak Prescott",
+     "nfl": "Dal",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "QB"
+    },
+    {
+     "slot": "BN",
+     "name": "Quentin Johnston",
+     "nfl": "LAC",
+     "inj": "",
+     "proj": 5.93,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Mike Gesicki",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 5.09,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Corey Kiner",
+     "nfl": "NE",
+     "inj": "",
+     "proj": 4.21,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Rams",
+     "nfl": "LAR",
+     "inj": "",
+     "proj": 8.27,
+     "pos": "DEF"
+    },
+    {
+     "slot": "IR",
+     "name": "Davante Adams",
+     "nfl": "LAR",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "De'Von Achane",
+     "nfl": "Mia",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "RB"
+    }
+   ]
+  },
+  "10": {
+   "team_id": "10",
+   "opp": "13",
+   "proj": 128.25,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Josh Allen",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 20.41,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Jahmyr Gibbs",
+     "nfl": "Det",
+     "inj": "Q",
+     "proj": 24.77,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Kyren Williams",
+     "nfl": "LAR",
+     "inj": "Q",
+     "proj": 9.16,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Jakobi Meyers",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 8.85,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Malik Nabers",
+     "nfl": "NYG",
+     "inj": "",
+     "proj": 10.33,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Darren Waller",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 6.38,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Tony Pollard",
+     "nfl": "Ten",
+     "inj": "",
+     "proj": 15.33,
+     "pos": "RB"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Rashid Shaheed",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 8.25,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Wil Lutz",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 8.74,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Steelers",
+     "nfl": "Pit",
+     "inj": "",
+     "proj": 8.63,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Foyesade Oluokun",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 7.4,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Xavier Hutchinson",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 6.73,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Elic Ayomanor",
+     "nfl": "Ten",
+     "inj": "",
+     "proj": 6.36,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Cooper Kupp",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 4.91,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Marvin Mims Jr.",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 5.5,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Cade Otton",
+     "nfl": "TB",
+     "inj": "",
+     "proj": 5.3,
+     "pos": "TE"
+    },
+    {
+     "slot": "IR",
+     "name": "Tyler Shough",
+     "nfl": "NO",
+     "inj": "O",
+     "proj": 0.0,
+     "pos": "QB"
+    }
+   ]
+  },
+  "11": {
+   "team_id": "11",
+   "opp": "4",
+   "proj": 101.67,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Jared Goff",
+     "nfl": "Det",
+     "inj": "",
+     "proj": 21.38,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Javonte Williams",
+     "nfl": "Dal",
+     "inj": "Q",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Travis Etienne Jr.",
+     "nfl": "NO",
+     "inj": "",
+     "proj": 9.25,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Tetairoa McMillan",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 12.67,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Rashee Rice",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 9.57,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Trey McBride",
+     "nfl": "Ari",
+     "inj": "",
+     "proj": 0.0,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Rome Odunze",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 11.88,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Jaylen Waddle",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 8.2,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Jason Myers",
+     "nfl": "Sea",
+     "inj": "",
+     "proj": 9.87,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "49ers",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 10.81,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Travis Hunter",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 8.04,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Cam Skattebo",
+     "nfl": "NYG",
+     "inj": "Q",
+     "proj": 7.16,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Rachaad White",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 3.47,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Dalton Schultz",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 5.74,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Bryce Young",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 19.33,
+     "pos": "QB"
+    },
+    {
+     "slot": "BN",
+     "name": "Nick Bolton",
+     "nfl": "KC",
+     "inj": "",
+     "proj": 7.37,
+     "pos": "LB"
+    }
+   ]
+  },
+  "12": {
+   "team_id": "12",
+   "opp": "6",
+   "proj": 123.27,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Trevor Lawrence",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 17.69,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Saquon Barkley",
+     "nfl": "Phi",
+     "inj": "",
+     "proj": 11.69,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Ashton Jeanty",
+     "nfl": "LV",
+     "inj": "",
+     "proj": 14.56,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Nico Collins",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 12.06,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Carnell Tate",
+     "nfl": "Ten",
+     "inj": "",
+     "proj": 14.13,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Isaiah Likely",
+     "nfl": "NYG",
+     "inj": "",
+     "proj": 9.42,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Tank Dell",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 6.31,
+     "pos": "WR"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Mike Evans",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 11.28,
+     "pos": "WR"
+    },
+    {
+     "slot": "K",
+     "name": "Ka'imi Fairbairn",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 9.72,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Bengals",
+     "nfl": "Cin",
+     "inj": "",
+     "proj": 9.44,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Josiah Trotter",
+     "nfl": "TB",
+     "inj": "",
+     "proj": 6.97,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Anthony Tyus III",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 0.14,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Treylon Burks",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 6.89,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Chig Okonkwo",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 7.26,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Kyle Pitts Sr.",
+     "nfl": "Atl",
+     "inj": "",
+     "proj": 5.63,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Jordan Addison",
+     "nfl": "Min",
+     "inj": "",
+     "proj": 7.53,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "Tyrone Tracy Jr.",
+     "nfl": "NYG",
+     "inj": "IR-R",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "IR",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    }
+   ]
+  },
+  "13": {
+   "team_id": "13",
+   "opp": "10",
+   "proj": 110.41,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Bo Nix",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 15.82,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Jaylen Warren",
+     "nfl": "Pit",
+     "inj": "",
+     "proj": 13.7,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Bijan Robinson",
+     "nfl": "Atl",
+     "inj": "",
+     "proj": 18.95,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Kalif Raymond",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 6.76,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Pat Bryant",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 7.54,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Tyler Higbee",
+     "nfl": "LAR",
+     "inj": "",
+     "proj": 6.45,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Austin Ekeler",
+     "nfl": "Was",
+     "inj": "",
+     "proj": 5.46,
+     "pos": "RB"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "David Montgomery",
+     "nfl": "Hou",
+     "inj": "",
+     "proj": 8.79,
+     "pos": "RB"
+    },
+    {
+     "slot": "K",
+     "name": "Chase McLaughlin",
+     "nfl": "TB",
+     "inj": "",
+     "proj": 8.94,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Panthers",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 11.57,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Demetrius Knight Jr.",
+     "nfl": "Cin",
+     "inj": "Q",
+     "proj": 6.43,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Courtland Sutton",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 5.34,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Juwan Johnson",
+     "nfl": "NO",
+     "inj": "",
+     "proj": 4.69,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Adonai Mitchell",
+     "nfl": "NYJ",
+     "inj": "",
+     "proj": 6.9,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Colston Loveland",
+     "nfl": "Chi",
+     "inj": "O",
+     "proj": 0.0,
+     "pos": "TE"
+    },
+    {
+     "slot": "BN",
+     "name": "Dontayvion Wicks",
+     "nfl": "Phi",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "WR"
+    },
+    {
+     "slot": "IR",
+     "name": "A.J. Brown",
+     "nfl": "NE",
+     "inj": "IR",
+     "proj": 0.0,
+     "pos": "WR"
+    }
+   ]
+  },
+  "14": {
+   "team_id": "14",
+   "opp": "9",
+   "proj": 133.44,
+   "starters": [
+    {
+     "slot": "QB",
+     "name": "Brock Purdy",
+     "nfl": "SF",
+     "inj": "",
+     "proj": 19.82,
+     "pos": "QB"
+    },
+    {
+     "slot": "RB",
+     "name": "Blake Corum",
+     "nfl": "LAR",
+     "inj": "",
+     "proj": 14.94,
+     "pos": "RB"
+    },
+    {
+     "slot": "RB",
+     "name": "Omarion Hampton",
+     "nfl": "LAC",
+     "inj": "",
+     "proj": 12.86,
+     "pos": "RB"
+    },
+    {
+     "slot": "WR",
+     "name": "Jalen Coker",
+     "nfl": "Car",
+     "inj": "",
+     "proj": 10.76,
+     "pos": "WR"
+    },
+    {
+     "slot": "WR",
+     "name": "Zay Flowers",
+     "nfl": "Bal",
+     "inj": "",
+     "proj": 13.88,
+     "pos": "WR"
+    },
+    {
+     "slot": "TE",
+     "name": "Tucker Kraft",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 8.03,
+     "pos": "TE"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Jonah Coleman",
+     "nfl": "Den",
+     "inj": "",
+     "proj": 12.78,
+     "pos": "RB"
+    },
+    {
+     "slot": "W/R/T",
+     "name": "Josh Jacobs",
+     "nfl": "GB",
+     "inj": "",
+     "proj": 13.34,
+     "pos": "RB"
+    },
+    {
+     "slot": "K",
+     "name": "Tyler Bass",
+     "nfl": "Buf",
+     "inj": "",
+     "proj": 9.34,
+     "pos": "K"
+    },
+    {
+     "slot": "DEF",
+     "name": "Buccaneers",
+     "nfl": "TB",
+     "inj": "",
+     "proj": 10.54,
+     "pos": "DEF"
+    },
+    {
+     "slot": "D",
+     "name": "Arvell Reese",
+     "nfl": "NYG",
+     "inj": "",
+     "proj": 7.15,
+     "pos": "IDP"
+    }
+   ],
+   "bench": [
+    {
+     "slot": "BN",
+     "name": "Josh Cameron",
+     "nfl": "Jax",
+     "inj": "",
+     "proj": 6.53,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Jordyn Tyson",
+     "nfl": "NO",
+     "inj": "",
+     "proj": 6.89,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "Cam Ward",
+     "nfl": "Ten",
+     "inj": "",
+     "proj": 18.05,
+     "pos": "QB"
+    },
+    {
+     "slot": "BN",
+     "name": "Kyle Monangai",
+     "nfl": "Chi",
+     "inj": "",
+     "proj": 9.17,
+     "pos": "RB"
+    },
+    {
+     "slot": "BN",
+     "name": "Germie Bernard",
+     "nfl": "Pit",
+     "inj": "",
+     "proj": 6.32,
+     "pos": "WR"
+    },
+    {
+     "slot": "BN",
+     "name": "(Empty)",
+     "nfl": "",
+     "inj": "",
+     "proj": 0.0,
+     "pos": null
+    },
+    {
+     "slot": "IR",
+     "name": "Tank Bigsby",
+     "nfl": "Phi",
+     "inj": "IR-R",
+     "proj": 0.0,
+     "pos": "RB"
+    },
+    {
+     "slot": "IR",
+     "name": "Bhayshul Tuten",
+     "nfl": "Jax",
+     "inj": "Q",
+     "proj": 10.65,
+     "pos": "RB"
+    }
+   ]
+  }
+ }
+}

@@ -17,6 +17,7 @@ const NU = (() => {
   // here shows up everywhere. [href, label, key, phone label, full name for the tooltip]
   const NAV = [
     ["index.html",      "This Week", "home",     "Home"],
+    ["race.html",       "Playoff Race", "race",  "Race",   "The Playoff Race"],
     ["week.html",       "Week 1",    "week",     "Recap"],
     ["draft.html",      "Draft",     "draft",    "Draft"],
     ["rankings.html",   "Rankings",  "ranks",    "Ranks"],
