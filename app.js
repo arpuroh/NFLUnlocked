@@ -28,6 +28,21 @@ const NU = (() => {
   ];
   const REACTIONS = ["🤡", "🔥", "💀", "😂"];
 
+  // Team logos are hot-linked from Yahoo. If one fails to load, keep the square and drop
+  // the browser's broken-image icon instead (one capture listener covers every page).
+  document.addEventListener("error", (e) => {
+    const img = e.target;
+    if (!img || img.tagName !== "IMG") return;
+    if (img.classList.contains("tlogo")) {
+      const s = document.createElement("span");
+      s.className = img.className;
+      s.setAttribute("aria-hidden", "true");
+      img.replaceWith(s);
+    } else if (img.closest(".avatar, .nl-badge")) {
+      img.remove();
+    }
+  }, true);
+
   /* ── initials for the striped placeholder avatars ─────────── */
   const initials = (name) =>
     String(name || "?")
@@ -173,6 +188,15 @@ const NU = (() => {
     // bring the current page's tab into view
     const onTab = mt.querySelector("a.on");
     if (onTab && mt.scrollWidth > mt.clientWidth) mt.scrollLeft = onTab.offsetLeft - (mt.clientWidth - onTab.clientWidth) / 2;
+    // fade whichever edge has more tabs behind it, so a phone reader can tell the bar scrolls
+    const edges = () => {
+      const max = mt.scrollWidth - mt.clientWidth;
+      mt.classList.toggle("more-l", max > 1 && mt.scrollLeft > 4);
+      mt.classList.toggle("more-r", max > 1 && mt.scrollLeft < max - 4);
+    };
+    edges();
+    mt.addEventListener("scroll", edges, { passive: true });
+    window.addEventListener("resize", edges);
 
     if (meta.demo) {
       const bar = document.createElement("div");
@@ -463,9 +487,9 @@ const NU = (() => {
           <div class="w"><div class="eyebrow">Recent Form</div><div class="v">15%</div></div>
         </div>
       </section>
-      <div class="table-scroll"><table class="tbl">
+      <div class="table-scroll"><table class="tbl rank-tbl">
         <thead><tr><th>Rk</th><th>Team</th><th>Record</th><th>Pts For</th>
-          <th class="hide-s">All-Play</th><th>Luck Index</th></tr></thead>
+          <th class="hide-s">All-Play</th><th>Luck<span class="hide-s"> Index</span></th></tr></thead>
         <tbody>${ranks.map((r) => {
           const t = teams[r.team_key] || {};
           const v = r.luck_index || 0;
