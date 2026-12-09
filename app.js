@@ -18,13 +18,13 @@ const NU = (() => {
   const NAV = [
     ["index.html",      "This Week", "home",     "Home"],
     ["week.html",       "Week 1",    "week",     "Recap"],
+    ["draft.html",      "Draft",     "draft",    "Draft"],
     ["rankings.html",   "Rankings",  "ranks",    "Ranks"],
-    ["rivalries.html",  "Rivalries", "rivals",   "Rivals", "The Rivalry Index"],
+    ["trophy.html",     "Trophies",  "trophy",   "Trophy", "Trophy Room"],
     ["trades.html",     "Trades",    "trades",   "Trades", "Trade Court"],
     ["injuries.html",   "Injuries",  "injuries", "IR",     "The Injury Index"],
+    ["rivalries.html",  "Rivalries", "rivals",   "Rivals", "The Rivalry Index"],
     ["roast.html",      "Roast",     "roast",    "Roast",  "Roast Roulette"],
-    ["trophy.html",     "Trophies",  "trophy",   "Trophy", "Trophy Room"],
-    ["draft.html",      "Draft",     "draft",    "Draft"],
   ];
   const REACTIONS = ["🤡", "🔥", "💀", "😂"];
 
