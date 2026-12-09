@@ -2667,5 +2667,205 @@ WEEK12 = {
     ),
 }
 
+WEEK13 = {
+    "headline": "Greg Finally Started Jalen Coker. He Scored 1.5.",
+    "video": {
+        "src": "video/2026-wk13.mp4",
+        "poster": "video/2026-wk13.jpg",
+        "seconds": 77,
+        "title": "Week 13, narrated",
+        "blurb": "Coker finally starts, Cousins finally scores, a median split by 28 cents both ways, "
+                 "Barrett still unbeaten by it, and all fourteen teams. Sound on. "
+                 "Music: Funk Game Loop by Kevin MacLeod (incompetech.com), CC BY 4.0.",
+    },
+    "kicker": "(Two weeks of benching Jalen Coker for 33.9 points. One week of starting him for 1.5. The median "
+              "was 112.10 and Jon, of all people, cleared it by 28 cents.)",
+    "tldr": [
+        ["🪦", "Greg (IR) finally started Jalen Coker: 1.5. Lost by 1.56. Benched 12.1 on the way."],
+        ["📁", "The Cousins file, again. Nathan benched Kirk Cousins (22.68), started Jayden Daniels: 0.4. Won anyway."],
+        ["🤏", "Abhishek beat Chris by 0.86. Chris had Xavier Hutchinson's 10.3 on his bench."],
+        ["🎯", "Median 112.10. Jon cleared it by 0.28, Andrew missed it by 0.28. Both 1-1."],
+        ["👑", "Barrett: 154.52, 24-2, 13-0 against the median. Four teams in, two spots left, one week to go."],
+    ],
+    "lede": (
+        "For two weeks Greg (IR) benched Jalen Coker and watched him score 6.7 and then 27.2. We said start "
+        "the receiver, Greg. He started the receiver. One catch, ten yards, 1.5. He lost to Andrew by 1.56 with "
+        "Kyle Monangai (7.3) and Jordyn Tyson (4.8) on his bench, the ninth win he has left on his own bench "
+        "this year, the most in the league. His best-lineup record is 20-6. His real one is 11-15. Andrew won "
+        "the game and lost the median by 0.28, because the median was 112.10 and Jon scored 112.38. Jon. A "
+        "perfect lineup, a Friday 4:16 am pickup (Pat Bryant, 28.5), and his second median win of the season. "
+        "Nathan benched Kirk Cousins for the third straight week. Cousins threw for 382 yards: 22.68. Jayden "
+        "Daniels ran for four yards: 0.4. Justin Jefferson caught 13 for 219 and saved him, 38.4, and Nathan "
+        "went 2-0 with the worst lineup in the league, 80.3 percent. Abhishek beat Chris by 0.86, the closest "
+        "game of the week, with Xavier Hutchinson's 10.3 sitting on Chris's bench behind Kyren Williams' 2.0. "
+        "Barrett scored 154.52, the high, and is 13-0 against the median. Week 14 is the last regular-season "
+        "week. Six make the playoffs. Four are in."
+    ),
+
+    "games": {
+        12: "Chris lost by 0.86 and the 0.86 is on his bench. Xavier Hutchinson scored 10.3 there while Kyren "
+            "Williams ($32) started and ran 14 yards: 2.0. Swap them and Chris wins by 7.44. Abhishek got "
+            "29.7 from Carnell Tate ($13), 187 yards, and Saquon Barkley ($52), 0.7 last week, ran for two "
+            "touchdowns: 24.3. Isaiah Likely 18.2. Nico Collins ($43) caught three balls for 15 yards: 3.0. "
+            "His second running back was Anthony Tyus III, picked up Wednesday at 7:28 am, projected 0.12, who "
+            "scored 1.5 on a solo tackle and an assist. A running back. On tackles. 124.34, 2-0, up two. Chris: "
+            "Josh Allen 23.68, Jahmyr Gibbs 21.0, Tyler Shough on IR, so the quarterback file closed itself. "
+            "123.48, 1-1, saved by the median by 11.38. 21-5.",
+        1: "Andrew won by 1.56 and lost the median by 0.28 in the same afternoon. 1-1. He added eight players "
+           "this week, $11 of FAAB, 61 moves on the season, the most in the league. The one that mattered, "
+           "Emanuel Wilson, picked up Saturday at 3:05 pm, scored 10.7 on his bench. D'Andre Swift started: "
+           "3.5. Chris Rodriguez Jr., three touchdowns last week, 2.7. Start Wilson and it is 2-0. Christian "
+           "Watson 19.3, Will Reichard 14.7, Dylan Sampson ($6, Saturday) 10.8. Greg (IR): Coker 1.5, Josh "
+           "Cameron 3.5, Tucker Kraft 2.7, Omarion Hampton 4.9. Brock Purdy ($3) threw four touchdowns, 29.32, "
+           "and Greg got the quarterback right for once: Cam Ward scored 26.1 on the bench and Purdy beat him. "
+           "Everything else was wrong. 110.26, 0-2, two straight.",
+        9: "Anuj played a perfect lineup and scored 101.52, which beat exactly two teams in all-play. One of "
+           "them was Nishil. Zach Charbonnet ran for two touchdowns, 26.5, and Nishil started Sam Darnold, the "
+           "Sunday pickup he benched last week for 18.04. This week Darnold threw for 137 yards: 6.28. Michael "
+           "Pittman, added Sunday at 4:18 pm, 3.9 on the bench. 95.94, 0-2, three straight. Anuj: Bucky Irving "
+           "19.3, DeMario Douglas ($5) 10.1, Jameson Williams ($28) 2.9. 1-1, 10.58 under the median, down five.",
+        4: "Nathan benched Kirk Cousins (382 yards, 22.68) and started Jayden Daniels (four rushing yards, "
+           "0.4). Third week of the Cousins file. Justin Jefferson caught 13 for 219: 38.4, the best start of "
+           "Week 13, 22.89 over projection. Malachi Fields, 24.0 on the bench last week, stayed there: 3.4. Devaughn "
+           "Vele scored 10.5 on the bench too. 28.18 of regret, 80.3 percent, worst in the league, and 2-0 anyway. Clinched, $0 of "
+           "FAAB, luckiest team in the league. Maclane posted the season high last week and the league low this "
+           "week. He started Tee Higgins ($25), projected for zero: zero. Carson Schwesinger, projected zero, "
+           "3.0 at IDP, cut Tuesday morning. The Lions scored 11.44 on his bench, the Commanders 5.06 in the "
+           "lineup. Joe Milton ($0) threw two picks: 11.8. 95.16, 0-13 in all-play, 0-2, down seven.",
+        11: "Greg (Miley) started Jared Goff over Bryce Young again and was wrong again: Goff 15.32, Young 20.2 "
+            "on the bench. Two weeks running. Rome Odunze caught two touchdowns, 28.4, and it did not matter. "
+            "136.82, 2-0, four straight, up five to fifth. $90 of FAAB, still untouched. Jason Myers, "
+            "added Thursday, 12.7. Tom's Chris Olave ($32) caught one ball for nine yards: 2.4. He paid $10 for "
+            "Will Shipley (6.06) and $4 for Ernest Jones (4.5). The Eagles, free on Wednesday, 18.9. 110.86, "
+            "1.24 under the median, 0-2, still fifth at 14-12.",
+        3: "Ja'Marr Chase ($63) scored 2.0 and 5.6 the last two weeks. This week: 12 catches, 172 yards, 26.2. "
+           "Christian McCaffrey 22.3. The Bears, added Thursday at 2:28 pm, intercepted three: 16.6. Evan "
+           "Williams, added a minute later, 8.5. 143.66, 97.1 percent, 2-0, up six to sixth. Darrius: Jaxon "
+           "Smith-Njigba ($63), projected 23.41, caught two for 32: 4.2. Keenan Allen ($1) scored 19.4 on the "
+           "bench. Pat Freiermuth 10.8 on the bench. Stefon Diggs started, 4.5. Travis Kelce, 5.9. $15 on the "
+           "Bills: 10.12. Alvin Kamara finally sat at the right time: 1.0. 21.50 of regret, 0-2, three straight.",
+        2: "Barrett, 154.52, the high score, 13-0 against the median this season. Matthew Golden 23.6, Jordan Love "
+           "($2) 24.76, AJ Barner ($1 Wednesday) ran in two touchdowns at tight end, 16.1. The Packers ($2) "
+           "15.26. Sonny Styles and Eddy Pineiro, both added Sunday at noon, 11.0 and 8.4. 24-2, three straight, "
+           "best-lineup record 25-1. Jon played a perfect lineup and lost by 42.14, the biggest margin of the "
+           "week. Pat Bryant, added Friday at 4:16 am, caught two touchdowns: 28.5. Bo Nix 22.42. And Jon still "
+           "started Demetrius Knight Jr. at IDP, projected zero, scored zero. 112.38, 0.28 over the median, his "
+           "second median win of 2026. 1-1. 5-21.",
+    },
+
+    "sections": {
+        "awards": "Fourteen teams, fourteen awards. Greg (IR) earned the big one by finally listening.",
+        "power": "Season to date. Best lineup is your record if you had started your best possible lineup "
+                 "every week. The tax is the wins you left on your own bench. Greg (IR) has left nine.",
+        "median": "Week 13's line was 112.10, the second-lowest of the season. Jon cleared it by 0.28 and Andrew "
+                  "missed it by 0.28. Chris lost his game and got a win here. Five swept, five got swept. Right "
+                  "of the line is a win.",
+        "standings": "Week 13 scoring, both results, and how much of your own roster you managed to start. "
+                     "Efficiency is what you scored over what your best legal lineup would have scored. Jon and "
+                     "Anuj were perfect. Nathan was 80.3 percent and won.",
+        "bench": "121.54 points of lineup regret, down from 194.66. Nathan leads with 28.18, most of it Cousins.",
+        "faab": "Every dollar of Week 13, audited. $57 on 40 adds. The biggest bid, $15 on the Bills, scored "
+                "10.12. The $1 tight end scored 16.1.",
+        "money": "Auction dollars against everything each player has scored so far, started or not. Brock "
+                 "Purdy: $3, 259.48 points. A.J. Brown: $45, still 18.3.",
+        "studs": "The best and worst starts of Week 13 against what Yahoo expected. Justin Jefferson beat his "
+                 "projection by 22.89. Jayden Daniels missed his by 19.56.",
+        "games": "The long version, closest game first.",
+    },
+
+    "blurbs": {
+        2: "154.52, 24-2, 13-0 against the median. A $1 tight end ran in two scores. Next.",
+        10: "Lost by 0.86 with Hutchinson's 10.3 on the bench. Shough's on IR. Saved by the median.",
+        1: "Won by 1.56, missed the median by 0.28. Eight adds, the useful one on the bench. 1-1.",
+        6: "JSN ($63) 4.2, Keenan Allen 19.4 on the bench. 0-2, three straight. Kamara benched: 1.0. Progress.",
+        11: "Goff over Young, wrong again. Odunze 28.4. Four straight. Up five. $90, still sealed.",
+        3: "Chase woke up: 26.2. Thursday Bears 16.6. 2-0, up six.",
+        4: "Benched Cousins for 22.68, started Daniels for 0.4. 80.3 percent. 2-0. Clinched. Unbearable.",
+        5: "Olave ($32) 2.4. $14 of FAAB for 10.56. 0-2, and fifth by a thread.",
+        12: "Won by 0.86. Started a running back who scored on tackles. 2-0, up two.",
+        14: "Finally started Coker: 1.5. Lost by 1.56. Nine wins left on the bench this year.",
+        9: "Perfect lineup, 101.52, beat two teams in all-play. One was his opponent. Down five.",
+        8: "Season high to league low in seven days. Started Tee Higgins, projected zero: zero. Down seven.",
+        7: "Started the Sunday pickup he benched last week. Darnold: 6.28. Three straight.",
+        13: "Perfect lineup, a 4:16 am pickup for 28.5, cleared the median by 0.28. Lost by 42.14.",
+    },
+
+    "awards": [
+        {"title": "We Said Start Him", "emoji": "🪦",
+         "winner": "The Injured Reserved",
+         "line": "Benched Jalen Coker for 6.7, then 27.2. Started him: 1.5. Lost by 1.56 with 12.1 more on the "
+                 "bench. Nine wins left on the bench in 2026."},
+        {"title": "The Cousins File, Vol. 3", "emoji": "📁",
+         "winner": "Kim Jong Nate",
+         "line": "Kirk Cousins on the bench: 382 yards, 22.68. Jayden Daniels started: 0.4. Worst lineup in the "
+                 "league, 80.3 percent. 2-0."},
+        {"title": "Eight Adds, Wrong One Started", "emoji": "🛒",
+         "winner": "Hail Mary",
+         "line": "Emanuel Wilson, added Saturday: 10.7 on the bench. Swift started: 3.5. Won by 1.56, missed the "
+                 "median by 0.28."},
+        {"title": "Lost By The Bench", "emoji": "🤏",
+         "winner": "Leo the Cleo",
+         "line": "Lost by 0.86. Xavier Hutchinson scored 10.3 on the bench, Kyren Williams ($32) 2.0 in the lineup."},
+        {"title": "Tackles From The Backfield", "emoji": "🧹",
+         "winner": "ShakeNBake",
+         "line": "Started Anthony Tyus III at running back, projected 0.12. He scored 1.5 on tackles. Won by 0.86."},
+        {"title": "Unbeaten By Arithmetic", "emoji": "👑",
+         "winner": "A dad",
+         "line": "154.52, the high. 13-0 against the median. Best-lineup record 25-1. A $1 tight end, 16.1."},
+        {"title": "Perfect, And Still Lost By 42", "emoji": "📐",
+         "winner": "Fwamming Gwaggon",
+         "line": "100 percent lineup, Pat Bryant (Friday, 4:16 am) 28.5, cleared the median by 0.28. Lost by 42.14."},
+        {"title": "Penthouse To Basement", "emoji": "🛗",
+         "winner": "Mac Daddy",
+         "line": "181.76 last week, the season high. 95.16 this week, the league low. Started Tee Higgins, projected "
+                 "zero: zero."},
+        {"title": "The Chase Is Back", "emoji": "🧾",
+         "winner": "Good Will Hunting",
+         "line": "Last week Chase ($63) won an award for 2.0. This week: 12 catches, 172 yards, 26.2. Up six."},
+        {"title": "Projected 23, Delivered 4", "emoji": "🫥",
+         "winner": "Bend The Knee 🐲🔥",
+         "line": "Jaxon Smith-Njigba, projected 23.41: two catches, 4.2. Keenan Allen ($1) 19.4 on the bench. 0-2."},
+        {"title": "Wrong Quarterback, Right Result", "emoji": "🔁",
+         "winner": "Miley 💨LEO 5K Speedo Fan Club",
+         "line": "Goff 15.32 started, Bryce Young 20.2 benched, two weeks running. Won by 25.96 anyway. Four straight."},
+        {"title": "Fourteen Dollars, Ten Points", "emoji": "💸",
+         "winner": "The Asshouse Always Wins",
+         "line": "$10 on Will Shipley (6.06), $4 on Ernest Jones (4.5). Olave ($32) 2.4. 0-2, still fifth."},
+        {"title": "Perfect Lineup, Two-Win Score", "emoji": "🥛",
+         "winner": "Whole Milk 🥛",
+         "line": "100 percent efficient. 101.52. Beat two teams in all-play and happened to play one of them."},
+        {"title": "Benched Him For 18, Started Him For 6", "emoji": "🔄",
+         "winner": "FreeGucci",
+         "line": "Sam Darnold on the bench last week: 18.04. Started this week: 6.28. Lost by 5.58. Three straight."},
+    ],
+
+    # Unlocked & Loaded (newsletter.html, archived off the nav). The Rivalry Index reads `next`.
+    "newsletter": {
+        "intro": "Greg (IR) took our advice and it cost him 1.5 points of Coker. Nathan ignored his own bench and "
+                 "won. Last regular-season week. Find your team below.",
+        "next": [
+            [12, 6, "Both 12-14, both one result out of the playoffs. Abhishek starts linebackers at running back. "
+                    "Darrius benches Keenan Allen. Winner stays alive."],
+            [1, 5, "Andrew has made 61 moves. Andrew is in. Tom is fifth and needs this one."],
+            [2, 8, "24-2 against a team that went from 181.76 to 95.16 in a week. Barrett has never lost to the "
+                   "median. Maclane, start someone projected above zero."],
+            [3, 7, "Will is up six. Nishil is down three straight. Nishil, the Sunday pickup goes in the lineup or "
+                   "on waivers, not both."],
+            [4, 11, "Nathan won with an 80.3 percent lineup. Greg (Miley) has $90 and a four-game streak. Start "
+                    "Cousins, Nathan. Start Young, Greg."],
+            [9, 14, "Anuj plays perfect lineups that lose to the median. Greg (IR) plays whatever lineup the bench "
+                    "is not. Someone starts the right receiver."],
+            [10, 13, "Chris lost by 0.86. Jon is 5-21 and coming off a perfect lineup. Chris, check the bench."],
+        ],
+    },
+
+    "waiver_note": (
+        "Week 14 waivers process Wednesday morning. Greg (Miley) still has $90, Chris $84, Andrew $54, "
+        "Darrius $44, Nishil $40, Abhishek $28. Nathan has $0 and a playoff spot. Last regular-season week: "
+        "Barrett, Chris, Nathan and Andrew are in. Tom (14-12) and Greg (Miley) (13-13) hold the last two spots, "
+        "Darrius and Abhishek sit one result back at 12-14, and they play each other."
+    ),
+}
+
 NOTES = {1: WEEK1, 2: WEEK2, 3: WEEK3, 4: WEEK4, 5: WEEK5, 6: WEEK6, 7: WEEK7, 8: WEEK8, 9: WEEK9,
-         10: WEEK10, 11: WEEK11, 12: WEEK12}
+         10: WEEK10, 11: WEEK11, 12: WEEK12, 13: WEEK13}
