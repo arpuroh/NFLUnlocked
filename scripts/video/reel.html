@@ -26,44 +26,35 @@ function pop(txt,x,y,size,col,q,al='left'){if(q<=0)return;const s=1+0.35*(1-eb(q
 let GT=0;
 
 // ---- data ----
-const WEEK=[["MAC DADDY",181.76,"2-0"],["WHOLE MILK",169.92,"2-0"],["HAIL MARY",153.7,"2-0"],["MILEY",152.74,"2-0"],["A DAD",151.54,"2-0"],["INJURED RESERVED",143.94,"1-1"],["KIM JONG NATE",131.42,"2-0"],["LEO THE CLEO",131.02,"1-1"],["BEND THE KNEE",118.22,"0-2"],["SHAKENBAKE",115.4,"0-2"],["FREEGUCCI",111.84,"0-2"],["GOOD WILL HUNTING",101.48,"0-2"],["THE ASSHOUSE",98.96,"0-2"],["FWAMMING",58.36,"0-2"]];
-const MED=131.22;
-const PR=[['A DAD','22-2',0,'CLINCHED. 12-0 VS THE MEDIAN'],['LEO THE CLEO','20-4',0,'SHOUGH BENCHED AGAIN: 14.22'],['HAIL MARY','14-10',2,'$2 VIKINGS: 22.26'],['BEND THE KNEE','12-12',-1,'STARTED KAMARA: 1.8'],['MAC DADDY','11-13',7,'181.76. SEASON HIGH'],['WHOLE MILK','10-14',3,'RHAMONDRE AT FLEX: 41.0'],['KIM JONG NATE','14-10',0,'MEDIAN +0.20'],['THE ASSHOUSE','14-10',-4,'LOST BY 82.80'],['INJURED RESERVED','11-13',-3,'BENCHED COKER: 27.2'],['MILEY','11-13',0,'$90 STILL UNSPENT'],['SHAKENBAKE','10-14',-3,'SAQUON ($52): 0.7'],['GOOD WILL HUNTING','8-16',-1,'CHASE ($63): 2.0'],['FREEGUCCI','7-17',0,'BENCHED DARNOLD: 18.04'],['FWAMMING GWAGGON','4-20',0,'58.36. SEASON LOW']];
-const RR=[['THE ASSHOUSE','WON BY 75.56 LAST WEEK. LOST BY','82.80','MAHOMES: 7.16'],['WHOLE MILK','RHAMONDRE STEVENSON, FLEX','41.0','PROJECTED 12.45'],['LEO THE CLEO','BENCHED TYLER SHOUGH, AGAIN','14.22','ALLEN STARTED: 5.54'],['INJURED RESERVED','BENCHED JALEN COKER, AGAIN','27.2','LOST THE GREG BOWL BY 8.80'],['MILEY','FAAB, STILL UNSPENT','$90','WON ANYWAY. 2-0.'],['SHAKENBAKE','98.9% EFFICIENT. LOST BY','36.14','SAQUON ($52): 0.7'],['GOOD WILL HUNTING',"JA'MARR CHASE ($63)",'2.0','ONE CATCH. 15 YARDS.'],['FREEGUCCI','ADDED DARNOLD SUNDAY. BENCHED HIM.','18.04','STARTED McCARTHY: 13.62'],['HAIL MARY','CUT MICHAEL MAYER. BARRETT STARTED HIM.','15.8','0.9 FOR ANDREW LAST WEEK']];
+const WEEK=[["A DAD",154.52,"2-0"],["GOOD WILL HUNTING",143.66,"2-0"],["MILEY",136.82,"2-0"],["SHAKENBAKE",124.34,"2-0"],["LEO THE CLEO",123.48,"1-1"],["KIM JONG NATE",114.54,"2-0"],["FWAMMING",112.38,"1-1"],["HAIL MARY",111.82,"1-1"],["THE ASSHOUSE",110.86,"0-2"],["INJURED RESERVED",110.26,"0-2"],["BEND THE KNEE",104.76,"0-2"],["WHOLE MILK",101.52,"1-1"],["FREEGUCCI",95.94,"0-2"],["MAC DADDY",95.16,"0-2"]];
+const MED=112.1;
+const PR=[['A DAD','24-2',0,'13-0 VS THE MEDIAN. 154.52'],['LEO THE CLEO','21-5',0,'LOST BY 0.86. 10.3 ON THE BENCH'],['HAIL MARY','15-11',0,'MISSED THE MEDIAN BY 0.28'],['BEND THE KNEE','12-14',0,'JSN ($63): 4.2'],['MILEY','13-13',5,'FOUR STRAIGHT'],['GOOD WILL HUNTING','10-16',6,'CHASE IS BACK: 26.2'],['KIM JONG NATE','16-10',0,'BENCHED COUSINS: 22.68'],['THE ASSHOUSE','14-12',0,'OLAVE ($32): 2.4'],['SHAKENBAKE','12-14',2,'WON BY 0.86'],['INJURED RESERVED','11-15',-1,'STARTED COKER: 1.5'],['WHOLE MILK','11-15',-5,'PERFECT LINEUP. 101.52'],['MAC DADDY','11-15',-7,'181.76 TO 95.16'],['FREEGUCCI','7-19',0,'STARTED DARNOLD: 6.28'],['FWAMMING GWAGGON','5-21',0,'MEDIAN +0.28']];
+const RR=[['SHAKENBAKE','STARTED A RB WHO SCORED ON TACKLES. WON BY','0.86','ANTHONY TYUS III: 1.5'],['LEO THE CLEO','XAVIER HUTCHINSON, ON THE BENCH','10.3','LOST BY 0.86'],['HAIL MARY','8 ADDS. THE GOOD ONE, BENCHED','10.7','SWIFT STARTED: 3.5'],['FWAMMING GWAGGON','100% LINEUP. LOST BY','42.14','PAT BRYANT: 28.5'],['BEND THE KNEE','JAXON SMITH-NJIGBA ($63)','4.2','PROJECTED 23.41'],['MILEY','BRYCE YOUNG, BENCHED AGAIN','20.2','GOFF STARTED: 15.32'],['THE ASSHOUSE','$14 OF FAAB BOUGHT','10.56','OLAVE ($32): 2.4'],['WHOLE MILK','PERFECT LINEUP. ALL-PLAY RECORD','2-11','101.52'],['FREEGUCCI','STARTED DARNOLD THIS TIME','6.28','BENCHED HIM LAST WEEK: 18.04'],['MAC DADDY','LAST WEEK 181.76. THIS WEEK','95.16','TEE HIGGINS, PROJ 0: 0.0']];
 
 // ---- scenes: fn(ts, d, li, lt) ----
 const SC={};
 SC.title=(ts,d)=>{bg();topbar(ts,d);
  T('NFL UNLOCKED',W/2,520,64,GRAY,{al:'center',a:k(ts,0)});
  T('WEEK',W/2,760,230,PAPER,{al:'center',wt:900,a:k(ts,0.05)});
- const s=eb(cl((ts-0.15)/0.45));X.save();X.translate(W/2,1180);X.scale(s,s);T('12',0,0,560,RED,{al:'center',wt:900});X.restore();
+ const s=eb(cl((ts-0.15)/0.45));X.save();X.translate(W/2,1180);X.scale(s,s);T('13',0,0,560,RED,{al:'center',wt:900});X.restore();
  T('THE ROAST CUT',W/2,1330,46,GRAYD,{al:'center',a:k(ts,0.5)});};
-SC.highlow=(ts,d,li)=>{bg();topbar(ts,d);label('Season high, season low',ts);
- R(60,230,960,520,INK2,k(ts,0));T('MAC DADDY',100,320,64,PAPER,{wt:900,a:k(ts,0.05)});
- pop('181.76',100,600,250,GREEN,k(ts,0.15,0.4));T('HIGHEST SCORE OF 2026',100,690,44,GRAY,{wt:800,a:k(ts,0.5)});
- if(li>=1){const q=cl(LT/0.3);R(60,800,960,520,'#4A1D16',q);T('FWAMMING GWAGGON',100,890,64,PAPER,{wt:900,a:q});
-  pop('58.36',100,1170,250,REDB,cl((LT-0.1)/0.4));T('LOWEST SCORE OF 2026',100,1260,44,GRAY,{wt:800,a:cl((LT-0.4)/0.3)});}
- if(li>=2)stamp('SAME SUNDAY',W/2,1520,cl(LT/0.4),110);};
-SC.bijan=(ts,d,li)=>{bg();topbar(ts,d);label('Fwamming Gwaggon, the lineup',ts);
- R(60,230,960,300,RED,k(ts,0));T('BENCHED',100,310,48,'#FFD9D2',{wt:900,a:k(ts,0)});T('BIJAN ROBINSON',100,400,68,PAPER,{wt:900,a:k(ts,0.1)});T('$69 AT THE AUCTION',100,470,36,'#FFD9D2',{wt:800,a:k(ts,0.2)});
- pop('27.3',980,500,150,PAPER,k(ts,0.3,0.4),'right');
- if(li>=1){[['TE','COLSTON LOVELAND','PROJ 0.00'],['FLEX','JUWAN JOHNSON','PROJ 0.00']].forEach((r,i)=>{const q=cl((LT-i*0.25)/0.3);R(60,600+i*190,960,170,INK2,q);T('STARTED '+r[0],100,665+i*190,36,GRAY,{wt:800,a:q});T(r[1],100,735+i*190,56,PAPER,{wt:900,a:q});T(r[2],980,665+i*190,36,GRAY,{wt:800,al:'right',a:q});});}
- if(li>=2){[['-1.0',600],['0.0',790]].forEach((r,i)=>pop(r[0],980,r[1]+150,72,REDB,cl((LT-i*0.2)/0.3),'right'));
-  stamp('56.9% LINEUP',W/2,1300,cl((LT-0.5)/0.4),110,0.05);}};
-SC.kamara=(ts,d,li)=>{bg();topbar(ts,d);label('Bend The Knee, our advice',ts);
- R(60,230,960,300,INK2,k(ts,0));T('LAST WEEK, WE WROTE:',100,320,44,GRAY,{wt:800,a:k(ts,0)});T('"START KAMARA."',100,440,96,PAPER,{wt:900,a:k(ts,0.15)});
- if(li>=1){const q=cl(LT/0.3);R(60,600,960,360,RED,q);T('STARTED ALVIN KAMARA',100,680,52,PAPER,{wt:900,a:q});pop('1.8',980,920,200,PAPER,cl((LT-0.15)/0.4),'right');}
- if(li>=2){const q=cl(LT/0.3);R(60,1010,960,360,INK2,q);T('BENCHED DK METCALF',100,1090,52,PAPER,{wt:900,a:q});pop('11.1',980,1330,200,GREEN,cl((LT-0.15)/0.4),'right');
-  stamp('OUR BAD',W/2,1560,cl((LT-0.9)/0.4),110,0.05);}};
-SC.chart=(ts,d)=>{bg();topbar(ts,d);label('Week 12, every score',ts);
- const x0=420,x1=1000,mx=190,y0=230,rh=88,sc=v=>(x1-x0)*v/mx;
+SC.coker=(ts,d,li)=>{bg();topbar(ts,d);label('The Injured Reserved, Jalen Coker',ts);
+ [['WEEK 11, BENCHED','6.7'],['WEEK 12, BENCHED','27.2']].forEach((r,i)=>{const q=k(ts,0.05+i*0.25);R(60,230+i*230,960,200,INK2,q);T(r[0],100,310+i*230,48,GRAY,{wt:900,a:q});pop(r[1],980,390+i*230,150,GREEN,k(ts,0.2+i*0.25,0.4),'right');});
+ if(li>=1){const q=cl(LT/0.3);R(60,720,960,420,RED,q);T('WEEK 13, STARTED',100,810,56,PAPER,{wt:900,a:q});pop('1.5',980,1090,260,PAPER,cl((LT-0.15)/0.4),'right');}
+ if(li>=2)stamp('LOST BY 1.56',W/2,1420,cl(LT/0.4),120,-0.05);};
+SC.cousins=(ts,d,li)=>{bg();topbar(ts,d);label('Kim Jong Nate, the Cousins file',ts);
+ R(60,230,960,360,INK2,k(ts,0));T('BENCHED KIRK COUSINS',100,320,56,PAPER,{wt:900,a:k(ts,0.05)});T('382 PASSING YARDS',100,390,38,GRAY,{wt:800,a:k(ts,0.15)});pop('22.68',980,560,170,GREEN,k(ts,0.25,0.4),'right');
+ if(li>=1){const q=cl(LT/0.3);R(60,640,960,360,RED,q);T('STARTED JAYDEN DANIELS',100,730,56,PAPER,{wt:900,a:q});T('4 RUSHING YARDS',100,800,38,'#FFD9D2',{wt:800,a:q});pop('0.4',980,970,190,PAPER,cl((LT-0.15)/0.4),'right');}
+ if(li>=2){const q=cl(LT/0.3);T('JEFFERSON: 38.4',W/2,1160,72,PAPER,{wt:900,al:'center',a:q});stamp('WON ANYWAY',W/2,1400,cl((LT-0.4)/0.4),120,0.05);}};
+SC.chart=(ts,d)=>{bg();topbar(ts,d);label('Week 13, every score',ts);
+ const x0=420,x1=1000,mx=170,y0=230,rh=88,sc=v=>(x1-x0)*v/mx;
  WEEK.forEach((r,i)=>{const y=y0+i*rh,q=k(ts,0.1+i*0.07,0.5);const above=r[1]>MED;
    T(r[0],x0-24,y+48,38,above?PAPER:GRAY,{al:'right',wt:900,a:cl(q*2)});
    R(x0,y+10,sc(r[1])*q,58,above?PAPER:RULE);
    T(r[1].toFixed(2),x0+sc(r[1])*q-14,y+54,32,above?INK:PAPER,{al:'right',wt:900,a:cl((q-0.6)*3)});
    T(r[2],1040,y+50,30,r[2]==='2-0'?GREEN:r[2]==='0-2'?REDB:GRAY,{al:'right',wt:800,a:cl((q-0.7)*3)});});
  const mq=k(ts,1.4,0.5),mxp=x0+sc(MED);R(mxp-3,y0-20,6,(rh*14+30)*mq,RED);
- T('MEDIAN 131.22',mxp,y0+rh*14+70,44,RED,{al:'center',wt:900,a:mq});
+ T('MEDIAN 112.10',mxp,y0+rh*14+70,44,RED,{al:'center',wt:900,a:mq});
  T('RIGHT OF THE LINE IS A WIN',W/2,y0+rh*14+130,34,GRAY,{al:'center',a:k(ts,1.8)});};
 SC.ranks=(ts,d)=>{bg();topbar(ts,d);label('Power rankings, all 14',ts);
  const y0=200,rh=106;
@@ -84,17 +75,17 @@ SC.roast=(ts,d,li)=>{bg();topbar(ts,d);const n=RR.length,i=Math.min(n-1,li),r=RR
  pop(r[2],60,1080,fit(r[2],330,960),RED,cl((q-0.15)/0.35));
  T(r[3],60,1220,fit(r[3],52,960,800),PAPER,{wt:800,a:eo((q-0.6)/0.3)});X.restore();};
 SC.median=(ts,d,li)=>{bg();topbar(ts,d);label('The median',ts);
- T('131.22',W/2,440,220,PAPER,{al:'center',wt:900,a:k(ts,0)});
+ T('112.10',W/2,440,220,PAPER,{al:'center',wt:900,a:k(ts,0)});
  T('THE LINE',W/2,520,48,GRAY,{al:'center',a:k(ts,0)});
  const kk=k(ts,0.2,0.5);R(W/2-3,620,6,900*kk,RED);
  const a=k(ts,0.6),b=k(ts,1.4);
- X.save();X.globalAlpha=a;T('KIM JONG NATE',W/2+40,820,56,PAPER,{wt:900});T('+0.20',W/2+40,980,150,GREEN,{wt:900});T('2-0.',W/2+40,1050,36,GRAY);X.restore();
- X.save();X.globalAlpha=b;T('LEO THE CLEO',W/2-40,1180,56,PAPER,{wt:900,al:'right'});T('-0.20',W/2-40,1340,150,RED,{wt:900,al:'right'});T('1-1. SUNK.',W/2-40,1410,36,GRAY,{al:'right'});X.restore();
- if(li>=1)stamp('TWO WEEKS RUNNING',W/2,1640,cl(LT/0.4),76,-0.04);};
+ X.save();X.globalAlpha=a;T('FWAMMING',W/2+40,820,56,PAPER,{wt:900});T('+0.28',W/2+40,980,150,GREEN,{wt:900});T('1-1. SAVED.',W/2+40,1050,36,GRAY);X.restore();
+ X.save();X.globalAlpha=b;T('HAIL MARY',W/2-40,1180,56,PAPER,{wt:900,al:'right'});T('-0.28',W/2-40,1340,150,RED,{wt:900,al:'right'});T('1-1. SUNK.',W/2-40,1410,36,GRAY,{al:'right'});X.restore();
+ if(li>=1)stamp('JON: 2 MEDIAN WINS ALL YEAR',W/2,1640,cl(LT/0.4),76,-0.04);};
 SC.outro=(ts,d,li)=>{bg();topbar(ts,d);
- T('WEEK 13',W/2,520,70,GRAY,{al:'center',a:k(ts,0)});
- T('A DAD vs FWAMMING GWAGGON',W/2,640,fit('A DAD vs FWAMMING GWAGGON',64,960),PAPER,{al:'center',wt:900,a:k(ts,0.1)});
- stamp('22-2 vs 4-20',W/2,860,k(ts,0.3,0.4),120);
+ T('WEEK 14. LAST REGULAR WEEK',W/2,520,60,GRAY,{al:'center',a:k(ts,0)});
+ T('4 TEAMS IN. 2 SPOTS LEFT.',W/2,640,fit('4 TEAMS IN. 2 SPOTS LEFT.',72,960),PAPER,{al:'center',wt:900,a:k(ts,0.1)});
+ stamp('SHAKENBAKE vs BTK',W/2,860,k(ts,0.3,0.4),120);
  const q=li>=1?cl(LT/0.4):0;R(60,1150,960,4,RED,q);
  T('FULL RECAP',W/2,1260,52,GRAY,{al:'center',a:q});
  T('NFLUNLOCKED.COM',W/2,1370,104,PAPER,{al:'center',wt:900,a:q});

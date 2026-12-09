@@ -1,6 +1,6 @@
 import json, numpy as np, soundfile as sf
 V=json.load(open('vo.json'))
-MIN={'title':2.2,'highlow':3.6,'bijan':3.6,'chart':4.0,'ranks':4.8,'kamara':3.6,'median':3.2,'outro':4.2}
+MIN={'title':2.2,'coker':3.6,'cousins':3.6,'chart':4.0,'ranks':4.8,'median':3.2,'outro':4.2}
 GAP={'roast':0.06}
 tl=[];t=0;sr=24000
 for name,lines in V:
