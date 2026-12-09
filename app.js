@@ -18,13 +18,13 @@ const NU = (() => {
   const NAV = [
     ["index.html",      "This Week", "home",     "Home"],
     ["week.html",       "Week 1",    "week",     "Recap"],
-    ["draft.html",      "Draft",     "draft",    "Draft"],
     ["rankings.html",   "Rankings",  "ranks",    "Ranks"],
-    ["trophy.html",     "Trophies",  "trophy",   "Trophy", "Trophy Room"],
+    ["rivalries.html",  "Rivalries", "rivals",   "Rivals", "The Rivalry Index"],
     ["trades.html",     "Trades",    "trades",   "Trades", "Trade Court"],
     ["injuries.html",   "Injuries",  "injuries", "IR",     "The Injury Index"],
-    ["rivalries.html",  "Rivalries", "rivals",   "Rivals", "The Rivalry Index"],
     ["roast.html",      "Roast",     "roast",    "Roast",  "Roast Roulette"],
+    ["trophy.html",     "Trophies",  "trophy",   "Trophy", "Trophy Room"],
+    ["draft.html",      "Draft",     "draft",    "Draft"],
   ];
   const REACTIONS = ["🤡", "🔥", "💀", "😂"];
 
@@ -173,6 +173,15 @@ const NU = (() => {
     // bring the current page's tab into view
     const onTab = mt.querySelector("a.on");
     if (onTab && mt.scrollWidth > mt.clientWidth) mt.scrollLeft = onTab.offsetLeft - (mt.clientWidth - onTab.clientWidth) / 2;
+    // fade whichever edge has more tabs behind it, so a phone reader can tell the bar scrolls
+    const edges = () => {
+      const max = mt.scrollWidth - mt.clientWidth;
+      mt.classList.toggle("more-l", max > 1 && mt.scrollLeft > 4);
+      mt.classList.toggle("more-r", max > 1 && mt.scrollLeft < max - 4);
+    };
+    edges();
+    mt.addEventListener("scroll", edges, { passive: true });
+    window.addEventListener("resize", edges);
 
     if (meta.demo) {
       const bar = document.createElement("div");
