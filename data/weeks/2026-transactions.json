@@ -1,7 +1,407 @@
 {
  "source": "football.fantasysports.yahoo.com/f1/675504/transactions?transactionsfilter=add (Eastern time)",
- "scraped": "2026-12-01",
+ "scraped": "2026-12-08",
  "adds": [
+  {
+   "when": "2026-12-06 16:18",
+   "week": 13,
+   "player": "Michael Pittman Jr.",
+   "pos": "WR",
+   "nfl": "Pit",
+   "team_id": "7",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 16:02",
+   "week": 13,
+   "player": "TreVeyon Henderson",
+   "pos": "RB",
+   "nfl": "NE",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 15:03",
+   "week": 13,
+   "player": "Ray Davis",
+   "pos": "RB",
+   "nfl": "Buf",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 12:02",
+   "week": 13,
+   "player": "Sonny Styles",
+   "pos": "LB",
+   "nfl": "Was",
+   "team_id": "2",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 12:01",
+   "week": 13,
+   "player": "Drew Stevens",
+   "pos": "K",
+   "nfl": "Was",
+   "team_id": "6",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 12:01",
+   "week": 13,
+   "player": "Eddy Pineiro",
+   "pos": "K",
+   "nfl": "SF",
+   "team_id": "2",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 10:39",
+   "week": 13,
+   "player": "Ryan Flournoy",
+   "pos": "WR",
+   "nfl": "Dal",
+   "team_id": "8",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-06 01:20",
+   "week": 13,
+   "player": "Anthony Hill Jr.",
+   "pos": "LB",
+   "nfl": "Ten",
+   "team_id": "6",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-05 15:05",
+   "week": 13,
+   "player": "Emanuel Wilson",
+   "pos": "RB",
+   "nfl": "Sea",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-05 03:53",
+   "week": 13,
+   "player": "Dylan Sampson",
+   "pos": "RB",
+   "nfl": "Cle",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 6
+  },
+  {
+   "when": "2026-12-04 18:22",
+   "week": 13,
+   "player": "Greg Dulcich",
+   "pos": "TE",
+   "nfl": "Mia",
+   "team_id": "5",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-04 17:21",
+   "week": 13,
+   "player": "Nate Boerkircher",
+   "pos": "TE",
+   "nfl": "Jax",
+   "team_id": "5",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-04 12:05",
+   "week": 13,
+   "player": "Calvin Ridley",
+   "pos": "WR",
+   "nfl": "Ten",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-04 04:16",
+   "week": 13,
+   "player": "Pat Bryant",
+   "pos": "WR",
+   "nfl": "Den",
+   "team_id": "13",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 20:11",
+   "week": 13,
+   "player": "Jason Myers",
+   "pos": "K",
+   "nfl": "Sea",
+   "team_id": "11",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 20:08",
+   "week": 13,
+   "player": "Simi Fehoko",
+   "pos": "WR",
+   "nfl": "Ari",
+   "team_id": "8",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 17:33",
+   "week": 13,
+   "player": "Colby Parkinson",
+   "pos": "TE",
+   "nfl": "LAR",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 14:29",
+   "week": 13,
+   "player": "Evan Williams",
+   "pos": "DB,S",
+   "nfl": "GB",
+   "team_id": "3",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 14:28",
+   "week": 13,
+   "player": "Bears",
+   "pos": "DEF",
+   "nfl": "Chi",
+   "team_id": "3",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 12:45",
+   "week": 13,
+   "player": "Sam Roush",
+   "pos": "TE",
+   "nfl": "Chi",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 11:34",
+   "week": 13,
+   "player": "J.K. Dobbins",
+   "pos": "RB",
+   "nfl": "Jax",
+   "team_id": "7",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 10:36",
+   "week": 13,
+   "player": "Jeremiah Trotter Jr.",
+   "pos": "LB",
+   "nfl": "Phi",
+   "team_id": "7",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 08:45",
+   "week": 13,
+   "player": "Cade Otton",
+   "pos": "TE",
+   "nfl": "TB",
+   "team_id": "10",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-03 08:44",
+   "week": 13,
+   "player": "Steelers",
+   "pos": "DEF",
+   "nfl": "Pit",
+   "team_id": "10",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-02 13:41",
+   "week": 13,
+   "player": "Kalif Raymond",
+   "pos": "WR",
+   "nfl": "Chi",
+   "team_id": "13",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-02 07:28",
+   "week": 13,
+   "player": "Anthony Tyus III",
+   "pos": "RB",
+   "nfl": "Car",
+   "team_id": "12",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-02 07:26",
+   "week": 13,
+   "player": "Josiah Trotter",
+   "pos": "LB",
+   "nfl": "TB",
+   "team_id": "12",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-02 04:29",
+   "week": 13,
+   "player": "Eagles",
+   "pos": "DEF",
+   "nfl": "Phi",
+   "team_id": "5",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Tank Bigsby",
+   "pos": "RB",
+   "nfl": "Phi",
+   "team_id": "14",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Joe Milton",
+   "pos": "QB",
+   "nfl": "Phi",
+   "team_id": "8",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "AJ Barner",
+   "pos": "TE",
+   "nfl": "Sea",
+   "team_id": "2",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "nfl": "TB",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Packers",
+   "pos": "DEF",
+   "nfl": "GB",
+   "team_id": "2",
+   "type": "waiver",
+   "bid": 2
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Jerry Jeudy",
+   "pos": "WR",
+   "nfl": "Cle",
+   "team_id": "2",
+   "type": "waiver",
+   "bid": 4
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Ernest Jones IV",
+   "pos": "LB",
+   "nfl": "Sea",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 4
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Devin Singletary",
+   "pos": "RB",
+   "nfl": "NYG",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 4
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Ameer Abdullah",
+   "pos": "RB",
+   "nfl": "Jax",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 5
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "DeMario Douglas",
+   "pos": "WR",
+   "nfl": "NE",
+   "team_id": "9",
+   "type": "waiver",
+   "bid": 5
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Will Shipley",
+   "pos": "RB",
+   "nfl": "Phi",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 10
+  },
+  {
+   "when": "2026-12-02 04:25",
+   "week": 13,
+   "player": "Bills",
+   "pos": "DEF",
+   "nfl": "Buf",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 15
+  },
   {
    "when": "2026-11-29 19:46",
    "week": 12,
