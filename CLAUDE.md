@@ -23,6 +23,7 @@ Do not introduce a bundler, a framework, or a package.json without being asked.
 | `data/*.json` | all content. `league.json` is machine-written; the rest are hand-authored |
 | `scripts/fetch_yahoo.py` | Actions cron → rewrites `data/league.json` |
 | `scripts/build_week.py` | every week's box scores + pairings + transactions + draft + projections → `data/week<n>.json` for each week, `data/weeks.json`, `data/current.json`. Prose lives in `scripts/week_notes.py`, keyed by week |
+| `scripts/build_share.py` | `data/weeks.json` + `data/week<n>.json` → `og/week<NN>.png` (1200×630 link-preview card) and `w/<n>.html` (that week's og tags, forwards to `week?w=<n>`). The recap's Share button copies `/w/<n>`. Needs `pip install pillow fonttools brotli`; draws with `fonts/archivo-var.woff2` |
 | `scripts/generate_roasts.py` | Claude API → weekly roast headline |
 | `scripts/fetch_schedule.py` | league home page → `data/schedule.json`. Yahoo only shows logged-out visitors the **current** week, so re-run this every Tuesday |
 | `scripts/fetch_draft.py` | public Yahoo draft-results page → `data/draft.json` (no OAuth; the league is public). `--fixture` rebuilds `data/draft_2025.json` from `data/draft_2025.txt` |
@@ -135,7 +136,7 @@ dropdown away. The whole job, every Monday:
 3. **Write** the week's prose as `WEEK<n>` in `scripts/week_notes.py` and add it to `NOTES`.
    Game notes are keyed by the **winning team id as an int**; `blurbs` (one line per team for
    the power rankings) by team id as an int. Never write "won this week" about a 1-1.
-4. **Build**: `python3 scripts/build_week.py`. It rebuilds **every** week on file (season
+4. **Build**: `python3 scripts/build_week.py`, then `python3 scripts/build_share.py` for the week's share card. It rebuilds **every** week on file (season
    context has to accumulate in order), re-solves each roster's best legal lineup, and then
    **tests itself**: cumulative records and points must equal `league.json` exactly, or it
    prints the mismatch. A mismatch after a week that used to match is almost always a Yahoo

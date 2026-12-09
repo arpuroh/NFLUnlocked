@@ -567,6 +567,12 @@ a { color: inherit; text-decoration: none; }
   .mobile-tabs::before { left: 0; background: linear-gradient(90deg, var(--ink), transparent); }
   .mobile-tabs::after { right: 0; background: linear-gradient(270deg, var(--ink), transparent); }
   .mobile-tabs.more-l::before, .mobile-tabs.more-r::after { opacity: 1; }
+  /* power rankings fit a phone without sideways scrolling: the luck bar becomes its number */
+  .rank-tbl .avatar { display: none; }
+  .rank-tbl .luck { width: auto; }
+  .rank-tbl .luck-track { display: none; }
+  .rank-tbl .luck-lbl { font-size: 11px; margin-top: 0; white-space: nowrap; }
+  .rank-tbl thead th, .rank-tbl td { padding-left: 7px; padding-right: 7px; }
   /* four weights in a 2 x 2 instead of three and an orphan */
   .weights { display: grid; grid-template-columns: 1fr 1fr; }
   .weights .w { border-right: 0; margin-right: 0; }
