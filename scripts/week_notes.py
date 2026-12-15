@@ -2867,5 +2867,194 @@ WEEK13 = {
     ),
 }
 
+WEEK14 = {
+    "headline": "Greg Won Five Straight And Is Out. His Perfect Lineup Missed By 14 Cents.",
+    "video": {
+        "src": "video/2026-wk14.mp4",
+        "poster": "video/2026-wk14.jpg",
+        "seconds": 85,
+        "title": "Week 14, narrated",
+        "blurb": "Five straight wins and out on points, a perfect lineup that still missed by 14 cents, two zeros "
+                 "in Chris's lineup, the final six, and the Sacco Bowl. Sound on.",
+    },
+    "kicker": "(The median was 121.54. Greg (Miley) scored 117.22, and his best possible lineup scored 121.40. "
+              "He kept $90 of FAAB in the drawer all season. The drawer is now closed.)",
+    "tldr": [
+        ["🚪", "Greg (Miley) won five straight, missed the median by 4.32 and lost the 6 seed to Darrius on points. His perfect lineup: 121.40."],
+        ["🔥", "Darrius scored 162.76, JSN went from 4.2 to 40.6, and 14-14 got in on 197.06 more points."],
+        ["🥚", "Chris started Jahmyr Gibbs and Darren Waller. Both scored zero. He still cleared the median by 4.32. Bye."],
+        ["📁", "Nathan finally started Kirk Cousins: two picks and a fumble, 6.54. Daniels scored 14.66 on the bench. 1-12 in all-play, still the 5 seed."],
+        ["👑", "Barrett: 171.30, beat Maclane by 85.78, 14-0 against the median. Preseason 10th. Now the 1 seed."],
+    ],
+    "lede": (
+        "Greg (Miley) beat Nathan by 31.96 for his fifth straight win and is out of the playoffs. The median was "
+        "121.54. He scored 117.22. His bench held Bryce Young's 28.18 behind Jared Goff's 25.84, wrong for the third "
+        "week running, but this time it did not matter: the best lineup he could have set scored 121.40. Fourteen "
+        "cents. That made him 14-14, tied with Darrius, and Darrius has scored 197.06 more points, so Darrius is the "
+        "6 seed and Greg goes into the consolation bracket with $90 of FAAB he never spent. Darrius earned it, for "
+        "once: Jaxon Smith-Njigba, 4.2 last week, caught three touchdowns for 40.6, Travis Kelce added 20.5, and "
+        "Abhishek went home 0-2 at 48.20 down. Chris started two players who scored zero, Jahmyr Gibbs ($73) and "
+        "Darren Waller, left Cade Otton's 17.0 and Xavier Hutchinson's 13.7 on the bench again, and still cleared "
+        "the median by 4.32 for the 2 seed. Nathan started Kirk Cousins after benching him for three weeks. Two "
+        "interceptions, a fumble, 6.54. Barrett scored 171.30 and finished 14-0 against the median. The bracket: "
+        "Andrew v Darrius, Tom v Nathan, Barrett and Chris on byes. Will, Nishil and Jon are in the Sacco Bowl."
+    ),
+
+    "games": {
+        5: "Tom beat Andrew by 4.26, the closest game of the week, and Andrew had the 4.26 on his bench twice over. "
+           "Anthony Richardson, his $9 Wednesday waiver, threw three touchdowns and ran for 61: 26.5 on the bench "
+           "behind Caleb Williams' 17.88. Chris Rodriguez Jr. started at flex, projected zero, and scored zero, with "
+           "Emanuel Wilson's 7.2 next to Richardson. Either swap wins it; both make it 149.40. Last week Wilson was "
+           "the add who sat. This week it was the $9 one. Raheim Sanders, free on Friday, ran for 107 and two "
+           "touchdowns, 23.7, the one pickup that started. 133.58, 12.04 over the median, "
+           "1-1, the 3 seed. Tom: Chris Olave, 2.4 last week, 146 yards, 25.1. Drake London 23.6. Matt Gay for $1: "
+           "16.3. Brenton Strange played tight end and recorded one tackle assist: 0.5. Khalil Shakir 17.8 on the "
+           "bench. 137.84, 2-0, the 4 seed.",
+        14: "Greg (IR) started Jalen Coker for the second week in a row and Coker scored 13.0. The streak of being "
+            "wrong about Coker ends at three. Zay Flowers 17.8, Josh Jacobs 16.6, Kyle Monangai 15.7, the Bucs "
+            "defense scored a touchdown, 14.38. Cam Ward sat on the bench again, 21.54, two points better than "
+            "Brock Purdy's 19.48. 97.1 percent, 137.66, 2-0, and out anyway at 13-15. His best-lineup record is 22-6. "
+            "Nine wins on his own bench, the most in the league, and the playoff line was one win away. Anuj: "
+            "Jameson Williams 29.5, Quentin Johnston 23.1 on the bench, Hunter Henry started at flex for 5.8. "
+            "115.42, 0-2, 19.90 of regret.",
+        10: "Chris started Jahmyr Gibbs ($73) and Darren Waller. Both scored zero. His bench had Cade Otton (17.0, "
+            "a tight end, which is the slot Waller was in) and Xavier Hutchinson (13.7, second week in a row). 80.4 "
+            "percent, the worst lineup in the league, 30.70 of regret. Josh Allen threw four touchdowns and ran one "
+            "in: 36.14. Tony Pollard 22.3, Jakobi Meyers 19.3. 125.86, 4.32 over the median, 2-0, 23-5, the 2 seed "
+            "and a bye. Jon: Pat Bryant 16.9, Bo Nix 18.16, Kalif Raymond 13.94 on the bench, Demetrius Knight Jr. "
+            "at IDP again, 4.5, up from zero. 99.82, 0-2, five straight, 5-23.",
+        11: "Greg (Miley) won his fifth straight and lost the season by 4.32. Goff 25.84 started, Young 28.18 benched, "
+            "third straight week, and the perfect lineup still came in at 121.40, fourteen cents under the median. "
+            "Tetairoa McMillan 15.6, Travis Hunter 10.0 on a pick, the 49ers 13.08. Rashee Rice ($35) 4.0. 117.22, "
+            "1-1, 14-14, out on points by 197.06. $90 of FAAB, eleven moves all year. Nathan started Kirk Cousins "
+            "for the first time since the benchings: 266 yards, two picks, a lost fumble, 6.54. Jayden Daniels on "
+            "the bench: 14.66. The Cousins file, now in four volumes, is a man who starts the wrong quarterback "
+            "every single week. 85.26, 1-12 in all-play, 0-2, and the 5 seed, because last week already clinched it.",
+        6: "Darrius scored 162.76 and beat Abhishek by 48.20 to steal the 6 seed. Jaxon Smith-Njigba, 4.2 last week "
+           "and the subject of an award, caught 7 for 171 and three touchdowns: 40.6, the best start of Week 14. "
+           "James Cook 25.2, Kelce 20.5. He spent $30 on Wednesday morning (the Browns, Nakobe Dean and Audric "
+           "Estime) for 21.50, and played a 98.0 percent lineup. 14-14 with 1905.78 points, second most in the "
+           "league, and luck of minus 2.54, the worst. Abhishek: Saquon Barkley 5.6, Mike Evans 2.3, Trevor "
+           "Lawrence fumbled for 11.2. Carnell Tate 21.2 and Isaiah Likely 17.1 did their part. 114.56, 0-2, "
+           "12-16, out.",
+        7: "Nishil left his IDP slot empty and won by 58.38. Sam Darnold, benched for 18.04 in Week 12 and started for "
+           "6.28 in Week 13, threw five touchdowns: 29.36. The Seahawks had six sacks, 19.52. Justice Hill 13.6. "
+           "Chase Brown scored 19.0 on the bench. 139.58, 11-2 in all-play, 2-0, 9-19. Will scored 81.20, the "
+           "league low, 0-13 in all-play. The Bears, last week's 16.6 Thursday pickup, 3.22. Denzel Boston 2.2, "
+           "Mack Hollins 2.4, Josh Downs 3.2, while Kaelon Black (12.5) and Gunnar Helm (10.3) sat. Darius "
+           "Cooper, $8 on Wednesday, 1.2 on the bench. 0-2, down seven to 13th, and these two meet again next "
+           "week in the Sacco Bowl.",
+        2: "Barrett beat Maclane by 85.78, the biggest margin of the week, and finished the regular season 14-0 "
+           "against the median. Chuba Hubbard ($10) ran for 174 yards and three touchdowns: 40.5. Jordan Love "
+           "($2) 29.28, Matthew Golden 23.6, Amon-Ra 20.2. He benched Brock Bowers (7.0) for AJ Barner, last "
+           "week's $1 hero: 1.5. Did not matter. 171.30, 13-0 in all-play, 26-2. Preseason 10th, now the 1 seed. "
+           "Maclane started Joe Milton at quarterback: 69 passing yards, a pick, 2.96. DeVonta Smith ($34) started "
+           "and scored zero. Sione Vaki, the $12 bid, 5.4. 85.52, 0-2, two straight, 11-17.",
+    },
+
+    "sections": {
+        "awards": "Fourteen teams, fourteen awards. Greg (Miley) gets the big one for losing a season by fourteen cents.",
+        "power": "Final regular-season table. Best lineup is your record if you had started your best possible "
+                 "lineup every week. Greg (IR) left nine wins on his bench and missed by one.",
+        "median": "Week 14's line was 121.54. Chris cleared it by 4.32 and Greg (Miley) missed it by 4.32, which "
+                  "ended his season. Six swept, six got swept. Right of the line is a win.",
+        "standings": "Week 14 scoring, both results, and how much of your own roster you managed to start. Chris was "
+                     "80.4 percent with two zeros and went 2-0.",
+        "bench": "163.66 points of lineup regret, up from 121.54. Chris leads with 30.70, all of it Otton and Hutchinson.",
+        "faab": "Every dollar of Week 14, audited. $73 on 28 adds. The best one, Anthony Richardson for $9, scored "
+                "26.5 on the bench and cost Andrew the game.",
+        "money": "Auction dollars against everything each player has scored so far, started or not. Brock Purdy: $3, "
+                 "278.96 points. A.J. Brown: $45, still 18.3.",
+        "studs": "The best and worst starts of Week 14 against what Yahoo expected. Chuba Hubbard beat his projection "
+                 "by 22.11. Joe Milton missed his by 14.60.",
+        "games": "The long version, closest game first.",
+    },
+
+    "blurbs": {
+        2: "171.30, 14-0 against the median, 26-2. Preseason 10th. Bye week, earned.",
+        10: "Started two zeros, benched 30.70, cleared the median anyway. 23-5. Bye.",
+        6: "JSN 4.2 to 40.6. 162.76, 2-0, and in on 197 points. Worst luck in the league, best timing.",
+        1: "Benched Richardson's 26.5, started a zero, lost by 4.26. Saved by the median. 3 seed.",
+        5: "Won by 4.26. Olave 2.4 to 25.1. $1 kicker, 16.3. 4 seed.",
+        14: "Coker scored. 2-0, 13-15, out by one win with nine on the bench all year.",
+        11: "Five straight wins. Missed the median by 4.32. Perfect lineup missed by 0.14. Out. $90 unspent.",
+        12: "Saquon 5.6, Evans 2.3, 0-2 by 48.20. Swept out of the race.",
+        9: "Quentin Johnston 23.1 on the bench, Hunter Henry 5.8 at flex. 0-2.",
+        4: "Started Cousins at last: 6.54, two picks, a fumble. 1-12 in all-play. Still the 5 seed.",
+        7: "Empty IDP slot, five Darnold touchdowns, won by 58.38. Sacco Bowl next.",
+        8: "Joe Milton, 69 yards. DeVonta Smith, zero. Lost by 85.78.",
+        3: "81.20, 0-13 in all-play, down seven. Sacco Bowl, 12 seed.",
+        13: "Five straight losses, 5-23, the 14 seed. The Sacco chair is already warm.",
+    },
+
+    "awards": [
+        {"title": "Fourteen Cents From October", "emoji": "🚪",
+         "winner": "Miley 💨LEO 5K Speedo Fan Club",
+         "line": "Five straight wins. Missed the median by 4.32. Perfect lineup would have scored 121.40, 0.14 short. "
+                 "Out on points by 197.06 with $90 of FAAB unspent."},
+        {"title": "From Award To Award", "emoji": "🎢",
+         "winner": "Bend The Knee 🐲🔥",
+         "line": "Last week JSN won an award for 4.2. This week: three touchdowns, 40.6. 162.76, 2-0, the 6 seed."},
+        {"title": "Two Goose Eggs And A Bye", "emoji": "🥚",
+         "winner": "Leo the Cleo",
+         "line": "Started Jahmyr Gibbs ($73) and Darren Waller: 0 and 0. Benched 30.70. Cleared the median by 4.32."},
+        {"title": "The Cousins File, Vol. 4", "emoji": "📁",
+         "winner": "Kim Jong Nate",
+         "line": "Benched him for 22.68 last week. Started him this week: two picks, a fumble, 6.54. Daniels 14.66 on the bench."},
+        {"title": "The $9 Spectator", "emoji": "🎟️",
+         "winner": "Hail Mary",
+         "line": "Anthony Richardson, $9 on Wednesday: 26.5 on the bench. Started a projected zero at flex: zero. Lost by 4.26."},
+        {"title": "Fourteen And Oh", "emoji": "👑",
+         "winner": "A dad",
+         "line": "171.30, won by 85.78. Never lost to the median all season. Preseason 10th, now the 1 seed."},
+        {"title": "Olave's Apology", "emoji": "💌",
+         "winner": "The Asshouse Always Wins",
+         "line": "Chris Olave, 2.4 last week, 146 yards and 25.1. Matt Gay for $1: 16.3. Won by 4.26."},
+        {"title": "Right About Coker, Too Late", "emoji": "⏰",
+         "winner": "The Injured Reserved",
+         "line": "Coker started and scored 13.0. 2-0, 13-15, out by a single win. Best-lineup record 22-6."},
+        {"title": "Eliminated At Home", "emoji": "🧳",
+         "winner": "ShakeNBake",
+         "line": "Needed the win. Saquon 5.6, Mike Evans 2.3, Lawrence lost a fumble. 0-2 by 48.20."},
+        {"title": "The Bench Outscored The Flex", "emoji": "🪑",
+         "winner": "Whole Milk 🥛",
+         "line": "Quentin Johnston, 23.1 on the bench. Hunter Henry, a tight end at flex, 5.8. 0-2."},
+        {"title": "Ten Men, Fifty-Eight Points", "emoji": "🫙",
+         "winner": "FreeGucci",
+         "line": "Left the IDP slot empty. Darnold threw five touchdowns. Won by 58.38."},
+        {"title": "Sixty-Nine Yards", "emoji": "🧯",
+         "winner": "Mac Daddy",
+         "line": "Joe Milton: 69 passing yards, a pick, 2.96. DeVonta Smith ($34): zero. Lost by 85.78."},
+        {"title": "Zero And Thirteen", "emoji": "🧊",
+         "winner": "Good Will Hunting",
+         "line": "81.20, lowest in the league, beat nobody in all-play. 18.20 of regret. Sacco Bowl, 12 seed."},
+        {"title": "Knight Watch", "emoji": "🔦",
+         "winner": "Fwamming Gwaggon",
+         "line": "Started Demetrius Knight Jr. at IDP again. Zero last week, 4.5 this week. Five straight losses."},
+    ],
+
+    # Unlocked & Loaded (newsletter.html, archived off the nav). The Rivalry Index reads `next`.
+    "newsletter": {
+        "intro": "Six teams left, two on byes, three in the Sacco Bowl. Greg (Miley) went 5-0 down the stretch and "
+                 "is in the consolation bracket. Find your team below.",
+        "next": [
+            [1, 6, "Playoffs, 3 v 6. Andrew benched $9 of Richardson and lost by 4.26. Darrius has the worst luck "
+                   "in the league and just scored 162.76. Andrew, start the quarterback you paid for."],
+            [5, 4, "Playoffs, 4 v 5. Tom is 2-0 with a $1 kicker. Nathan has started the wrong quarterback four "
+                   "weeks running. There are only two to choose from."],
+            [12, 3, "Consolation. Abhishek got swept out. Will scored 81.20 and has a Sacco game the same week."],
+            [8, 9, "Consolation. Maclane's quarterback threw for 69. Anuj benched 23.1. Somebody wins a bracket nobody remembers."],
+            [3, 7, "Sacco Bowl, 12 v 13. Lower score is the loser, and the loser meets Jon over Weeks 16 and 17."],
+        ],
+    },
+
+    "waiver_note": (
+        "Week 15 waivers process Wednesday morning. Greg (Miley) has $90 and nothing left to spend it on. Chris "
+        "has $84 and a bye. Andrew $45, Nishil $40, Abhishek $26, Darrius $14. Tom has $4, Nathan $0. Bracket: "
+        "Barrett and Chris wait, Andrew plays Darrius, Tom plays Nathan. Sacco Bowl: Will v Nishil, loser takes "
+        "on Jon over two weeks."
+    ),
+}
+
 NOTES = {1: WEEK1, 2: WEEK2, 3: WEEK3, 4: WEEK4, 5: WEEK5, 6: WEEK6, 7: WEEK7, 8: WEEK8, 9: WEEK9,
-         10: WEEK10, 11: WEEK11, 12: WEEK12, 13: WEEK13}
+         10: WEEK10, 11: WEEK11, 12: WEEK12, 13: WEEK13, 14: WEEK14}
