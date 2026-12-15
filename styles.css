@@ -414,7 +414,7 @@ a { color: inherit; text-decoration: none; }
 /* season trace bars — ink = win, red = loss */
 .trace { display: flex; align-items: flex-end; gap: 8px; height: 132px; margin-top: 18px; }
 .trace .b {
-  flex: 1 1 0; max-width: 72px;
+  flex: 1 1 0; max-width: 72px; min-width: 0;
   display: flex; flex-direction: column; justify-content: flex-end; height: 100%;
 }
 .trace .b .val { font-size: 10.5px; font-weight: 800; text-align: center; margin-bottom: 4px; font-variant-numeric: tabular-nums; }
@@ -422,6 +422,7 @@ a { color: inherit; text-decoration: none; }
 .trace .b.loss .bar { background: var(--red); }
 .trace .b .wl { font-size: 10px; font-weight: 800; text-align: center; margin-top: 5px; color: var(--gray-mid); }
 .trace .b.loss .wl { color: var(--red); }
+@media (max-width: 480px) { .trace { gap: 4px; } .trace .b .val { font-size: 9px; letter-spacing: -0.02em; } }
 
 .rap-row { display: grid; grid-template-columns: 56px 1fr auto; gap: 14px; padding: 12px 0; border-bottom: 1px solid var(--rule); align-items: baseline; }
 .rap-row .amt { font-size: 16px; font-weight: 900; color: var(--red); font-variant-numeric: tabular-nums; }
