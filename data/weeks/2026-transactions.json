@@ -1,7 +1,287 @@
 {
  "source": "football.fantasysports.yahoo.com/f1/675504/transactions?transactionsfilter=add (Eastern time)",
- "scraped": "2026-12-08",
+ "scraped": "2026-12-15",
  "adds": [
+  {
+   "when": "2026-12-14 16:41",
+   "week": 14,
+   "player": "Harrison Wallace III",
+   "pos": "WR",
+   "nfl": "Ari",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-13 10:14",
+   "week": 14,
+   "player": "Xavier Restrepo",
+   "pos": "WR",
+   "nfl": "Ten",
+   "team_id": "2",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-13 10:11",
+   "week": 14,
+   "player": "Salvon Ahmed",
+   "pos": "RB",
+   "nfl": "Chi",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-11 16:56",
+   "week": 14,
+   "player": "Raheim Sanders",
+   "pos": "RB",
+   "nfl": "Cle",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-10 17:41",
+   "week": 14,
+   "player": "Jaguars",
+   "pos": "DEF",
+   "nfl": "Jax",
+   "team_id": "5",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-10 17:04",
+   "week": 14,
+   "player": "Ryan Fitzgerald",
+   "pos": "K",
+   "nfl": "Car",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 17:51",
+   "week": 14,
+   "player": "Kaytron Allen",
+   "pos": "RB",
+   "nfl": "Mia",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 17:49",
+   "week": 14,
+   "player": "Shedeur Sanders",
+   "pos": "QB",
+   "nfl": "Cle",
+   "team_id": "6",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 17:35",
+   "week": 14,
+   "player": "Dohnte Meyers",
+   "pos": "WR",
+   "nfl": "Cin",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 17:29",
+   "week": 14,
+   "player": "Giants",
+   "pos": "DEF",
+   "nfl": "NYG",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 17:06",
+   "week": 14,
+   "player": "Jets",
+   "pos": "DEF",
+   "nfl": "NYJ",
+   "team_id": "5",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 09:52",
+   "week": 14,
+   "player": "Mike Green",
+   "pos": "LB,DE",
+   "nfl": "Bal",
+   "team_id": "8",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 07:05",
+   "week": 14,
+   "player": "Marvin Harrison Jr.",
+   "pos": "WR",
+   "nfl": "Hou",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 07:05",
+   "week": 14,
+   "player": "Xavier Restrepo",
+   "pos": "WR",
+   "nfl": "Ten",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Isiah Pacheco",
+   "pos": "RB",
+   "nfl": "Det",
+   "team_id": "2",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Devin Lloyd",
+   "pos": "LB",
+   "nfl": "Car",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Amani Hooker",
+   "pos": "DB,S",
+   "nfl": "Buf",
+   "team_id": "9",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Matt Gay",
+   "pos": "K",
+   "nfl": "LV",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Raiders",
+   "pos": "DEF",
+   "nfl": "LV",
+   "team_id": "12",
+   "type": "waiver",
+   "bid": 2
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Michael Mayer",
+   "pos": "TE",
+   "nfl": "LV",
+   "team_id": "14",
+   "type": "waiver",
+   "bid": 3
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Fernando Mendoza",
+   "pos": "QB",
+   "nfl": "LV",
+   "team_id": "9",
+   "type": "waiver",
+   "bid": 3
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Jaylen Wright",
+   "pos": "RB",
+   "nfl": "Mia",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 5
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Darius Cooper",
+   "pos": "WR",
+   "nfl": "Phi",
+   "team_id": "3",
+   "type": "waiver",
+   "bid": 8
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Anthony Richardson Sr.",
+   "pos": "QB",
+   "nfl": "Ind",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 9
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Browns",
+   "pos": "DEF",
+   "nfl": "Cle",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 10
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Nakobe Dean",
+   "pos": "LB",
+   "nfl": "LV",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 10
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Audric Estime",
+   "pos": "RB",
+   "nfl": "NO",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 10
+  },
+  {
+   "when": "2026-12-09 04:24",
+   "week": 14,
+   "player": "Sione Vaki",
+   "pos": "RB",
+   "nfl": "Det",
+   "team_id": "8",
+   "type": "waiver",
+   "bid": 12
+  },
   {
    "when": "2026-12-06 16:18",
    "week": 13,

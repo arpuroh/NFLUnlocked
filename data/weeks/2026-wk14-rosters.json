@@ -1,0 +1,2247 @@
+{
+ "1": {
+  "team_id": "1",
+  "total": 133.58,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Caleb Williams",
+    "pos": "QB",
+    "nflTeam": "Chi",
+    "proj": 19.69,
+    "pts": 17.88,
+    "stats": "222 Pass Yds, 2 Pass TD, 20 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Dylan Sampson",
+    "pos": "RB",
+    "nflTeam": "Cle",
+    "proj": 12.8,
+    "pts": 13.1,
+    "stats": "56 Rec Yds, 45 Rush Yds, 6 Rec"
+   },
+   {
+    "slot": "RB",
+    "name": "Raheim Sanders",
+    "pos": "RB",
+    "nflTeam": "Cle",
+    "proj": 6.75,
+    "pts": 23.7,
+    "stats": "2 Rush TD, 107 Rush Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Luther Burden III",
+    "pos": "WR",
+    "nflTeam": "Chi",
+    "proj": 12.43,
+    "pts": 13.1,
+    "stats": "61 Rec Yds, 1 Rec TD, 2 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Christian Watson",
+    "pos": "WR",
+    "nflTeam": "GB",
+    "proj": 14.36,
+    "pts": 13.8,
+    "stats": "1 Rec TD, 48 Rec Yds, 6 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Harold Fannin Jr.",
+    "pos": "TE",
+    "nflTeam": "Cle",
+    "proj": 8.62,
+    "pts": 13.5,
+    "stats": "1 Rec TD, 45 Rec Yds, 6 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Kaytron Allen",
+    "pos": "RB",
+    "nflTeam": "Mia",
+    "proj": 5.78,
+    "pts": 7.5,
+    "stats": "55 Rush Yds, 10 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Chris Rodriguez Jr.",
+    "pos": "RB",
+    "nflTeam": "Jax",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "K",
+    "name": "Will Reichard",
+    "pos": "K",
+    "nflTeam": "Min",
+    "proj": 9.67,
+    "pts": 6.7,
+    "stats": "57 FG Yds, 1 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Vikings",
+    "pos": "DEF",
+    "nflTeam": "Min",
+    "proj": 12.25,
+    "pts": 14.8,
+    "stats": "2 Int, 3 Sack, Pts Allow 7-13"
+   },
+   {
+    "slot": "D",
+    "name": "Alex Singleton",
+    "pos": "LB",
+    "nflTeam": "Den",
+    "proj": 8.03,
+    "pts": 9.5,
+    "stats": "5 Tack Solo, 7 Tack Ast, 1 Pass Def"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Emanuel Wilson",
+    "pos": "RB",
+    "nflTeam": "Sea",
+    "proj": 5.94,
+    "pts": 7.2,
+    "stats": "72 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "D'Andre Swift",
+    "pos": "RB",
+    "nflTeam": "Chi",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Mike Washington Jr.",
+    "pos": "RB",
+    "nflTeam": "LV",
+    "proj": 5.63,
+    "pts": 5.8,
+    "stats": "58 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Anthony Richardson Sr.",
+    "pos": "QB",
+    "nflTeam": "Ind",
+    "proj": 16.96,
+    "pts": 26.5,
+    "stats": "3 Pass TD, 210 Pass Yds, 61 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Harrison Wallace III",
+    "pos": "WR",
+    "nflTeam": "Ari",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "IR",
+    "name": "TreVeyon Henderson",
+    "pos": "RB",
+    "nflTeam": "NE",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "IR",
+    "name": "Jeremiyah Love",
+    "pos": "RB",
+    "nflTeam": "Ari",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "2": {
+  "team_id": "2",
+  "total": 171.3,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Jordan Love",
+    "pos": "QB",
+    "nflTeam": "GB",
+    "proj": 18.66,
+    "pts": 29.28,
+    "stats": "3 Pass TD, 282 Pass Yds, 1 Rush TD"
+   },
+   {
+    "slot": "RB",
+    "name": "Chuba Hubbard",
+    "pos": "RB",
+    "nflTeam": "Car",
+    "proj": 18.39,
+    "pts": 40.5,
+    "stats": "3 Rush TD, 174 Rush Yds, 21 Rec Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Kenneth Walker III",
+    "pos": "RB",
+    "nflTeam": "KC",
+    "proj": 20.33,
+    "pts": 9,
+    "stats": "59 Rush Yds, 16 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Matthew Golden",
+    "pos": "WR",
+    "nflTeam": "GB",
+    "proj": 15.34,
+    "pts": 23.4,
+    "stats": "2 Rec TD, 94 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Xavier Restrepo",
+    "pos": "WR",
+    "nflTeam": "Ten",
+    "proj": 6.93,
+    "pts": 3.9,
+    "stats": "4 Rec, 19 Rec Yds"
+   },
+   {
+    "slot": "TE",
+    "name": "AJ Barner",
+    "pos": "TE",
+    "nflTeam": "Sea",
+    "proj": 5.54,
+    "pts": 1.5,
+    "stats": "10 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Amon-Ra St. Brown",
+    "pos": "WR",
+    "nflTeam": "Det",
+    "proj": 20.38,
+    "pts": 20.2,
+    "stats": "92 Rec Yds, 1 Rec TD, 10 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Ladd McConkey",
+    "pos": "WR",
+    "nflTeam": "LAC",
+    "proj": 12.8,
+    "pts": 15,
+    "stats": "1 Rec TD, 60 Rec Yds, 6 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Eddy Pineiro",
+    "pos": "K",
+    "nflTeam": "SF",
+    "proj": 9.3,
+    "pts": 12.3,
+    "stats": "93 FG Yds, 3 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Packers",
+    "pos": "DEF",
+    "nflTeam": "GB",
+    "proj": 9.86,
+    "pts": 6.22,
+    "stats": "111 Ret Yds, 1 Int, 1 Fum Rec"
+   },
+   {
+    "slot": "D",
+    "name": "Sonny Styles",
+    "pos": "LB",
+    "nflTeam": "Was",
+    "proj": 6.77,
+    "pts": 10,
+    "stats": "1 Int, 6 Tack Ast, 2 Tack Solo"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Brock Bowers",
+    "pos": "TE",
+    "nflTeam": "LV",
+    "proj": 14.92,
+    "pts": 7,
+    "stats": "55 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Braelon Allen",
+    "pos": "RB",
+    "nflTeam": "NYJ",
+    "proj": 8.51,
+    "pts": 7.8,
+    "stats": "62 Rush Yds, 11 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Brandon Aiyuk",
+    "pos": "WR",
+    "nflTeam": "Was",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Jerry Jeudy",
+    "pos": "WR",
+    "nflTeam": "Cle",
+    "proj": 3.89,
+    "pts": 2.5,
+    "stats": "4 Rec, 1 Fum Lost, 15 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Isiah Pacheco",
+    "pos": "RB",
+    "nflTeam": "Det",
+    "proj": 8.39,
+    "pts": 10.48,
+    "stats": "57 Rush Yds, 57 Ret Yds, 20 Rec Yds"
+   },
+   {
+    "slot": "IR",
+    "name": "Brian Robinson Jr.",
+    "pos": "RB",
+    "nflTeam": "Atl",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "3": {
+  "team_id": "3",
+  "total": 81.2,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Joe Burrow",
+    "pos": "QB",
+    "nflTeam": "Cin",
+    "proj": 20.25,
+    "pts": 14.68,
+    "stats": "217 Pass Yds, 1 Rush TD, 20 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Christian McCaffrey",
+    "pos": "RB",
+    "nflTeam": "SF",
+    "proj": 16.94,
+    "pts": 12.1,
+    "stats": "69 Rush Yds, 37 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "RB",
+    "name": "Aaron Jones Sr.",
+    "pos": "RB",
+    "nflTeam": "Min",
+    "proj": 9.05,
+    "pts": 8.2,
+    "stats": "34 Rush Yds, 33 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Ja'Marr Chase",
+    "pos": "WR",
+    "nflTeam": "Cin",
+    "proj": 15.37,
+    "pts": 11.5,
+    "stats": "80 Rec Yds, 7 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Josh Downs",
+    "pos": "WR",
+    "nflTeam": "KC",
+    "proj": 9.03,
+    "pts": 3.2,
+    "stats": "17 Rec Yds, 2 Rec, 1 Tack Ast"
+   },
+   {
+    "slot": "TE",
+    "name": "Dalton Kincaid",
+    "pos": "TE",
+    "nflTeam": "Buf",
+    "proj": 7.59,
+    "pts": 5.8,
+    "stats": "38 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Denzel Boston",
+    "pos": "WR",
+    "nflTeam": "Cle",
+    "proj": 8.97,
+    "pts": 2.2,
+    "stats": "12 Rec Yds, 2 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Mack Hollins",
+    "pos": "WR",
+    "nflTeam": "NE",
+    "proj": 7.09,
+    "pts": 2.4,
+    "stats": "14 Rec Yds, 2 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Cairo Santos",
+    "pos": "K",
+    "nflTeam": "Chi",
+    "proj": 10.12,
+    "pts": 14.4,
+    "stats": "124 FG Yds, 2 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Bears",
+    "pos": "DEF",
+    "nflTeam": "Chi",
+    "proj": 13.34,
+    "pts": 3.22,
+    "stats": "2 Sack, Pts Allow 21-27, 11 Ret Yds"
+   },
+   {
+    "slot": "D",
+    "name": "Evan Williams",
+    "pos": "DB,S",
+    "nflTeam": "GB",
+    "proj": 7.54,
+    "pts": 3.5,
+    "stats": "2 Tack Solo, 3 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Kaelon Black",
+    "pos": "RB",
+    "nflTeam": "SF",
+    "proj": 4.18,
+    "pts": 12.5,
+    "stats": "1 Rush TD, 54 Rush Yds, 6 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Gunnar Helm",
+    "pos": "TE",
+    "nflTeam": "Ten",
+    "proj": 5.16,
+    "pts": 10.3,
+    "stats": "63 Rec Yds, 8 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Keaton Mitchell",
+    "pos": "RB",
+    "nflTeam": "LAC",
+    "proj": 6.98,
+    "pts": 3.8,
+    "stats": "95 Ret Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Darius Cooper",
+    "pos": "WR",
+    "nflTeam": "Phi",
+    "proj": 5.81,
+    "pts": 1.2,
+    "stats": "2 Rec, 2 Rec Yds"
+   },
+   {
+    "slot": "IR",
+    "name": "Malik Washington",
+    "pos": "WR",
+    "nflTeam": "Mia",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "4": {
+  "team_id": "4",
+  "total": 85.26,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Kirk Cousins",
+    "pos": "QB",
+    "nflTeam": "Min",
+    "proj": 16.6,
+    "pts": 6.54,
+    "stats": "266 Pass Yds, 2 Int, 1 Fum Lost"
+   },
+   {
+    "slot": "RB",
+    "name": "Jacory Croskey-Merritt",
+    "pos": "RB",
+    "nflTeam": "Was",
+    "proj": 10.45,
+    "pts": 14.9,
+    "stats": "130 Rush Yds, 1 Rec, 4 Rec Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Salvon Ahmed",
+    "pos": "RB",
+    "nflTeam": "Chi",
+    "proj": 5.32,
+    "pts": 2.5,
+    "stats": "15 Rush Yds, 1 Rec, 5 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Justin Jefferson",
+    "pos": "WR",
+    "nflTeam": "Min",
+    "proj": 15.78,
+    "pts": 12.8,
+    "stats": "83 Rec Yds, 7 Rec, 1 Tack Solo"
+   },
+   {
+    "slot": "WR",
+    "name": "Devaughn Vele",
+    "pos": "WR",
+    "nflTeam": "NO",
+    "proj": 7.53,
+    "pts": 4.6,
+    "stats": "31 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Tyler Warren",
+    "pos": "TE",
+    "nflTeam": "Ind",
+    "proj": 8.68,
+    "pts": 4.9,
+    "stats": "34 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Emeka Egbuka",
+    "pos": "WR",
+    "nflTeam": "TB",
+    "proj": 8.99,
+    "pts": 6.4,
+    "stats": "39 Rec Yds, 5 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Marvin Harrison Jr.",
+    "pos": "WR",
+    "nflTeam": "Hou",
+    "proj": 6.24,
+    "pts": 6.3,
+    "stats": "38 Rec Yds, 5 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Ryan Fitzgerald",
+    "pos": "K",
+    "nflTeam": "Car",
+    "proj": 9.23,
+    "pts": 11.2,
+    "stats": "7 PAT Made, 42 FG Yds"
+   },
+   {
+    "slot": "DEF",
+    "name": "Broncos",
+    "pos": "DEF",
+    "nflTeam": "Den",
+    "proj": 10.93,
+    "pts": 6.62,
+    "stats": "131 Ret Yds, Yds Allow 200-299, 1 Sack"
+   },
+   {
+    "slot": "D",
+    "name": "Fred Warner",
+    "pos": "LB",
+    "nflTeam": "SF",
+    "proj": 7.61,
+    "pts": 8.5,
+    "stats": "6 Tack Solo, 2 Pass Def, 1 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Quinshon Judkins",
+    "pos": "RB",
+    "nflTeam": "Cle",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Ollie Gordon II",
+    "pos": "RB",
+    "nflTeam": "Mia",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Jayden Daniels",
+    "pos": "QB",
+    "nflTeam": "Was",
+    "proj": 18.82,
+    "pts": 14.66,
+    "stats": "75 Rush Yds, 1 Pass TD, 79 Pass Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "CeeDee Lamb",
+    "pos": "WR",
+    "nflTeam": "Dal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Brandon Aubrey",
+    "pos": "K",
+    "nflTeam": "Dal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "5": {
+  "team_id": "5",
+  "total": 137.84,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Patrick Mahomes",
+    "pos": "QB",
+    "nflTeam": "KC",
+    "proj": 19.91,
+    "pts": 15.92,
+    "stats": "243 Pass Yds, 2 Pass TD, 22 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Derrick Henry",
+    "pos": "RB",
+    "nflTeam": "Bal",
+    "proj": 14.22,
+    "pts": 8.6,
+    "stats": "1 Rush TD, 26 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Breece Hall",
+    "pos": "RB",
+    "nflTeam": "NYJ",
+    "proj": 11.34,
+    "pts": 7.1,
+    "stats": "41 Rush Yds, 3 Rec, 15 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Chris Olave",
+    "pos": "WR",
+    "nflTeam": "NO",
+    "proj": 12.02,
+    "pts": 25.1,
+    "stats": "146 Rec Yds, 1 Rec TD, 7 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Drake London",
+    "pos": "WR",
+    "nflTeam": "Atl",
+    "proj": 10.93,
+    "pts": 23.6,
+    "stats": "126 Rec Yds, 1 Rec TD, 8 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Brenton Strange",
+    "pos": "TE",
+    "nflTeam": "Jax",
+    "proj": 7.41,
+    "pts": 0.5,
+    "stats": "1 Tack Ast"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "KC Concepcion Jr.",
+    "pos": "WR",
+    "nflTeam": "Cle",
+    "proj": 10.78,
+    "pts": 12.76,
+    "stats": "79 Rec Yds, 9 Rec, 9 Ret Yds"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Jaylen Wright",
+    "pos": "RB",
+    "nflTeam": "Mia",
+    "proj": 8.99,
+    "pts": 13.2,
+    "stats": "1 Rush TD, 36 Rec Yds, 21 Rush Yds"
+   },
+   {
+    "slot": "K",
+    "name": "Matt Gay",
+    "pos": "K",
+    "nflTeam": "LV",
+    "proj": 9.57,
+    "pts": 16.3,
+    "stats": "163 FG Yds"
+   },
+   {
+    "slot": "DEF",
+    "name": "Jaguars",
+    "pos": "DEF",
+    "nflTeam": "Jax",
+    "proj": 11.23,
+    "pts": 12.26,
+    "stats": "3 Sack, Pts Allow 7-13, 113 Ret Yds"
+   },
+   {
+    "slot": "D",
+    "name": "Devin Lloyd",
+    "pos": "LB",
+    "nflTeam": "Car",
+    "proj": 0,
+    "pts": 2.5,
+    "stats": "2 Tack Solo, 1 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Khalil Shakir",
+    "pos": "WR",
+    "nflTeam": "Buf",
+    "proj": 8.58,
+    "pts": 17.8,
+    "stats": "68 Rec Yds, 1 Rec TD, 9 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Will Shipley",
+    "pos": "RB",
+    "nflTeam": "Phi",
+    "proj": 5.44,
+    "pts": 2.6,
+    "stats": "40 Ret Yds, 1 Tack Solo"
+   },
+   {
+    "slot": "BN",
+    "name": "Samaje Perine",
+    "pos": "RB",
+    "nflTeam": "Cin",
+    "proj": 8.19,
+    "pts": 3.96,
+    "stats": "14 Rush Yds, 34 Ret Yds, 7 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Konata Mumpfield",
+    "pos": "WR",
+    "nflTeam": "LAR",
+    "proj": 9.24,
+    "pts": 7.2,
+    "stats": "47 Rec Yds, 5 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Deebo Samuel Sr.",
+    "pos": "WR",
+    "nflTeam": "SF",
+    "proj": 8.66,
+    "pts": 11.2,
+    "stats": "80 Rec Yds, 6 Rec, 2 Rush Yds"
+   }
+  ]
+ },
+ "6": {
+  "team_id": "6",
+  "total": 162.76,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "C.J. Stroud",
+    "pos": "QB",
+    "nflTeam": "Hou",
+    "proj": 18.62,
+    "pts": 15.26,
+    "stats": "254 Pass Yds, 1 Pass TD, 11 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "James Cook III",
+    "pos": "RB",
+    "nflTeam": "Buf",
+    "proj": 15.18,
+    "pts": 25.2,
+    "stats": "96 Rush Yds, 1 Rush TD, 1 Rec TD"
+   },
+   {
+    "slot": "RB",
+    "name": "RJ Harvey",
+    "pos": "RB",
+    "nflTeam": "Den",
+    "proj": 7.91,
+    "pts": 11.6,
+    "stats": "66 Rec Yds, 7 Rec, 15 Rush Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Stefon Diggs",
+    "pos": "WR",
+    "nflTeam": "Was",
+    "proj": 10.7,
+    "pts": 6.8,
+    "stats": "48 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Jaxon Smith-Njigba",
+    "pos": "WR",
+    "nflTeam": "Sea",
+    "proj": 19.37,
+    "pts": 40.6,
+    "stats": "3 Rec TD, 171 Rec Yds, 7 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Travis Kelce",
+    "pos": "TE",
+    "nflTeam": "KC",
+    "proj": 9.95,
+    "pts": 20.5,
+    "stats": "100 Rec Yds, 1 Rec TD, 7 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "DK Metcalf",
+    "pos": "WR",
+    "nflTeam": "Pit",
+    "proj": 8.02,
+    "pts": 10.6,
+    "stats": "91 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Audric Estime",
+    "pos": "RB",
+    "nflTeam": "NO",
+    "proj": 7.3,
+    "pts": 4.32,
+    "stats": "63 Ret Yds, 1 Tack Solo, 8 Rush Yds"
+   },
+   {
+    "slot": "K",
+    "name": "Drew Stevens",
+    "pos": "K",
+    "nflTeam": "Was",
+    "proj": 8.46,
+    "pts": 10.7,
+    "stats": "87 FG Yds, 1 PAT Made, 1 Tack Solo"
+   },
+   {
+    "slot": "DEF",
+    "name": "Browns",
+    "pos": "DEF",
+    "nflTeam": "Cle",
+    "proj": 12.53,
+    "pts": 8.18,
+    "stats": "Pts Allow 7-13, 1 Blk Kick, Yds Allow 200-299"
+   },
+   {
+    "slot": "D",
+    "name": "Nakobe Dean",
+    "pos": "LB",
+    "nflTeam": "LV",
+    "proj": 8.54,
+    "pts": 9,
+    "stats": "8 Tack Solo, 2 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Parker Washington",
+    "pos": "WR",
+    "nflTeam": "Jax",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Ameer Abdullah",
+    "pos": "RB",
+    "nflTeam": "Jax",
+    "proj": 5.12,
+    "pts": 2.6,
+    "stats": "65 Ret Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Pat Freiermuth",
+    "pos": "TE",
+    "nflTeam": "Pit",
+    "proj": 5.77,
+    "pts": 7.2,
+    "stats": "52 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Keenan Allen",
+    "pos": "WR",
+    "nflTeam": "SF",
+    "proj": 5.9,
+    "pts": 4.4,
+    "stats": "29 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Shedeur Sanders",
+    "pos": "QB",
+    "nflTeam": "Cle",
+    "proj": 16.32,
+    "pts": 15.7,
+    "stats": "235 Pass Yds, 1 Pass TD, 23 Rush Yds"
+   },
+   {
+    "slot": "IR",
+    "name": "Michael Wilson",
+    "pos": "WR",
+    "nflTeam": "Ari",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "7": {
+  "team_id": "7",
+  "total": 139.58,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Sam Darnold",
+    "pos": "QB",
+    "nflTeam": "Sea",
+    "proj": 15.3,
+    "pts": 29.36,
+    "stats": "5 Pass TD, 234 Pass Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Jordan Mason",
+    "pos": "RB",
+    "nflTeam": "Min",
+    "proj": 8.99,
+    "pts": 10.5,
+    "stats": "1 Rush TD, 38 Rush Yds, 1 Rec"
+   },
+   {
+    "slot": "RB",
+    "name": "Woody Marks",
+    "pos": "RB",
+    "nflTeam": "Hou",
+    "proj": 11.94,
+    "pts": 7,
+    "stats": "40 Rush Yds, 3 Rec, 15 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "DJ Moore",
+    "pos": "WR",
+    "nflTeam": "Buf",
+    "proj": 10.68,
+    "pts": 16.5,
+    "stats": "98 Rec Yds, 1 Rec TD, 7 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Caleb Douglas",
+    "pos": "WR",
+    "nflTeam": "Mia",
+    "proj": 9.08,
+    "pts": 10.9,
+    "stats": "1 Rec TD, 34 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "T.J. Hockenson",
+    "pos": "TE",
+    "nflTeam": "Min",
+    "proj": 9.04,
+    "pts": 8.3,
+    "stats": "48 Rec Yds, 5 Rec, 1 Tack Solo"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Zach Charbonnet",
+    "pos": "RB",
+    "nflTeam": "Sea",
+    "proj": 14.76,
+    "pts": 15.9,
+    "stats": "65 Rush Yds, 1 Rec TD, 24 Rec Yds"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Justice Hill",
+    "pos": "RB",
+    "nflTeam": "Bal",
+    "proj": 6.61,
+    "pts": 13.6,
+    "stats": "84 Rush Yds, 55 Ret Yds, 3 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Cam Little",
+    "pos": "K",
+    "nflTeam": "Jax",
+    "proj": 9.92,
+    "pts": 8,
+    "stats": "50 FG Yds, 3 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Seahawks",
+    "pos": "DEF",
+    "nflTeam": "Sea",
+    "proj": 12.21,
+    "pts": 19.52,
+    "stats": "6 Sack, 2 Int, Pts Allow 7-13"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Makai Lemon",
+    "pos": "WR",
+    "nflTeam": "Phi",
+    "proj": 6.83,
+    "pts": 6.7,
+    "stats": "47 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "George Pickens",
+    "pos": "WR",
+    "nflTeam": "Dal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Chase Brown",
+    "pos": "RB",
+    "nflTeam": "Cin",
+    "proj": 9.46,
+    "pts": 19,
+    "stats": "80 Rush Yds, 1 Rush TD, 30 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "J.K. Dobbins",
+    "pos": "RB",
+    "nflTeam": "Jax",
+    "proj": 2.86,
+    "pts": 10.7,
+    "stats": "1 Rush TD, 47 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Michael Pittman Jr.",
+    "pos": "WR",
+    "nflTeam": "Pit",
+    "proj": 4.28,
+    "pts": 1.2,
+    "stats": "7 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Omar Cooper Jr.",
+    "pos": "WR",
+    "nflTeam": "NYJ",
+    "proj": 7.4,
+    "pts": 3.4,
+    "stats": "19 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "IR",
+    "name": "Drake Maye",
+    "pos": "QB",
+    "nflTeam": "NE",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "8": {
+  "team_id": "8",
+  "total": 85.52,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Joe Milton",
+    "pos": "QB",
+    "nflTeam": "Phi",
+    "proj": 17.56,
+    "pts": 2.96,
+    "stats": "69 Pass Yds, 12 Rush Yds, 1 Int"
+   },
+   {
+    "slot": "RB",
+    "name": "Jonathan Taylor",
+    "pos": "RB",
+    "nflTeam": "Ind",
+    "proj": 16.34,
+    "pts": 22.5,
+    "stats": "107 Rush Yds, 1 Rec TD, 28 Rec Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Sione Vaki",
+    "pos": "RB",
+    "nflTeam": "Det",
+    "proj": 14.73,
+    "pts": 5.4,
+    "stats": "36 Rush Yds, 2 Rec, 8 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "DeVonta Smith",
+    "pos": "WR",
+    "nflTeam": "Phi",
+    "proj": 14.47,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "WR",
+    "name": "Anthony Gould",
+    "pos": "WR",
+    "nflTeam": "Ind",
+    "proj": 8.22,
+    "pts": 13.7,
+    "stats": "1 Rec TD, 95 Ret Yds, 24 Rec Yds"
+   },
+   {
+    "slot": "TE",
+    "name": "George Kittle",
+    "pos": "TE",
+    "nflTeam": "SF",
+    "proj": 10.41,
+    "pts": 9.5,
+    "stats": "1 Rec TD, 20 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Garrett Wilson",
+    "pos": "WR",
+    "nflTeam": "NYJ",
+    "proj": 11.01,
+    "pts": 7.1,
+    "stats": "46 Rec Yds, 5 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Tee Higgins",
+    "pos": "WR",
+    "nflTeam": "Cin",
+    "proj": 12.68,
+    "pts": 6.1,
+    "stats": "46 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Cameron Dicker",
+    "pos": "K",
+    "nflTeam": "LAC",
+    "proj": 8.62,
+    "pts": 5,
+    "stats": "5 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Lions",
+    "pos": "DEF",
+    "nflTeam": "Det",
+    "proj": 10.32,
+    "pts": 7.26,
+    "stats": "4 Sack, 63 Ret Yds, Pts Allow 21-27"
+   },
+   {
+    "slot": "D",
+    "name": "Mike Green",
+    "pos": "LB,DE",
+    "nflTeam": "Bal",
+    "proj": 3.98,
+    "pts": 6,
+    "stats": "5 Tack Solo, 2 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Rico Dowdle",
+    "pos": "RB",
+    "nflTeam": "Pit",
+    "proj": 7.11,
+    "pts": 3.5,
+    "stats": "3 Rec, 8 Rush Yds, 7 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Simi Fehoko",
+    "pos": "WR",
+    "nflTeam": "Ari",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Tyler Allgeier",
+    "pos": "RB",
+    "nflTeam": "Ari",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "KaVontae Turpin",
+    "pos": "WR",
+    "nflTeam": "Dal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Commanders",
+    "pos": "DEF",
+    "nflTeam": "Was",
+    "proj": 9.77,
+    "pts": 7.9,
+    "stats": "1 Int, Pts Allow 14-20, 95 Ret Yds"
+   },
+   {
+    "slot": "IR",
+    "name": "Kenny Gainwell",
+    "pos": "RB",
+    "nflTeam": "TB",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "IR",
+    "name": "Lamar Jackson",
+    "pos": "QB",
+    "nflTeam": "Bal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "9": {
+  "team_id": "9",
+  "total": 115.42,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Fernando Mendoza",
+    "pos": "QB",
+    "nflTeam": "LV",
+    "proj": 18.55,
+    "pts": 10.34,
+    "stats": "211 Pass Yds, 19 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Emmett Johnson",
+    "pos": "RB",
+    "nflTeam": "KC",
+    "proj": 6.47,
+    "pts": 9.92,
+    "stats": "188 Ret Yds, 4 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Bucky Irving",
+    "pos": "RB",
+    "nflTeam": "TB",
+    "proj": 17.76,
+    "pts": 7.8,
+    "stats": "48 Rush Yds, 4 Rec, 10 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Jameson Williams",
+    "pos": "WR",
+    "nflTeam": "Det",
+    "proj": 13.37,
+    "pts": 29.5,
+    "stats": "132 Rec Yds, 1 Rush TD, 1 Rec TD"
+   },
+   {
+    "slot": "WR",
+    "name": "Tre Tucker",
+    "pos": "WR",
+    "nflTeam": "LV",
+    "proj": 9.19,
+    "pts": 17.2,
+    "stats": "87 Rec Yds, 1 Rec TD, 5 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Sam LaPorta",
+    "pos": "TE",
+    "nflTeam": "Det",
+    "proj": 10.76,
+    "pts": 4.3,
+    "stats": "28 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Rhamondre Stevenson",
+    "pos": "RB",
+    "nflTeam": "NE",
+    "proj": 13.81,
+    "pts": 5.5,
+    "stats": "34 Rush Yds, 4 Rec, 1 Rec Yds"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Hunter Henry",
+    "pos": "TE",
+    "nflTeam": "NE",
+    "proj": 6.54,
+    "pts": 5.8,
+    "stats": "43 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Jake Bates",
+    "pos": "K",
+    "nflTeam": "Det",
+    "proj": 10.56,
+    "pts": 9.8,
+    "stats": "58 FG Yds, 4 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Chiefs",
+    "pos": "DEF",
+    "nflTeam": "KC",
+    "proj": 9.08,
+    "pts": 9.76,
+    "stats": "188 Ret Yds, 2 Sack, 1 Fum Rec"
+   },
+   {
+    "slot": "D",
+    "name": "Amani Hooker",
+    "pos": "DB,S",
+    "nflTeam": "Buf",
+    "proj": 7.74,
+    "pts": 5.5,
+    "stats": "3 Tack Solo, 3 Tack Ast, 1 Pass Def"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "DeMario Douglas",
+    "pos": "WR",
+    "nflTeam": "NE",
+    "proj": 6.62,
+    "pts": 6.6,
+    "stats": "51 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Dak Prescott",
+    "pos": "QB",
+    "nflTeam": "Dal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Quentin Johnston",
+    "pos": "WR",
+    "nflTeam": "LAC",
+    "proj": 6.71,
+    "pts": 23.1,
+    "stats": "136 Rec Yds, 1 Rec TD, 5 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Mike Gesicki",
+    "pos": "TE",
+    "nflTeam": "Cin",
+    "proj": 5.17,
+    "pts": 4.9,
+    "stats": "39 Rec Yds, 2 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Rams",
+    "pos": "DEF",
+    "nflTeam": "LAR",
+    "proj": 8.34,
+    "pts": 5.88,
+    "stats": "144 Ret Yds, 1 Sack, Pts Allow 21-27"
+   },
+   {
+    "slot": "IR",
+    "name": "Davante Adams",
+    "pos": "WR",
+    "nflTeam": "LAR",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "IR",
+    "name": "De'Von Achane",
+    "pos": "RB",
+    "nflTeam": "Mia",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "10": {
+  "team_id": "10",
+  "total": 125.86,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Josh Allen",
+    "pos": "QB",
+    "nflTeam": "Buf",
+    "proj": 20.72,
+    "pts": 36.14,
+    "stats": "4 Pass TD, 256 Pass Yds, 1 Rush TD"
+   },
+   {
+    "slot": "RB",
+    "name": "Jahmyr Gibbs",
+    "pos": "RB",
+    "nflTeam": "Det",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "RB",
+    "name": "Kyren Williams",
+    "pos": "RB",
+    "nflTeam": "LAR",
+    "proj": 9.29,
+    "pts": 3.5,
+    "stats": "35 Rush Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Jakobi Meyers",
+    "pos": "WR",
+    "nflTeam": "Jax",
+    "proj": 10.21,
+    "pts": 19.3,
+    "stats": "88 Rec Yds, 1 Rec TD, 9 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Malik Nabers",
+    "pos": "WR",
+    "nflTeam": "NYG",
+    "proj": 10.33,
+    "pts": 10.1,
+    "stats": "66 Rec Yds, 7 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Darren Waller",
+    "pos": "TE",
+    "nflTeam": "Car",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Tony Pollard",
+    "pos": "RB",
+    "nflTeam": "Ten",
+    "proj": 15.18,
+    "pts": 22.3,
+    "stats": "62 Rush Yds, 1 Rush TD, 1 Rec TD"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Rashid Shaheed",
+    "pos": "WR",
+    "nflTeam": "Sea",
+    "proj": 8.03,
+    "pts": 7.82,
+    "stats": "103 Ret Yds, 17 Rec Yds, 2 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Wil Lutz",
+    "pos": "K",
+    "nflTeam": "Den",
+    "proj": 8.83,
+    "pts": 12.3,
+    "stats": "113 FG Yds, 1 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Steelers",
+    "pos": "DEF",
+    "nflTeam": "Pit",
+    "proj": 8.72,
+    "pts": 8.9,
+    "stats": "145 Ret Yds, 1 Int, 1 Fum Rec"
+   },
+   {
+    "slot": "D",
+    "name": "Foyesade Oluokun",
+    "pos": "LB",
+    "nflTeam": "Jax",
+    "proj": 7.24,
+    "pts": 5.5,
+    "stats": "3 Tack Solo, 5 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Xavier Hutchinson",
+    "pos": "WR",
+    "nflTeam": "Hou",
+    "proj": 7.33,
+    "pts": 13.7,
+    "stats": "1 Rec TD, 47 Rec Yds, 6 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Elic Ayomanor",
+    "pos": "WR",
+    "nflTeam": "Ten",
+    "proj": 6.9,
+    "pts": 5.9,
+    "stats": "38 Rec Yds, 4 Rec, 1 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Cooper Kupp",
+    "pos": "WR",
+    "nflTeam": "Sea",
+    "proj": 4.8,
+    "pts": 6.7,
+    "stats": "1 Rec TD, 1 Rec, 2 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Marvin Mims Jr.",
+    "pos": "WR",
+    "nflTeam": "Den",
+    "proj": 5.69,
+    "pts": 0.16,
+    "stats": "4 Ret Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Cade Otton",
+    "pos": "TE",
+    "nflTeam": "TB",
+    "proj": 5.79,
+    "pts": 17,
+    "stats": "65 Rec Yds, 1 Rec TD, 9 Rec"
+   },
+   {
+    "slot": "IR",
+    "name": "Tyler Shough",
+    "pos": "QB",
+    "nflTeam": "NO",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "11": {
+  "team_id": "11",
+  "total": 117.22,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Jared Goff",
+    "pos": "QB",
+    "nflTeam": "Det",
+    "proj": 22.21,
+    "pts": 25.84,
+    "stats": "286 Pass Yds, 2 Pass TD, 1 Rush TD"
+   },
+   {
+    "slot": "RB",
+    "name": "Travis Etienne Jr.",
+    "pos": "RB",
+    "nflTeam": "NO",
+    "proj": 9.94,
+    "pts": 13.4,
+    "stats": "1 Rush TD, 37 Rec Yds, 22 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Cam Skattebo",
+    "pos": "RB",
+    "nflTeam": "NYG",
+    "proj": 7.77,
+    "pts": 5.7,
+    "stats": "45 Rush Yds, 7 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Tetairoa McMillan",
+    "pos": "WR",
+    "nflTeam": "Car",
+    "proj": 13.14,
+    "pts": 15.6,
+    "stats": "71 Rec Yds, 1 Rec TD, 5 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Rashee Rice",
+    "pos": "WR",
+    "nflTeam": "KC",
+    "proj": 9.72,
+    "pts": 4,
+    "stats": "25 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Dalton Schultz",
+    "pos": "TE",
+    "nflTeam": "Hou",
+    "proj": 5.5,
+    "pts": 4.6,
+    "stats": "31 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Rome Odunze",
+    "pos": "WR",
+    "nflTeam": "Chi",
+    "proj": 12.17,
+    "pts": 9.3,
+    "stats": "63 Rec Yds, 4 Rec, 1 Tack Solo"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Jaylen Waddle",
+    "pos": "WR",
+    "nflTeam": "Den",
+    "proj": 8.3,
+    "pts": 7.7,
+    "stats": "57 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Jason Myers",
+    "pos": "K",
+    "nflTeam": "Sea",
+    "proj": 10.14,
+    "pts": 8,
+    "stats": "5 PAT Made, 30 FG Yds"
+   },
+   {
+    "slot": "DEF",
+    "name": "49ers",
+    "pos": "DEF",
+    "nflTeam": "SF",
+    "proj": 10,
+    "pts": 13.08,
+    "stats": "4 Sack, 2 Int, Pts Allow 7-13"
+   },
+   {
+    "slot": "D",
+    "name": "Travis Hunter",
+    "pos": "WR,CB",
+    "nflTeam": "Jax",
+    "proj": 8.67,
+    "pts": 10,
+    "stats": "5 Tack Solo, 1 Int, 2 Pass Def"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Trey McBride",
+    "pos": "TE",
+    "nflTeam": "Ari",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Javonte Williams",
+    "pos": "RB",
+    "nflTeam": "Dal",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Rachaad White",
+    "pos": "RB",
+    "nflTeam": "Was",
+    "proj": 2.82,
+    "pts": 5.84,
+    "stats": "71 Ret Yds, 21 Rush Yds, 1 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Bryce Young",
+    "pos": "QB",
+    "nflTeam": "Car",
+    "proj": 19.17,
+    "pts": 28.18,
+    "stats": "4 Pass TD, 312 Pass Yds, -3 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Nick Bolton",
+    "pos": "LB",
+    "nflTeam": "KC",
+    "proj": 7.49,
+    "pts": 7,
+    "stats": "5 Tack Solo, 4 Tack Ast"
+   }
+  ]
+ },
+ "12": {
+  "team_id": "12",
+  "total": 114.56,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Trevor Lawrence",
+    "pos": "QB",
+    "nflTeam": "Jax",
+    "proj": 16.84,
+    "pts": 11.2,
+    "stats": "175 Pass Yds, 1 Pass TD, 1 Fum Lost"
+   },
+   {
+    "slot": "RB",
+    "name": "Saquon Barkley",
+    "pos": "RB",
+    "nflTeam": "Phi",
+    "proj": 11.54,
+    "pts": 5.6,
+    "stats": "43 Rush Yds, 8 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "RB",
+    "name": "Ashton Jeanty",
+    "pos": "RB",
+    "nflTeam": "LV",
+    "proj": 14.56,
+    "pts": 10.5,
+    "stats": "54 Rush Yds, 29 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Nico Collins",
+    "pos": "WR",
+    "nflTeam": "Hou",
+    "proj": 12.13,
+    "pts": 11.8,
+    "stats": "83 Rec Yds, 7 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Carnell Tate",
+    "pos": "WR",
+    "nflTeam": "Ten",
+    "proj": 13.67,
+    "pts": 21.2,
+    "stats": "112 Rec Yds, 1 Rec TD, 6 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Isaiah Likely",
+    "pos": "TE",
+    "nflTeam": "NYG",
+    "proj": 9.34,
+    "pts": 17.1,
+    "stats": "66 Rec Yds, 1 Rec TD, 7 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Tank Dell",
+    "pos": "WR",
+    "nflTeam": "Hou",
+    "proj": 7.09,
+    "pts": 4.5,
+    "stats": "30 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Mike Evans",
+    "pos": "WR",
+    "nflTeam": "SF",
+    "proj": 11.05,
+    "pts": 2.3,
+    "stats": "18 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Ka'imi Fairbairn",
+    "pos": "K",
+    "nflTeam": "Hou",
+    "proj": 9.77,
+    "pts": 15,
+    "stats": "140 FG Yds, 1 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Raiders",
+    "pos": "DEF",
+    "nflTeam": "LV",
+    "proj": 12.11,
+    "pts": 6.86,
+    "stats": "3 Sack, 1 Int, 93 Ret Yds"
+   },
+   {
+    "slot": "D",
+    "name": "Josiah Trotter",
+    "pos": "LB",
+    "nflTeam": "TB",
+    "proj": 6.97,
+    "pts": 8.5,
+    "stats": "5 Tack Ast, 2 Tack Solo, 1 Fum Rec"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Treylon Burks",
+    "pos": "WR",
+    "nflTeam": "Was",
+    "proj": 7.39,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Chig Okonkwo",
+    "pos": "TE",
+    "nflTeam": "Was",
+    "proj": 7.51,
+    "pts": 2.7,
+    "stats": "3 Rec, 12 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Kyle Pitts Sr.",
+    "pos": "TE",
+    "nflTeam": "Atl",
+    "proj": 5.79,
+    "pts": 4.8,
+    "stats": "28 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Jordan Addison",
+    "pos": "WR",
+    "nflTeam": "Min",
+    "proj": 8.19,
+    "pts": 8,
+    "stats": "60 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Tyrone Tracy Jr.",
+    "pos": "RB",
+    "nflTeam": "NYG",
+    "proj": 3.82,
+    "pts": 1.7,
+    "stats": "7 Rec Yds, 5 Rush Yds, 1 Rec"
+   }
+  ]
+ },
+ "13": {
+  "team_id": "13",
+  "total": 99.82,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Bo Nix",
+    "pos": "QB",
+    "nflTeam": "Den",
+    "proj": 15.93,
+    "pts": 18.16,
+    "stats": "314 Pass Yds, 1 Pass TD, 1 2-PT"
+   },
+   {
+    "slot": "RB",
+    "name": "Jaylen Warren",
+    "pos": "RB",
+    "nflTeam": "Pit",
+    "proj": 12.32,
+    "pts": 7.9,
+    "stats": "42 Rush Yds, 22 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "RB",
+    "name": "Bijan Robinson",
+    "pos": "RB",
+    "nflTeam": "Atl",
+    "proj": 20.22,
+    "pts": 12.9,
+    "stats": "1 Rec TD, 31 Rush Yds, 23 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Pat Bryant",
+    "pos": "WR",
+    "nflTeam": "Den",
+    "proj": 7.8,
+    "pts": 16.9,
+    "stats": "79 Rec Yds, 1 Rec TD, 4 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Courtland Sutton",
+    "pos": "WR",
+    "nflTeam": "Den",
+    "proj": 4.91,
+    "pts": 4.5,
+    "stats": "1 2-PT, 15 Rec Yds, 2 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Tyler Higbee",
+    "pos": "TE",
+    "nflTeam": "LAR",
+    "proj": 6.45,
+    "pts": 5.2,
+    "stats": "37 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Austin Ekeler",
+    "pos": "RB",
+    "nflTeam": "Was",
+    "proj": 5.71,
+    "pts": 10.26,
+    "stats": "1 Rush TD, 26 Rush Yds, 24 Ret Yds"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Adonai Mitchell",
+    "pos": "WR",
+    "nflTeam": "NYJ",
+    "proj": 7.12,
+    "pts": 6.6,
+    "stats": "1 Rec TD, 1 Rec, 1 Rec Yds"
+   },
+   {
+    "slot": "K",
+    "name": "Chase McLaughlin",
+    "pos": "K",
+    "nflTeam": "TB",
+    "proj": 8.91,
+    "pts": 3,
+    "stats": "3 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Panthers",
+    "pos": "DEF",
+    "nflTeam": "Car",
+    "proj": 11.83,
+    "pts": 9.9,
+    "stats": "2 Int, 3 Sack, 145 Ret Yds"
+   },
+   {
+    "slot": "D",
+    "name": "Demetrius Knight Jr.",
+    "pos": "LB",
+    "nflTeam": "Cin",
+    "proj": 6.54,
+    "pts": 4.5,
+    "stats": "5 Tack Ast, 1 Tack Solo, 1 Pass Def"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Kalif Raymond",
+    "pos": "WR",
+    "nflTeam": "Chi",
+    "proj": 6.9,
+    "pts": 13.94,
+    "stats": "1 Rec TD, 55 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "David Montgomery",
+    "pos": "RB",
+    "nflTeam": "Hou",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Juwan Johnson",
+    "pos": "TE",
+    "nflTeam": "NO",
+    "proj": 4.68,
+    "pts": 10,
+    "stats": "70 Rec Yds, 6 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Colston Loveland",
+    "pos": "TE",
+    "nflTeam": "Chi",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "BN",
+    "name": "Dontayvion Wicks",
+    "pos": "WR",
+    "nflTeam": "Phi",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   },
+   {
+    "slot": "IR",
+    "name": "A.J. Brown",
+    "pos": "WR",
+    "nflTeam": "NE",
+    "proj": 0,
+    "pts": 0,
+    "stats": ""
+   }
+  ]
+ },
+ "14": {
+  "team_id": "14",
+  "total": 137.66,
+  "starters": [
+   {
+    "slot": "QB",
+    "name": "Brock Purdy",
+    "pos": "QB",
+    "nflTeam": "SF",
+    "proj": 19.61,
+    "pts": 19.48,
+    "stats": "217 Pass Yds, 2 Pass TD, 28 Rush Yds"
+   },
+   {
+    "slot": "RB",
+    "name": "Jonah Coleman",
+    "pos": "RB",
+    "nflTeam": "Den",
+    "proj": 13.02,
+    "pts": 10.4,
+    "stats": "1 Rush TD, 39 Rush Yds, 1 Rec"
+   },
+   {
+    "slot": "RB",
+    "name": "Kyle Monangai",
+    "pos": "RB",
+    "nflTeam": "Chi",
+    "proj": 15.64,
+    "pts": 15.7,
+    "stats": "82 Rush Yds, 1 Rush TD, 10 Rec Yds"
+   },
+   {
+    "slot": "WR",
+    "name": "Jalen Coker",
+    "pos": "WR",
+    "nflTeam": "Car",
+    "proj": 11,
+    "pts": 13,
+    "stats": "90 Rec Yds, 8 Rec"
+   },
+   {
+    "slot": "WR",
+    "name": "Zay Flowers",
+    "pos": "WR",
+    "nflTeam": "Bal",
+    "proj": 14.03,
+    "pts": 17.8,
+    "stats": "104 Rec Yds, 1 Rec TD, 4 Rec"
+   },
+   {
+    "slot": "TE",
+    "name": "Tucker Kraft",
+    "pos": "TE",
+    "nflTeam": "GB",
+    "proj": 0,
+    "pts": 6.7,
+    "stats": "47 Rec Yds, 4 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Blake Corum",
+    "pos": "RB",
+    "nflTeam": "LAR",
+    "proj": 15.94,
+    "pts": 11.6,
+    "stats": "93 Rush Yds, 18 Rec Yds, 1 Rec"
+   },
+   {
+    "slot": "W/R/T",
+    "name": "Josh Jacobs",
+    "pos": "RB",
+    "nflTeam": "GB",
+    "proj": 13.45,
+    "pts": 16.6,
+    "stats": "76 Rush Yds, 1 Rush TD, 3 Rec"
+   },
+   {
+    "slot": "K",
+    "name": "Tyler Bass",
+    "pos": "K",
+    "nflTeam": "Buf",
+    "proj": 9.48,
+    "pts": 4,
+    "stats": "4 PAT Made"
+   },
+   {
+    "slot": "DEF",
+    "name": "Buccaneers",
+    "pos": "DEF",
+    "nflTeam": "TB",
+    "proj": 9.83,
+    "pts": 14.38,
+    "stats": "1 TD, 2 Fum Rec, 1 Int"
+   },
+   {
+    "slot": "D",
+    "name": "Arvell Reese",
+    "pos": "LB,DE",
+    "nflTeam": "NYG",
+    "proj": 6.94,
+    "pts": 8,
+    "stats": "6 Tack Solo, 4 Tack Ast"
+   }
+  ],
+  "bench": [
+   {
+    "slot": "BN",
+    "name": "Omarion Hampton",
+    "pos": "RB",
+    "nflTeam": "LAC",
+    "proj": 13.55,
+    "pts": 12.4,
+    "stats": "1 Rush TD, 52 Rush Yds, 7 Rec Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Josh Cameron",
+    "pos": "WR",
+    "nflTeam": "Jax",
+    "proj": 8.29,
+    "pts": 7.4,
+    "stats": "49 Rec Yds, 5 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Jordyn Tyson",
+    "pos": "WR",
+    "nflTeam": "NO",
+    "proj": 6.88,
+    "pts": 11.1,
+    "stats": "1 Rec TD, 26 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "BN",
+    "name": "Cam Ward",
+    "pos": "QB",
+    "nflTeam": "Ten",
+    "proj": 17.74,
+    "pts": 21.54,
+    "stats": "256 Pass Yds, 2 Pass TD, 33 Rush Yds"
+   },
+   {
+    "slot": "BN",
+    "name": "Michael Mayer",
+    "pos": "TE",
+    "nflTeam": "LV",
+    "proj": 5.56,
+    "pts": 4.2,
+    "stats": "27 Rec Yds, 3 Rec"
+   },
+   {
+    "slot": "IR",
+    "name": "Tank Bigsby",
+    "pos": "RB",
+    "nflTeam": "Phi",
+    "proj": 4.52,
+    "pts": 0.5,
+    "stats": "5 Rush Yds"
+   },
+   {
+    "slot": "IR",
+    "name": "Bhayshul Tuten",
+    "pos": "RB",
+    "nflTeam": "Jax",
+    "proj": 11.54,
+    "pts": 13.9,
+    "stats": "79 Rush Yds, 1 Rush TD"
+   }
+  ]
+ }
+}
