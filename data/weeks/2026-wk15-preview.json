@@ -1,0 +1,27 @@
+{
+ "season": 2026,
+ "week": 15,
+ "scraped_at": "2026-12-15T11:40:00Z",
+ "source": "Yahoo league home page (bracket + projections) and /f1/675504/matchup?week=15 for the two quarterfinals, read Tuesday morning",
+ "projections": {"2": 144.09, "10": 105.37, "1": 100.91, "6": 128.02, "4": 108.03, "5": 109.11, "12": 123.49, "3": 127.40, "8": 108.41, "9": 118.66, "11": 122.91, "14": 141.16},
+ "games": [
+  {"round": "quarterfinal", "a": "1", "b": "6", "seeds": [3, 6]},
+  {"round": "quarterfinal", "a": "5", "b": "4", "seeds": [4, 5]}
+ ],
+ "alerts": {
+  "1": [
+   {"kind": "zero", "slot": "W/R/T", "name": "Chris Rodriguez Jr.", "proj": 0.0, "status": "NA", "fix": "Harrison Wallace III", "fix_proj": 8.17},
+   {"kind": "swap", "slot": "W/R/T", "name": "Kaytron Allen", "proj": 2.13, "fix": "Emanuel Wilson", "fix_proj": 5.68}
+  ],
+  "5": [
+   {"kind": "zero", "slot": "D", "name": "Devin Lloyd", "proj": 0.0, "status": "O", "fix": "a waiver linebacker", "fix_proj": 5.0},
+   {"kind": "swap", "slot": "W/R/T", "name": "Jaylen Wright", "proj": 7.02, "fix": "Khalil Shakir", "fix_proj": 10.44}
+  ],
+  "4": [
+   {"kind": "swap", "slot": "WR", "name": "Devaughn Vele", "proj": 6.04, "fix": "CeeDee Lamb", "fix_proj": 15.98},
+   {"kind": "swap", "slot": "QB", "name": "Kirk Cousins", "proj": 17.22, "fix": "Jayden Daniels", "fix_proj": 20.19},
+   {"kind": "swap", "slot": "K", "name": "Ryan Fitzgerald", "proj": 8.94, "fix": "Brandon Aubrey", "fix_proj": 9.35}
+  ],
+  "6": []
+ }
+}

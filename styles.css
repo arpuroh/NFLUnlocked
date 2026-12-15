@@ -609,6 +609,8 @@ a { color: inherit; text-decoration: none; }
 .wk-hero .reel-jump { margin-top: 20px; }
 .dark .btn-ghost.reel-jump { color: var(--paper); border-color: #4A4645; }
 .dark .btn-ghost.reel-jump:hover { border-color: var(--red-bright); color: var(--white); }
+.dark .btn-ghost.wk-link { color: var(--paper); border-color: #4A4645; }
+.dark .btn-ghost.wk-link:hover { border-color: var(--red-bright); color: var(--white); }
 
 /* nine nav items: the league id gives way before the nav does */
 

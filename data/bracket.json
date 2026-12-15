@@ -1,0 +1,1537 @@
+{
+ "season": 2026,
+ "week": 15,
+ "after_week": 14,
+ "built_at": "2026-12-15T11:34:03.210871+00:00",
+ "headline": "Barrett Against The Field Is 59 to 41.",
+ "kicker": "(Preseason 10th. Now 26-2, 14-0 against the median and 146.5 a week. The 6 seed is the second-best team in the bracket, and the 2 seed has never played a playoff game.)",
+ "lede": "Fourteen weeks are done and six teams are left. Barrett scored more than anybody, lost twice, and gets a week off. Chris finished last on Yahoo in 2024 and 2025 and is now the 2 seed. Darrius got in at 14-14 on points and is a 64% favourite in his first game. Greg (Miley) won five straight and missed by fourteen cents. The preseason No. 1 is the 14 seed. Here is how the next three weeks work, who should win, and who already lost.",
+ "format": [
+  {
+   "title": "Six of fourteen, three weeks",
+   "text": "Weeks 15, 16 and 17. Seeds went by record, then points for, which is how Darrius (14-14, 1,905.78) got the 6 seed over Greg (Miley) (14-14, 1,708.72)."
+  },
+  {
+   "title": "Byes for the top two",
+   "text": "Barrett and Chris sit out Week 15. Whatever they score this week counts for nothing. Their first game is the semifinal."
+  },
+  {
+   "title": "No reseeding",
+   "text": "The bracket is fixed. The 1 seed gets the 4/5 winner and the 2 seed gets the 3/6 winner, whoever wins. So if Darrius wins as the 6, he goes to Chris, not Barrett."
+  },
+  {
+   "title": "No median game",
+   "text": "The median ended with the regular season. Playoff games are one head-to-head game a week. Win and move on, lose and you are done."
+  },
+  {
+   "title": "Everybody else",
+   "text": "Seeds 7 to 12 play Yahoo's consolation bracket for nothing in particular. Seeds 12, 13 and 14 play the Sacco Bowl, which is very much for something."
+  }
+ ],
+ "dates": [
+  {
+   "week": 15,
+   "dates": "Dec 15 – 21",
+   "round": "Quarterfinals",
+   "what": "3 v 6 and 4 v 5. Barrett and Chris on byes."
+  },
+  {
+   "week": 16,
+   "dates": "Dec 22 – 28",
+   "round": "Semifinals",
+   "what": "1 v the 4/5 winner. 2 v the 3/6 winner."
+  },
+  {
+   "week": 17,
+   "dates": "Dec 29 – Jan 4",
+   "round": "The Final",
+   "what": "One game for the title. Sacco Bowl decided the same week."
+  }
+ ],
+ "method": "100,000 simulated brackets. A team's form is 65% its season average and 35% its last four weeks. Week 15 is 60% Yahoo's projection, after fixing the obvious holes (a starter projected for zero gets the best bench option or a waiver-line pickup), and 40% form; Weeks 16 and 17 are form only. Every score gets a 22-point spread, which is how much a 2026 team swings week to week. Yahoo projections and lineups as of Tuesday morning.",
+ "teams": [
+  {
+   "team_id": "2",
+   "team_key": "scrape.l.675504.t.2",
+   "name": "A dad",
+   "manager": "Barrett",
+   "logo": "https://s.yimg.com/cv/apiv2/default/nfl/nfl_8_b.png",
+   "seed": 1,
+   "wins": 26,
+   "losses": 2,
+   "points_for": 2051.38,
+   "points_against": 1623.36,
+   "avg": 146.53,
+   "last4": 153.01,
+   "high": 179.28,
+   "low": 120.96,
+   "form": 148.8,
+   "h2h": "12-2",
+   "vs_median": "14-0",
+   "all_play": "144-38",
+   "optimal_record": "27-1",
+   "lineup_tax": 1,
+   "regret": 145.34,
+   "luck": 0.926,
+   "pre_rank": 10,
+   "power_rank": 1,
+   "power_score": 0.9332,
+   "blurb": "171.30, 14-0 against the median, 26-2. Preseason 10th. Bye week, earned.",
+   "faab_left": 18,
+   "moves": 43,
+   "streak": "W4",
+   "titles": [
+    2011
+   ],
+   "runner_ups": [
+    2014,
+    2019,
+    2023
+   ],
+   "playoffs_before": 8,
+   "seasons_before": 15,
+   "proj15": 144.09,
+   "proj15_fixed": 144.09,
+   "mu15": 145.97,
+   "p_qf": null,
+   "p_semis": 100.0,
+   "p_final": 81.8,
+   "p_title": 58.5,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    157.06,
+    129.74,
+    120.96,
+    132.2,
+    139.52,
+    170.18,
+    123.96,
+    160.9,
+    179.28,
+    125.52,
+    134.7,
+    151.54,
+    154.52,
+    171.3
+   ]
+  },
+  {
+   "team_id": "10",
+   "team_key": "scrape.l.675504.t.10",
+   "name": "Leo the Cleo",
+   "manager": "Chris",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/614cb36d46f9edc5aca35aaa803a8fa30dceed9bd1f10524d266052c83b8a924.jpg",
+   "seed": 2,
+   "wins": 23,
+   "losses": 5,
+   "points_for": 1875.98,
+   "points_against": 1553.9,
+   "avg": 134.0,
+   "last4": 124.5,
+   "high": 156.98,
+   "low": 99.18,
+   "form": 130.68,
+   "h2h": "12-2",
+   "vs_median": "11-3",
+   "all_play": "121-61",
+   "optimal_record": "26-2",
+   "lineup_tax": 3,
+   "regret": 150.52,
+   "luck": 2.694,
+   "pre_rank": 2,
+   "power_rank": 2,
+   "power_score": 0.7146,
+   "blurb": "Started two zeros, benched 30.70, cleared the median anyway. 23-5. Bye.",
+   "faab_left": 84,
+   "moves": 35,
+   "streak": "W1",
+   "titles": [],
+   "runner_ups": [],
+   "playoffs_before": 0,
+   "seasons_before": 6,
+   "proj15": 105.37,
+   "proj15_fixed": 105.37,
+   "mu15": 115.49,
+   "p_qf": null,
+   "p_semis": 100.0,
+   "p_final": 49.7,
+   "p_title": 17.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    153.8,
+    136.1,
+    140.76,
+    152.44,
+    156.98,
+    125.16,
+    124.5,
+    146.58,
+    99.18,
+    142.48,
+    117.64,
+    131.02,
+    123.48,
+    125.86
+   ]
+  },
+  {
+   "team_id": "1",
+   "team_key": "scrape.l.675504.t.1",
+   "name": "Hail Mary",
+   "manager": "Andrew",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/25205944781_f55b83a6fa.jpg",
+   "seed": 3,
+   "wins": 16,
+   "losses": 12,
+   "points_for": 1801.44,
+   "points_against": 1858.38,
+   "avg": 128.67,
+   "last4": 124.25,
+   "high": 169.12,
+   "low": 97.72,
+   "form": 127.12,
+   "h2h": "8-6",
+   "vs_median": "8-6",
+   "all_play": "106-76",
+   "optimal_record": "19-9",
+   "lineup_tax": 3,
+   "regret": 206.52,
+   "luck": -0.154,
+   "pre_rank": 3,
+   "power_rank": 4,
+   "power_score": 0.5894,
+   "blurb": "Benched Richardson's 26.5, started a zero, lost by 4.26. Saved by the median. 3 seed.",
+   "faab_left": 45,
+   "moves": 66,
+   "streak": "L1",
+   "titles": [
+    2018,
+    2020,
+    2025
+   ],
+   "runner_ups": [
+    2011,
+    2013,
+    2016,
+    2017,
+    2024
+   ],
+   "playoffs_before": 12,
+   "seasons_before": 15,
+   "proj15": 100.91,
+   "proj15_fixed": 112.63,
+   "mu15": 118.43,
+   "p_qf": 35.7,
+   "p_semis": 35.7,
+   "p_final": 16.2,
+   "p_title": 5.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    162.1,
+    97.72,
+    121.42,
+    100.02,
+    150.54,
+    111.62,
+    169.12,
+    128.68,
+    152.66,
+    110.56,
+    97.9,
+    153.7,
+    111.82,
+    133.58
+   ]
+  },
+  {
+   "team_id": "5",
+   "team_key": "scrape.l.675504.t.5",
+   "name": "The Asshouse Always Wins",
+   "manager": "Tom",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/ff5082a8eca1faeba4a80d02bde690352bb8b967f9d08c2bef72b32ca2505e88.png",
+   "seed": 4,
+   "wins": 16,
+   "losses": 12,
+   "points_for": 1757.9,
+   "points_against": 1814.02,
+   "avg": 125.56,
+   "last4": 123.5,
+   "high": 168.68,
+   "low": 93.1,
+   "form": 124.84,
+   "h2h": "8-6",
+   "vs_median": "8-6",
+   "all_play": "94-88",
+   "optimal_record": "18-10",
+   "lineup_tax": 2,
+   "regret": 115.44,
+   "luck": 0.77,
+   "pre_rank": 4,
+   "power_rank": 5,
+   "power_score": 0.5634,
+   "blurb": "Won by 4.26. Olave 2.4 to 25.1. $1 kicker, 16.3. 4 seed.",
+   "faab_left": 4,
+   "moves": 36,
+   "streak": "W1",
+   "titles": [],
+   "runner_ups": [],
+   "playoffs_before": 0,
+   "seasons_before": 0,
+   "proj15": 109.11,
+   "proj15_fixed": 117.53,
+   "mu15": 120.45,
+   "p_qf": 52.0,
+   "p_semis": 52.0,
+   "p_final": 11.4,
+   "p_title": 4.9,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    147.28,
+    123.64,
+    146.0,
+    168.68,
+    139.02,
+    95.16,
+    96.08,
+    93.1,
+    99.68,
+    155.24,
+    146.36,
+    98.96,
+    110.86,
+    137.84
+   ]
+  },
+  {
+   "team_id": "4",
+   "team_key": "scrape.l.675504.t.4",
+   "name": "Kim Jong Nate",
+   "manager": "Nathan",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/35938214603_546a9a.jpg",
+   "seed": 5,
+   "wins": 16,
+   "losses": 12,
+   "points_for": 1645.02,
+   "points_against": 1576.34,
+   "avg": 117.5,
+   "last4": 110.63,
+   "high": 150.2,
+   "low": 81.54,
+   "form": 115.1,
+   "h2h": "9-5",
+   "vs_median": "7-7",
+   "all_play": "87-95",
+   "optimal_record": "19-9",
+   "lineup_tax": 3,
+   "regret": 143.12,
+   "luck": 2.308,
+   "pre_rank": 13,
+   "power_rank": 10,
+   "power_score": 0.4166,
+   "blurb": "Started Cousins at last: 6.54, two picks, a fumble. 1-12 in all-play. Still the 5 seed.",
+   "faab_left": 0,
+   "moves": 26,
+   "streak": "L1",
+   "titles": [
+    2016
+   ],
+   "runner_ups": [
+    2022
+   ],
+   "playoffs_before": 7,
+   "seasons_before": 15,
+   "proj15": 108.03,
+   "proj15_fixed": 121.35,
+   "mu15": 118.85,
+   "p_qf": 48.0,
+   "p_semis": 48.0,
+   "p_final": 6.8,
+   "p_title": 2.1,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    118.44,
+    126.46,
+    120.44,
+    135.5,
+    150.2,
+    81.54,
+    139.22,
+    96.18,
+    110.9,
+    123.62,
+    111.3,
+    131.42,
+    114.54,
+    85.26
+   ]
+  },
+  {
+   "team_id": "6",
+   "team_key": "scrape.l.675504.t.6",
+   "name": "Bend The Knee 🐲🔥",
+   "manager": "Darrius",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/9c8ddac63f5831a2c6bc9f69d07b6f17d1d82f639ec642752f29c2b6aa21cd9e.jpg",
+   "seed": 6,
+   "wins": 14,
+   "losses": 14,
+   "points_for": 1905.78,
+   "points_against": 1795.84,
+   "avg": 136.13,
+   "last4": 126.98,
+   "high": 168.86,
+   "low": 104.76,
+   "form": 132.93,
+   "h2h": "6-8",
+   "vs_median": "8-6",
+   "all_play": "111-71",
+   "optimal_record": "20-8",
+   "lineup_tax": 6,
+   "regret": 156.92,
+   "luck": -2.539,
+   "pre_rank": 14,
+   "power_rank": 3,
+   "power_score": 0.6662,
+   "blurb": "JSN 4.2 to 40.6. 162.76, 2-0, and in on 197 points. Worst luck in the league, best timing.",
+   "faab_left": 14,
+   "moves": 33,
+   "streak": "W1",
+   "titles": [],
+   "runner_ups": [],
+   "playoffs_before": 1,
+   "seasons_before": 9,
+   "proj15": 128.02,
+   "proj15_fixed": 128.02,
+   "mu15": 129.98,
+   "p_qf": 64.3,
+   "p_semis": 64.3,
+   "p_final": 34.1,
+   "p_title": 12.5,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    125.58,
+    168.86,
+    144.3,
+    114.64,
+    138.02,
+    140.72,
+    112.9,
+    144.38,
+    143.96,
+    164.48,
+    122.2,
+    118.22,
+    104.76,
+    162.76
+   ]
+  },
+  {
+   "team_id": "11",
+   "team_key": "scrape.l.675504.t.11",
+   "name": "Miley 💨LEO 5K Speedo Fan Club",
+   "manager": "Greg (Miley)",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/db213c28a1c236ccc1d3f0f0ed6ce67143a732feb8045af35368e6b34a66858b.jpg",
+   "seed": 7,
+   "wins": 14,
+   "losses": 14,
+   "points_for": 1708.72,
+   "points_against": 1719.76,
+   "avg": 122.05,
+   "last4": 134.77,
+   "high": 152.74,
+   "low": 104.26,
+   "form": 126.5,
+   "h2h": "8-6",
+   "vs_median": "6-8",
+   "all_play": "90-92",
+   "optimal_record": "21-7",
+   "lineup_tax": 7,
+   "regret": 140.58,
+   "luck": 1.076,
+   "pre_rank": 5,
+   "power_rank": 7,
+   "power_score": 0.4772,
+   "blurb": "Five straight wins. Missed the median by 4.32. Perfect lineup missed by 0.14. Out. $90 unspent.",
+   "faab_left": 90,
+   "moves": 11,
+   "streak": "W5",
+   "titles": [
+    2023
+   ],
+   "runner_ups": [
+    2018
+   ],
+   "playoffs_before": 5,
+   "seasons_before": 12,
+   "proj15": 122.91,
+   "proj15_fixed": 122.91,
+   "mu15": 124.35,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    109.76,
+    109.96,
+    117.26,
+    141.98,
+    108.1,
+    116.32,
+    137.06,
+    108.12,
+    104.26,
+    116.82,
+    132.3,
+    152.74,
+    136.82,
+    117.22
+   ]
+  },
+  {
+   "team_id": "14",
+   "team_key": "scrape.l.675504.t.14",
+   "name": "The Injured Reserved",
+   "manager": "Greg (IR)",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/6933584f04d1bde8d8c31369be63df7ade2c4c97999ba5fe2a6514d38ae42bb2.jpg",
+   "seed": 8,
+   "wins": 13,
+   "losses": 15,
+   "points_for": 1729.52,
+   "points_against": 1759.44,
+   "avg": 123.54,
+   "last4": 129.76,
+   "high": 166.3,
+   "low": 101.68,
+   "form": 125.72,
+   "h2h": "6-8",
+   "vs_median": "7-7",
+   "all_play": "86-96",
+   "optimal_record": "22-6",
+   "lineup_tax": 9,
+   "regret": 197.74,
+   "luck": -0.615,
+   "pre_rank": 12,
+   "power_rank": 6,
+   "power_score": 0.5039,
+   "blurb": "Coker scored. 2-0, 13-15, out by one win with nine on the bench all year.",
+   "faab_left": 9,
+   "moves": 53,
+   "streak": "W1",
+   "titles": [],
+   "runner_ups": [
+    2021
+   ],
+   "playoffs_before": 6,
+   "seasons_before": 12,
+   "proj15": 141.16,
+   "proj15_fixed": 141.16,
+   "mu15": 134.98,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    105.54,
+    113.86,
+    117.36,
+    166.3,
+    104.3,
+    124.38,
+    117.36,
+    132.52,
+    101.68,
+    127.18,
+    127.18,
+    143.94,
+    110.26,
+    137.66
+   ]
+  },
+  {
+   "team_id": "12",
+   "team_key": "scrape.l.675504.t.12",
+   "name": "ShakeNBake",
+   "manager": "Abhishek",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/036413160a71a76b42890dd9196cf47fabbccda61f8f2394f8a7fb84ea186a0a.jpg",
+   "seed": 9,
+   "wins": 12,
+   "losses": 16,
+   "points_for": 1672.52,
+   "points_against": 1762.14,
+   "avg": 119.47,
+   "last4": 120.36,
+   "high": 164.8,
+   "low": 72.04,
+   "form": 119.78,
+   "h2h": "6-8",
+   "vs_median": "6-8",
+   "all_play": "80-102",
+   "optimal_record": "15-13",
+   "lineup_tax": 3,
+   "regret": 91.34,
+   "luck": -0.154,
+   "pre_rank": 6,
+   "power_rank": 8,
+   "power_score": 0.4203,
+   "blurb": "Saquon 5.6, Evans 2.3, 0-2 by 48.20. Swept out of the race.",
+   "faab_left": 26,
+   "moves": 47,
+   "streak": "L1",
+   "titles": [],
+   "runner_ups": [
+    2015,
+    2025
+   ],
+   "playoffs_before": 5,
+   "seasons_before": 15,
+   "proj15": 123.49,
+   "proj15_fixed": 123.49,
+   "mu15": 122.01,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    155.6,
+    72.04,
+    85.16,
+    131.08,
+    145.3,
+    164.8,
+    85.48,
+    96.8,
+    133.16,
+    121.66,
+    127.14,
+    115.4,
+    124.34,
+    114.56
+   ]
+  },
+  {
+   "team_id": "9",
+   "team_key": "scrape.l.675504.t.9",
+   "name": "Whole Milk 🥛",
+   "manager": "Anuj",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/faf4fd36c09bbc557200c768728b9c3271319a96985accb7ed164875449fc040.png",
+   "seed": 10,
+   "wins": 11,
+   "losses": 17,
+   "points_for": 1688.34,
+   "points_against": 1639.24,
+   "avg": 120.6,
+   "last4": 132.73,
+   "high": 169.92,
+   "low": 93.16,
+   "form": 124.85,
+   "h2h": "6-8",
+   "vs_median": "5-9",
+   "all_play": "83-99",
+   "optimal_record": "17-11",
+   "lineup_tax": 6,
+   "regret": 139.86,
+   "luck": -0.386,
+   "pre_rank": 8,
+   "power_rank": 9,
+   "power_score": 0.4197,
+   "blurb": "Quentin Johnston 23.1 on the bench, Hunter Henry 5.8 at flex. 0-2.",
+   "faab_left": 4,
+   "moves": 20,
+   "streak": "L1",
+   "titles": [],
+   "runner_ups": [],
+   "playoffs_before": 1,
+   "seasons_before": 4,
+   "proj15": 118.66,
+   "proj15_fixed": 118.66,
+   "mu15": 121.14,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    98.1,
+    117.12,
+    93.16,
+    121.04,
+    146.36,
+    108.62,
+    121.14,
+    112.6,
+    125.88,
+    113.4,
+    144.06,
+    169.92,
+    101.52,
+    115.42
+   ]
+  },
+  {
+   "team_id": "8",
+   "team_key": "scrape.l.675504.t.8",
+   "name": "Mac Daddy",
+   "manager": "Maclane",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/87caae3ea27e5764afe50efbc5b1e3bc060b3f15b9cc206accd95983a6271104.jpg",
+   "seed": 11,
+   "wins": 11,
+   "losses": 17,
+   "points_for": 1653.66,
+   "points_against": 1816.66,
+   "avg": 118.12,
+   "last4": 113.19,
+   "high": 181.76,
+   "low": 85.52,
+   "form": 116.39,
+   "h2h": "5-9",
+   "vs_median": "6-8",
+   "all_play": "79-103",
+   "optimal_record": "16-12",
+   "lineup_tax": 5,
+   "regret": 190.14,
+   "luck": -1.077,
+   "pre_rank": 9,
+   "power_rank": 12,
+   "power_score": 0.3497,
+   "blurb": "Joe Milton, 69 yards. DeVonta Smith, zero. Lost by 85.78.",
+   "faab_left": 0,
+   "moves": 32,
+   "streak": "L2",
+   "titles": [
+    2021
+   ],
+   "runner_ups": [],
+   "playoffs_before": 4,
+   "seasons_before": 14,
+   "proj15": 108.41,
+   "proj15_fixed": 108.41,
+   "mu15": 111.6,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 0.0,
+   "p_sacco": 0.0,
+   "scores": [
+    104.48,
+    118.92,
+    146.64,
+    137.36,
+    113.38,
+    120.58,
+    118.08,
+    107.78,
+    114.92,
+    118.76,
+    90.32,
+    181.76,
+    95.16,
+    85.52
+   ]
+  },
+  {
+   "team_id": "3",
+   "team_key": "scrape.l.675504.t.3",
+   "name": "Good Will Hunting",
+   "manager": "Will",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/294c101b0012ae2044dfb832be7a254d2ff520c34206ba46c2cb3c16d80b69da.jpg",
+   "seed": 12,
+   "wins": 10,
+   "losses": 18,
+   "points_for": 1686.66,
+   "points_against": 1751.72,
+   "avg": 120.48,
+   "last4": 104.0,
+   "high": 174.4,
+   "low": 81.2,
+   "form": 114.71,
+   "h2h": "4-10",
+   "vs_median": "6-8",
+   "all_play": "82-100",
+   "optimal_record": "15-13",
+   "lineup_tax": 5,
+   "regret": 189.62,
+   "luck": -2.308,
+   "pre_rank": 7,
+   "power_rank": 13,
+   "power_score": 0.3484,
+   "blurb": "81.20, 0-13 in all-play, down seven. Sacco Bowl, 12 seed.",
+   "faab_left": 0,
+   "moves": 17,
+   "streak": "L1",
+   "titles": [],
+   "runner_ups": [],
+   "playoffs_before": 1,
+   "seasons_before": 2,
+   "proj15": 127.4,
+   "proj15_fixed": 127.4,
+   "mu15": 122.32,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 49.5,
+   "p_sacco": 8.9,
+   "scores": [
+    94.1,
+    124.5,
+    112.94,
+    99.52,
+    138.18,
+    96.04,
+    135.1,
+    155.46,
+    140.42,
+    174.4,
+    89.66,
+    101.48,
+    143.66,
+    81.2
+   ]
+  },
+  {
+   "team_id": "7",
+   "team_key": "scrape.l.675504.t.7",
+   "name": "FreeGucci",
+   "manager": "Nishil",
+   "logo": "https://yahoofantasysports-res.cloudinary.com/image/upload/t_s90sq/fantasy-logos/3e2185d5692aabbcb23e288139db28c90871d64e1046faac8f407f3bdcef814f.jpg",
+   "seed": 13,
+   "wins": 9,
+   "losses": 19,
+   "points_for": 1579.24,
+   "points_against": 1664.48,
+   "avg": 112.8,
+   "last4": 117.41,
+   "high": 142.96,
+   "low": 75.04,
+   "form": 114.41,
+   "h2h": "5-9",
+   "vs_median": "4-10",
+   "all_play": "66-116",
+   "optimal_record": "14-14",
+   "lineup_tax": 5,
+   "regret": 193.96,
+   "luck": -0.078,
+   "pre_rank": 11,
+   "power_rank": 11,
+   "power_score": 0.3664,
+   "blurb": "Empty IDP slot, five Darnold touchdowns, won by 58.38. Sacco Bowl next.",
+   "faab_left": 40,
+   "moves": 56,
+   "streak": "W1",
+   "titles": [
+    2017,
+    2022,
+    2024
+   ],
+   "runner_ups": [
+    2012,
+    2020
+   ],
+   "playoffs_before": 7,
+   "seasons_before": 15,
+   "proj15": null,
+   "proj15_fixed": null,
+   "mu15": 114.41,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 50.5,
+   "p_sacco": 9.4,
+   "scores": [
+    116.8,
+    86.14,
+    89.66,
+    118.7,
+    131.42,
+    75.04,
+    130.48,
+    106.58,
+    111.82,
+    142.96,
+    122.28,
+    111.84,
+    95.94,
+    139.58
+   ]
+  },
+  {
+   "team_id": "13",
+   "team_key": "scrape.l.675504.t.13",
+   "name": "Fwamming Gwaggon",
+   "manager": "Jon",
+   "logo": "https://s.yimg.com/ep/cx/blendr/v2/image-dragon-png_1721173946530.png",
+   "seed": 14,
+   "wins": 5,
+   "losses": 23,
+   "points_for": 1395.04,
+   "points_against": 1815.92,
+   "avg": 99.65,
+   "last4": 85.34,
+   "high": 121.26,
+   "low": 58.36,
+   "form": 94.64,
+   "h2h": "3-11",
+   "vs_median": "2-12",
+   "all_play": "45-137",
+   "optimal_record": "7-21",
+   "lineup_tax": 2,
+   "regret": 171.26,
+   "luck": -0.463,
+   "pre_rank": 1,
+   "power_rank": 14,
+   "power_score": 0.1429,
+   "blurb": "Five straight losses, 5-23, the 14 seed. The Sacco chair is already warm.",
+   "faab_left": 8,
+   "moves": 22,
+   "streak": "L5",
+   "titles": [],
+   "runner_ups": [],
+   "playoffs_before": 0,
+   "seasons_before": 0,
+   "proj15": null,
+   "proj15_fixed": null,
+   "mu15": 94.64,
+   "p_qf": null,
+   "p_semis": 0.0,
+   "p_final": 0.0,
+   "p_title": 0.0,
+   "p_sacco_bowl": 100.0,
+   "p_sacco": 81.7,
+   "scores": [
+    117.38,
+    82.22,
+    121.26,
+    116.84,
+    105.52,
+    68.94,
+    117.98,
+    109.52,
+    113.16,
+    100.86,
+    70.8,
+    58.36,
+    112.38,
+    99.82
+   ]
+  }
+ ],
+ "quarterfinals": [
+  {
+   "round": "Quarterfinal",
+   "week": 15,
+   "a": "5",
+   "b": "4",
+   "proj_a": 109.11,
+   "proj_b": 108.03,
+   "fixed_a": 117.53,
+   "fixed_b": 121.35,
+   "p_a": 52.1,
+   "alerts_a": [
+    {
+     "kind": "zero",
+     "slot": "D",
+     "name": "Devin Lloyd",
+     "proj": 0.0,
+     "status": "O",
+     "fix": "a waiver linebacker",
+     "fix_proj": 5.0
+    },
+    {
+     "kind": "swap",
+     "slot": "W/R/T",
+     "name": "Jaylen Wright",
+     "proj": 7.02,
+     "fix": "Khalil Shakir",
+     "fix_proj": 10.44
+    }
+   ],
+   "alerts_b": [
+    {
+     "kind": "swap",
+     "slot": "WR",
+     "name": "Devaughn Vele",
+     "proj": 6.04,
+     "fix": "CeeDee Lamb",
+     "fix_proj": 15.98
+    },
+    {
+     "kind": "swap",
+     "slot": "QB",
+     "name": "Kirk Cousins",
+     "proj": 17.22,
+     "fix": "Jayden Daniels",
+     "fix_proj": 20.19
+    },
+    {
+     "kind": "swap",
+     "slot": "K",
+     "name": "Ryan Fitzgerald",
+     "proj": 8.94,
+     "fix": "Brandon Aubrey",
+     "fix_proj": 9.35
+    }
+   ],
+   "series": {
+    "games": 1,
+    "a_wins": 1,
+    "b_wins": 0,
+    "streak": {
+     "who": "Tom",
+     "n": 1
+    }
+   },
+   "met": [
+    {
+     "week": 6,
+     "a": 95.16,
+     "b": 81.54
+    }
+   ]
+  },
+  {
+   "round": "Quarterfinal",
+   "week": 15,
+   "a": "1",
+   "b": "6",
+   "proj_a": 100.91,
+   "proj_b": 128.02,
+   "fixed_a": 112.63,
+   "fixed_b": 128.02,
+   "p_a": 35.5,
+   "alerts_a": [
+    {
+     "kind": "zero",
+     "slot": "W/R/T",
+     "name": "Chris Rodriguez Jr.",
+     "proj": 0.0,
+     "status": "NA",
+     "fix": "Harrison Wallace III",
+     "fix_proj": 8.17
+    },
+    {
+     "kind": "swap",
+     "slot": "W/R/T",
+     "name": "Kaytron Allen",
+     "proj": 2.13,
+     "fix": "Emanuel Wilson",
+     "fix_proj": 5.68
+    }
+   ],
+   "alerts_b": [],
+   "series": {
+    "games": 10,
+    "a_wins": 9,
+    "b_wins": 1,
+    "streak": {
+     "who": "Andrew",
+     "n": 4
+    }
+   },
+   "met": [
+    {
+     "week": 5,
+     "a": 150.54,
+     "b": 138.02
+    }
+   ]
+  }
+ ],
+ "semifinals": [
+  {
+   "round": "Semifinal",
+   "week": 16,
+   "top": "2",
+   "opps": [
+    {
+     "team_id": "5",
+     "p": 52.0,
+     "p_top": 77.9,
+     "series": {
+      "games": 1,
+      "a_wins": 1,
+      "b_wins": 0,
+      "streak": {
+       "who": "Barrett",
+       "n": 1
+      }
+     },
+     "met": [
+      {
+       "week": 7,
+       "a": 123.96,
+       "b": 96.08
+      }
+     ]
+    },
+    {
+     "team_id": "4",
+     "p": 48.0,
+     "p_top": 86.1,
+     "series": {
+      "games": 18,
+      "a_wins": 14,
+      "b_wins": 4,
+      "streak": {
+       "who": "Barrett",
+       "n": 2
+      }
+     },
+     "met": [
+      {
+       "week": 8,
+       "a": 160.9,
+       "b": 96.18
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "round": "Semifinal",
+   "week": 16,
+   "top": "10",
+   "opps": [
+    {
+     "team_id": "1",
+     "p": 35.7,
+     "p_top": 54.6,
+     "series": {
+      "games": 9,
+      "a_wins": 4,
+      "b_wins": 5,
+      "streak": {
+       "who": "Chris",
+       "n": 1
+      }
+     },
+     "met": [
+      {
+       "week": 4,
+       "a": 152.44,
+       "b": 100.02
+      }
+     ]
+    },
+    {
+     "team_id": "6",
+     "p": 64.3,
+     "p_top": 47.1,
+     "series": {
+      "games": 7,
+      "a_wins": 4,
+      "b_wins": 3,
+      "streak": {
+       "who": "Chris",
+       "n": 1
+      }
+     },
+     "met": [
+      {
+       "week": 12,
+       "a": 131.02,
+       "b": 118.22
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "finals": [
+  {
+   "a": "2",
+   "b": "10",
+   "p": 40.8
+  },
+  {
+   "a": "2",
+   "b": "6",
+   "p": 27.9
+  },
+  {
+   "a": "2",
+   "b": "1",
+   "p": 13.1
+  },
+  {
+   "a": "10",
+   "b": "5",
+   "p": 5.6
+  },
+  {
+   "a": "5",
+   "b": "6",
+   "p": 3.9
+  },
+  {
+   "a": "10",
+   "b": "4",
+   "p": 3.3
+  }
+ ],
+ "sacco": {
+  "play_in": [
+   "3",
+   "7"
+  ],
+  "waiting": "13",
+  "note": "Will (12) and Nishil (13) play each other in Week 15. The loser meets Jon (14) over Weeks 16 and 17, and the lower two-week total takes the Sacco. Jon is 5-23 and has the three lowest scores of the season, so the model gives him 82%. Nishil has three titles (2017, 2022, 2024) and is 9-19. Will's Week 15 score also counts in his Yahoo consolation game against Abhishek."
+ },
+ "consolation": {
+  "note": "Yahoo's consolation bracket, seeds 7 to 12. Week 15 projections.",
+  "games": [
+   [
+    "12",
+    "3"
+   ],
+   [
+    "8",
+    "9"
+   ]
+  ],
+  "byes": [
+   "11",
+   "14"
+  ]
+ },
+ "favorites": [
+  {
+   "team_id": "2",
+   "tag": "The favourite",
+   "for": "146.5 points a week, more than ten clear of anybody else. Lost two head-to-head games all season, one of them by 0.46. Never lost to the median. His last four weeks average 153.0.",
+   "against": "Fantasy playoffs are one game at a time and a team swings 22 points week to week. He has not won a title since 2011 and has lost three finals since (2014, 2019, 2023)."
+  },
+  {
+   "team_id": "10",
+   "tag": "The bye nobody saw coming",
+   "for": "23-5 and the 2 seed. Six seasons in this league, zero playoff games before this one. Finished last on Yahoo in 2024 and 2025.",
+   "against": "The luckiest team in the league (+2.69 wins of schedule luck). Last four weeks: 124.5 a week. Started two zeros in Week 14, Gibbs ($73) and Waller. If Darrius wins, Chris is the underdog in his own semifinal."
+  },
+  {
+   "team_id": "6",
+   "tag": "The 6 seed nobody wants",
+   "for": "1,905.78 points, second-most in the league. The unluckiest team in the league (−2.54). Best-lineup record 20-8. Projected 128.02 this week to Andrew's 100.91.",
+   "against": "Darrius is 1-9 against Andrew, all time, and has lost four straight to him, including Week 5 (150.54 to 138.02). One playoff appearance before this season (2018)."
+  },
+  {
+   "team_id": "1",
+   "tag": "The defending champion",
+   "for": "Won it last year as Hail Purdy. Three titles, five runner-ups, twelve playoff trips. Owns Darrius.",
+   "against": "Projected 100.91 with Chris Rodriguez Jr. (not active, zero) at flex. Again. Fixed, he is still about 15 behind. Left 206.52 points on his bench this season, most in the league."
+  },
+  {
+   "team_id": "5",
+   "tag": "The coin flip",
+   "for": "A narrow favourite over Nathan (52%) and beat him in Week 6. Patrick Mahomes cost $3 and has scored 244.64.",
+   "against": "Devin Lloyd is out and still in the D slot, and Khalil Shakir (10.44 projected) is on the bench. Win, and the prize is Barrett, who beat him in Week 7."
+  },
+  {
+   "team_id": "4",
+   "tag": "The long shot",
+   "for": "9-5 head to head and the second-luckiest team in the league. If he starts CeeDee Lamb over Devaughn Vele, he is the favourite this week.",
+   "against": "1,645.02 points, fewest of the six and fewer than six teams that missed. Jayden Daniels (20.19) is on the bench behind Kirk Cousins (17.22). Barrett is 14-4 against him, all time."
+  }
+ ],
+ "story": [
+  {
+   "emoji": "👑",
+   "title": "Preseason 10th, then 26-2",
+   "text": "The draft model had Barrett tenth. He scored 2,051.38, beat the median all fourteen weeks and won with a $2 quarterback: Jordan Love, 268.48 points."
+  },
+  {
+   "emoji": "🐈",
+   "title": "From last place to a bye",
+   "text": "Chris finished last on Yahoo in 2024 and 2025 and had never made the playoffs. He went 23-5. He also had the most schedule luck in the league, and nobody is giving it back."
+  },
+  {
+   "emoji": "💨",
+   "title": "Fourteen cents",
+   "text": "Greg (Miley) won his last five games and still missed. He needed the median in Week 14, scored 117.22, and his best possible lineup would have scored 121.40 against a 121.54 line. He has $90 of FAAB and made 11 moves all season."
+  },
+  {
+   "emoji": "🪑",
+   "title": "Nine wins on the bench",
+   "text": "Greg (IR) went 13-15 and missed by one win. Had he started his best lineup every week he would be 22-6. That is the biggest lineup tax in the league by two."
+  },
+  {
+   "emoji": "📉",
+   "title": "The preseason No. 1 is the 14 seed",
+   "text": "Jon drafted the best team on paper and went 5-23. He owns the three lowest scores of the season (58.36, 68.94, 70.80) and paid $45 for A.J. Brown, who scored 18.30 all year."
+  },
+  {
+   "emoji": "🎟️",
+   "title": "The $3 quarterback club",
+   "text": "Brock Purdy ($3), Jordan Love ($2), C.J. Stroud ($1), Jared Goff ($3) and Patrick Mahomes ($3) each scored 244 or more. Four of the five owners finished in the top seven."
+  }
+ ],
+ "winners": [
+  {
+   "team_id": "2",
+   "title": "Barrett",
+   "stat": "10th → 1st",
+   "text": "Nine places better than the draft model. 26-2, most points, 14-0 against the median."
+  },
+  {
+   "team_id": "6",
+   "title": "Darrius",
+   "stat": "14th → 6th",
+   "text": "Drafted last on the model, scored second-most, got in on points. Then projected as a favourite in his first playoff game since 2018."
+  },
+  {
+   "team_id": "4",
+   "title": "Nathan",
+   "stat": "13th → 5th",
+   "text": "Twelfth in points, 16-12, in. The second-luckiest schedule in the league did a lot of the lifting."
+  },
+  {
+   "team_id": "10",
+   "title": "Chris",
+   "stat": "First playoffs",
+   "text": "33-78 all time coming into the season, never in the playoffs. Now 23-5 with a bye."
+  }
+ ],
+ "losers": [
+  {
+   "team_id": "13",
+   "title": "Jon",
+   "stat": "1st → 14th",
+   "text": "The best team on paper. 5-23, five straight losses to finish, and an 82% shot at the Sacco."
+  },
+  {
+   "team_id": "3",
+   "title": "Will",
+   "stat": "7th → 12th",
+   "text": "Second-unluckiest team in the league, then the second-worst last month (104.0 a week). Sacco Bowl, Week 15."
+  },
+  {
+   "team_id": "14",
+   "title": "Greg (IR)",
+   "stat": "9 wins benched",
+   "text": "Best-lineup record 22-6. Actual record 13-15. Out by one win."
+  },
+  {
+   "team_id": "11",
+   "title": "Greg (Miley)",
+   "stat": "$0.14",
+   "text": "Five straight wins and out anyway: even his perfect lineup missed the median by fourteen cents. $90 never spent."
+  },
+  {
+   "team_id": "7",
+   "title": "Nishil",
+   "stat": "3 titles, 9-19",
+   "text": "Won it in 2017, 2022 and 2024. Plays Will in Week 15 to stay out of the Sacco final."
+  },
+  {
+   "team_id": "12",
+   "title": "Abhishek",
+   "stat": "Runner-up → 9th",
+   "text": "Last year's runner-up. Swept 0-2 by 48.20 in Week 14 with the season on the line."
+  }
+ ],
+ "numbers": {
+  "high": [
+   {
+    "pts": 181.76,
+    "team_id": "8",
+    "week": 12
+   },
+   {
+    "pts": 179.28,
+    "team_id": "2",
+    "week": 9
+   },
+   {
+    "pts": 174.4,
+    "team_id": "3",
+    "week": 10
+   }
+  ],
+  "low": [
+   {
+    "pts": 58.36,
+    "team_id": "13",
+    "week": 12
+   },
+   {
+    "pts": 68.94,
+    "team_id": "13",
+    "week": 6
+   },
+   {
+    "pts": 70.8,
+    "team_id": "13",
+    "week": 11
+   }
+  ],
+  "blowouts": [
+   {
+    "week": 2,
+    "winner": "6",
+    "loser": "13",
+    "wp": 168.86,
+    "lp": 82.22,
+    "margin": 86.64
+   },
+   {
+    "week": 14,
+    "winner": "2",
+    "loser": "8",
+    "wp": 171.3,
+    "lp": 85.52,
+    "margin": 85.78
+   },
+   {
+    "week": 12,
+    "winner": "8",
+    "loser": "5",
+    "wp": 181.76,
+    "lp": 98.96,
+    "margin": 82.8
+   }
+  ],
+  "closest": [
+   {
+    "week": 3,
+    "winner": "1",
+    "loser": "2",
+    "wp": 121.42,
+    "lp": 120.96,
+    "margin": 0.46
+   },
+   {
+    "week": 5,
+    "winner": "5",
+    "loser": "3",
+    "wp": 139.02,
+    "lp": 138.18,
+    "margin": 0.84
+   },
+   {
+    "week": 13,
+    "winner": "12",
+    "loser": "10",
+    "wp": 124.34,
+    "lp": 123.48,
+    "margin": 0.86
+   }
+  ],
+  "bargains": [
+   {
+    "name": "Brock Purdy",
+    "pts": 278.96,
+    "weeks": 14,
+    "cost": 3,
+    "pos": "QB",
+    "team_id": "14",
+    "team": "The Injured Reserved",
+    "per_point": 0.01
+   },
+   {
+    "name": "Jordan Love",
+    "pts": 268.48,
+    "weeks": 14,
+    "cost": 2,
+    "pos": "QB",
+    "team_id": "2",
+    "team": "A dad",
+    "per_point": 0.01
+   },
+   {
+    "name": "C.J. Stroud",
+    "pts": 262.56,
+    "weeks": 14,
+    "cost": 1,
+    "pos": "QB",
+    "team_id": "6",
+    "team": "Bend The Knee 🐲🔥",
+    "per_point": 0.0
+   },
+   {
+    "name": "Jared Goff",
+    "pts": 251.12,
+    "weeks": 14,
+    "cost": 3,
+    "pos": "QB",
+    "team_id": "11",
+    "team": "Miley 💨LEO 5K Speedo Fan Club",
+    "per_point": 0.01
+   },
+   {
+    "name": "Patrick Mahomes",
+    "pts": 244.64,
+    "weeks": 14,
+    "cost": 3,
+    "pos": "QB",
+    "team_id": "5",
+    "team": "The Asshouse Always Wins",
+    "per_point": 0.01
+   }
+  ],
+  "money_pits": [
+   {
+    "name": "A.J. Brown",
+    "pts": 18.3,
+    "weeks": 14,
+    "cost": 45,
+    "pos": "WR",
+    "team_id": "13",
+    "team": "Fwamming Gwaggon",
+    "per_point": 2.46
+   },
+   {
+    "name": "De'Von Achane",
+    "pts": 21.1,
+    "weeks": 14,
+    "cost": 48,
+    "pos": "RB",
+    "team_id": "9",
+    "team": "Whole Milk 🥛",
+    "per_point": 2.27
+   },
+   {
+    "name": "Jeremiyah Love",
+    "pts": 47.9,
+    "weeks": 14,
+    "cost": 23,
+    "pos": "RB",
+    "team_id": "1",
+    "team": "Hail Mary",
+    "per_point": 0.48
+   },
+   {
+    "name": "Jadarian Price",
+    "pts": 45.22,
+    "weeks": 12,
+    "cost": 22,
+    "pos": "RB",
+    "team_id": "3",
+    "team": "Good Will Hunting",
+    "per_point": 0.49
+   },
+   {
+    "name": "David Montgomery",
+    "pts": 68.7,
+    "weeks": 14,
+    "cost": 23,
+    "pos": "RB",
+    "team_id": "13",
+    "team": "Fwamming Gwaggon",
+    "per_point": 0.33
+   }
+  ],
+  "league_avg": 123.22
+ }
+}

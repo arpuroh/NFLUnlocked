@@ -26,6 +26,7 @@ OFF_NAV = {
     "setup.html": "commissioner setup, linked from the demo banner",
     "newsletter.html": "archived 18 Nov (owner's call), still resolves",
     "hall.html": "archived 18 Nov (owner's call), still resolves",
+    "race.html": "Week 14 playoff race; the Playoffs page replaced it in the nav and links to it",
 }
 ANALYTICS = "/_vercel/insights/script.js"
 

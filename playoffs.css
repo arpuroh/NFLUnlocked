@@ -1,0 +1,115 @@
+/* ═══ The Playoffs ═══
+   Builds on race.css (games, tables, bars, cards). Same tabloid: Archivo, 2px rules, zero radius.
+   Dark is the hero and the stat bug only. Red is the favourite and anything that needs fixing. */
+
+.po-seed{display:inline-block;min-width:20px;padding:1px 5px;margin-right:4px;background:var(--ink);color:var(--white);
+  font-size:.72em;text-align:center;vertical-align:.12em;font-stretch:88%}
+
+/* how it works */
+.po-dates{display:grid;grid-template-columns:repeat(3,1fr);border:2px solid var(--ink);background:var(--white)}
+.po-date{padding:14px 16px;border-left:1px solid var(--rule)}
+.po-date:first-child{border-left:0}
+.po-date b{display:block;font-weight:900;font-stretch:80%;text-transform:uppercase;font-size:24px;line-height:1;margin:6px 0 6px}
+.po-date p{margin:0;font-size:13px;line-height:1.45;color:var(--ink-2)}
+.po-rules{list-style:none;counter-reset:r;margin:18px 0 6px;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:0 30px}
+.po-rules li{counter-increment:r;display:grid;grid-template-columns:30px 1fr;column-gap:8px;padding:10px 0;border-top:1px solid var(--rule)}
+.po-rules li::before{content:counter(r);grid-row:span 2;font-weight:900;font-stretch:80%;font-size:26px;line-height:1;color:var(--red)}
+.po-rules b{font-weight:800;font-size:14px}
+.po-rules span{font-size:13px;line-height:1.5;color:var(--gray)}
+
+/* the bracket */
+.po-cols{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px;align-items:start}
+.po-colh{margin-bottom:8px}
+.po-round{font-size:9.5px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--red);margin-bottom:10px}
+.po-game .gm-line{grid-template-columns:minmax(0,1fr) minmax(120px,170px) minmax(0,1fr)}
+.po-game .gm-t b{font-size:18px}
+.po-proj{display:flex;justify-content:space-between;align-items:baseline;margin-top:6px;font-size:12px;font-weight:800;
+  font-variant-numeric:tabular-nums;color:var(--ink-2)}
+.po-proj small{font-size:8.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-soft)}
+.po-proj.fx{margin-top:2px;color:var(--gray-mid)}
+.po-alert{margin-top:12px;border-top:2px solid var(--red);padding-top:8px}
+.po-alert ul{margin:6px 0 0;padding:0;list-style:none}
+.po-alert li{font-size:13px;line-height:1.45;padding:4px 0;color:var(--ink-2)}
+.po-semi{border:2px solid var(--ink);background:var(--white);padding:14px 16px;margin-bottom:14px}
+.po-semi-top{display:flex;align-items:center;gap:10px}
+.po-semi-top b{display:block;font-weight:900;font-stretch:80%;text-transform:uppercase;font-size:20px;line-height:1.05}
+.po-semi-top small{display:block;font-size:11.5px;color:var(--gray-mid);margin-top:3px}
+.po-vs{font-size:10px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--gray-soft);margin:12px 0 4px}
+.po-opp{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 0 2px;border-top:1px solid var(--rule)}
+.po-opp .nm{display:flex;align-items:center;gap:8px;min-width:0}
+.po-opp .nm > span{min-width:0}
+.po-opp .nm b{display:block;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.po-opp .nm small{display:block;font-size:11px;color:var(--gray-mid)}
+.po-h2h{text-align:right;line-height:1.1}
+.po-h2h small{display:block;font-size:9px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--gray-soft)}
+.po-h2h b{font-size:22px;font-weight:900;font-stretch:78%}
+.po-small{font-size:12px;line-height:1.45;color:var(--gray);margin:4px 0 8px}
+.po-final{margin-top:8px;border-top:2px solid var(--ink);padding-top:12px;max-width:720px}
+.po-fr{display:grid;grid-template-columns:minmax(0,150px) 18px minmax(0,150px) minmax(60px,1fr) 48px;gap:10px;align-items:center;
+  padding:6px 0;border-bottom:1px solid var(--rule);font-size:13px}
+.po-fr .nm{display:flex;align-items:center;gap:7px;min-width:0}
+.po-fr .nm b{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.po-fr .v{font-size:10px;font-weight:800;color:var(--gray-soft);text-transform:uppercase;text-align:center}
+.po-fr .num{text-align:right}
+.po-fr .bar > i{background:var(--ink)}
+.po-fr.lead .bar > i{background:var(--red)}
+
+/* who wins it */
+.po-odds .rc-tr{grid-template-columns:40px minmax(0,1.6fr) 70px 70px 70px minmax(150px,1.1fr)}
+.po-cases{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px;align-items:start}
+
+/* the season */
+.po-story{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+.po-story article{border-top:4px solid var(--ink);background:var(--white);padding:12px 14px 14px}
+.po-story .e{font-size:22px;line-height:1}
+.po-story b{display:block;font-weight:900;font-stretch:80%;text-transform:uppercase;font-size:19px;line-height:1.05;margin:8px 0 6px}
+.po-story p{margin:0;font-size:13.5px;line-height:1.5;color:var(--ink-2)}
+
+/* winners and losers */
+.po-wl{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.po-wl-h{font-weight:900;font-stretch:80%;text-transform:uppercase;font-size:18px;padding:6px 0;border-bottom:2px solid var(--ink)}
+.po-wl-h.l{color:var(--red);border-bottom-color:var(--red)}
+.po-wl-r{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--rule)}
+.po-wl-r:hover{background:var(--white)}
+.po-wl-r b{display:block;font-weight:800}
+.po-wl-r small{display:block;font-size:11px;color:var(--gray-mid)}
+.po-wl-r em{display:block;font-style:normal;font-size:13px;line-height:1.45;color:var(--ink-2);margin-top:4px}
+.po-wl-r .st{font-weight:900;font-stretch:80%;font-size:16px;text-transform:uppercase;white-space:nowrap;font-variant-numeric:tabular-nums}
+.po-wl-r.l .st{color:var(--red)}
+
+/* final rankings */
+.po-rank .rc-tr{grid-template-columns:40px minmax(0,2fr) 64px 58px 76px 70px 52px 66px 74px}
+.po-rank .rc-tr .nm small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.po-rank .rc-tr.out .sd{color:var(--gray-faint)}
+.po-rank .mv{font-size:10px;margin-left:2px}
+
+/* numbers */
+.po-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 30px}
+.po-nums .eyebrow{padding-bottom:6px;border-bottom:2px solid var(--ink)}
+.po-n-r{display:grid;grid-template-columns:minmax(0,1fr) auto;column-gap:8px;padding:6px 0;border-bottom:1px solid var(--rule);font-size:13px}
+.po-n-r > span{font-weight:700;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.po-n-r > span small{font-weight:600;color:var(--gray-mid)}
+.po-n-r > small{grid-column:1 / -1;font-size:11px;color:var(--gray-mid)}
+
+@media (max-width: 900px){
+  .po-cols,.po-cases,.po-wl,.po-rules{grid-template-columns:1fr}
+  .po-story,.po-nums{grid-template-columns:1fr 1fr}
+  .po-odds .rc-tr{grid-template-columns:34px minmax(0,1.4fr) 58px 58px minmax(110px,1fr)}
+  .po-rank .rc-tr{grid-template-columns:34px minmax(0,1.6fr) 60px 54px 74px}
+}
+@media (max-width: 640px){
+  .po-dates{grid-template-columns:1fr}
+  .po-date{border-left:0;border-top:1px solid var(--rule)}
+  .po-date:first-child{border-top:0}
+  .po-story,.po-nums{grid-template-columns:1fr}
+  .po-game .gm-line{grid-template-columns:1fr}
+  .po-odds .rc-tr{grid-template-columns:28px minmax(0,1fr) 50px 50px 62px}
+  .po-odds .rc-tr > span:nth-child(5){display:block}
+  .po-odds .rc-tr .po .bar{display:none}
+  .po-rank .rc-tr{grid-template-columns:28px minmax(0,1fr) 54px 48px 64px}
+  .po-rank .rc-tr > span:nth-child(5){display:none}
+  .po-rank .rc-tr > span:nth-child(9){display:block}
+  .po-fr{grid-template-columns:minmax(0,1fr) 14px minmax(0,1fr) 44px}
+  .po-fr .bar{display:none}
+  .po-semi-top b{font-size:18px}
+}

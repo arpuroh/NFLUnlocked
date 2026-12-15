@@ -53,7 +53,9 @@
             `<li><span class="e" aria-hidden="true">${e}</span><span>${esc(t)}</span></li>`).join("")}</ul>`
             : `<p class="lede">${esc(W.lede)}</p>`}
           <div class="hero-actions">
-            <a class="btn-red" href="${esc(cur.recap)}">Read the full Week ${cur.week} recap →</a>
+            ${cur.week >= 14 ? `<a class="btn-red" href="playoffs.html">The playoffs: bracket, odds, favourites →</a>
+            <a class="btn-ghost wk-link" href="${esc(cur.recap)}">Week ${cur.week} recap →</a>`
+              : `<a class="btn-red" href="${esc(cur.recap)}">Read the full Week ${cur.week} recap →</a>`}
             ${W.video ? `<a class="btn-ghost reel-jump" href="#reel">▶ Watch the roast</a>` : ""}
             ${stamps(`wk${cur.week}-home`, {}, { min: 3 })}
           </div>
