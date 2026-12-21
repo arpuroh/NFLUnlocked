@@ -296,3 +296,10 @@
   .wk-g-score { gap: 8px; }
   .wk-g-score b { font-size: 24px; }
 }
+
+/* hero actions: the roast reel + share this week */
+.wk-actions { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 20px; }
+.wk-actions .reel-jump { margin-top: 0; }
+.dark .wk-share { color: var(--paper); border: 2px solid #4A4645; padding: 10px 16px; font: inherit;
+  font-size: 12px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; }
+.dark .wk-share:hover, .dark .wk-share:focus-visible { border-color: var(--red-bright); color: var(--white); outline: none; }

@@ -435,7 +435,10 @@
           `<li><span class="e" aria-hidden="true">${e}</span><span>${esc(t)}</span></li>`).join("")}</ul>
           <details class="wk-more dark-more"><summary>The full story</summary><p class="wk-lede">${esc(W.lede)}</p></details>`
           : `<p class="wk-lede">${esc(W.lede)}</p>`}
-        ${W.video ? `<a class="btn-red reel-jump" href="#reel">▶ Watch the ${W.video.seconds || 40}-second roast</a>` : ""}
+        <div class="wk-actions">
+          ${W.video ? `<a class="btn-red reel-jump" href="#reel">▶ Watch the ${W.video.seconds || 40}-second roast</a>` : ""}
+          <button type="button" class="btn-ghost wk-share" data-url="${location.origin}/w/${W.week}">Share week ${W.week}</button>
+        </div>
       </div>
       <div class="board">
         <div class="eyebrow">Final Scores · season records</div>
@@ -479,6 +482,25 @@
   ${endband({ last_updated: W.built_at })}`;
 
   wireStamps();
+
+  // Share links point at /w/<n>, which carries this week's own link-preview card
+  // (scripts/build_share.py). The group chat sees the headline, not the generic logo.
+  const share = $(".wk-share");
+  if (share) share.addEventListener("click", async () => {
+    const url = share.dataset.url, label = share.textContent;
+    try {
+      if (navigator.share && matchMedia("(pointer: coarse)").matches) {
+        await navigator.share({ title: `Week ${W.week}: ${W.headline}`, url });
+        return;
+      }
+      await navigator.clipboard.writeText(url);
+      share.textContent = "Link copied";
+    } catch (e) {
+      if (e && e.name === "AbortError") return;
+      share.textContent = url.replace(/^https?:\/\//, "");
+    }
+    setTimeout(() => { share.textContent = label; }, 2200);
+  });
 
   const pick = $("#wk-pick");
   if (pick) pick.addEventListener("change", () => {
