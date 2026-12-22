@@ -71,10 +71,14 @@
   /* ── page furniture ─────────────────────────────────── */
   // The rail is the sticky sub-nav. Order here follows ORDER below; anything
   // not listed (the receipt, position weather) is an interstitial, not a stop.
+  // Playoff weeks have no median game: the section goes and the games are the bracket's.
+  const PO = !!W.playoffs;
+  const gamesTitle = PO ? "The Games" : "The Seven";
+  const roundName = (g) => g.round ? g.round[0].toUpperCase() + g.round.slice(1) : "";
   const RAIL = [
     ["awards", "Awards"], ["power", "Rankings"], ["median", "The Median"],
-    ["games", "The Seven"], ["deep", "Deep Dive"],
-  ];
+    ["games", gamesTitle], ["deep", "Deep Dive"],
+  ].filter(([id]) => !(PO && id === "median"));
   const num = Object.fromEntries(RAIL.map(([id], i) => [id, String(i + 1).padStart(2, "0")]));
   const head = (id, title, note) => `
     <section class="wk-sec" id="${id}">
@@ -354,16 +358,17 @@
       </section>
     </div>`,
 
-    games: () => `${head("games", "The Seven", "Closest first")}
+    games: () => `${head("games", gamesTitle, "Closest first")}
       ${sec("games")}
     </section>
     <div class="wk-games">
       ${W.games.map((g, i) => {
         const w = T[g.winner], l = T[g.loser];
-        const tag = i === 0 ? "Closest game"
+        const tag0 = i === 0 ? "Closest game"
           : i === W.games.length - 1 ? "Biggest beating"
           : (g.winner_points + g.loser_points) === bestGame ? "Highest-scoring game"
           : `Game ${i + 1} of ${W.games.length}`;
+        const tag = PO ? `${roundName(g)} · ${tag0}` : tag0;
         return `<article class="wk-game">
           <div class="wk-g-head">
             <span class="wk-g-tag">${esc(tag)}</span>
@@ -372,11 +377,11 @@
           <div class="wk-g-line">
             <a class="wk-side" href="${link(w)}">${logo(w)}
               <span class="who"><span class="n">${esc(w.name)}</span>
-              <span class="m">${esc(w.manager)} · ${esc(w.record)} · ${w.efficiency}% of his own roster</span></span></a>
+              <span class="m">${esc(w.manager)} · ${esc(PO ? "Won" : w.record)} · ${w.efficiency}% of his own roster</span></span></a>
             <span class="wk-g-score"><b>${n2(g.winner_points)}</b><i>–</i><b class="lose">${n2(g.loser_points)}</b></span>
             <a class="wk-side right lose" href="${link(l)}">${logo(l)}
               <span class="who"><span class="n">${esc(l.name)}</span>
-              <span class="m">${esc(l.manager)} · ${esc(l.record)} · left ${n2(l.regret)} on the bench</span></span></a>
+              <span class="m">${esc(l.manager)} · ${esc(PO ? "Lost" : l.record)} · left ${n2(l.regret)} on the bench</span></span></a>
           </div>
           ${(() => {
             const parts = (g.note || "").match(/[^.!?]+[.!?]+(\s|$)/g) || [g.note || ""];
@@ -414,7 +419,7 @@
   };
 
   // Running order of the page. Move a name here to move the section.
-  const ORDER = ["awards", "power", "median", "games", "deep"];
+  const ORDER = ["awards", "power", "median", "games", "deep"].filter((k) => !(PO && k === "median"));
 
   /* ══ RENDER ════════════════════════════════════════════ */
   app.innerHTML = `
@@ -457,7 +462,7 @@
 
   <section class="statbug wk-bug5">
     <div class="cell"><div class="eyebrow">The Median</div>
-      <div class="v">${n2(M.value)}</div><div class="s">${M.beat} of 14 cleared it</div></div>
+      <div class="v">${n2(M.value)}</div><div class="s">${PO ? "for reference: no median game in the playoffs" : `${M.beat} of 14 cleared it`}</div></div>
     <div class="cell"><div class="eyebrow">League Average</div>
       <div class="v">${n2(W.league_average)}</div><div class="s">model said 105.99 a week</div></div>
     <div class="cell"><div class="eyebrow">Highest Score</div>

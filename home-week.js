@@ -84,7 +84,7 @@
       <div class="cell"><div class="eyebrow">Lowest Wk ${cur.week}</div>
         <div class="v red">${n1(low.points)}</div><div class="s">${esc(low.name)}</div></div>
       <div class="cell"><div class="eyebrow">The Median</div>
-        <div class="v">${n2(M.value)}</div><div class="s">${M.beat} of 14 cleared it</div></div>
+        <div class="v">${n2(M.value)}</div><div class="s">${W.playoffs ? "reference only: no median game in the playoffs" : `${M.beat} of 14 cleared it`}</div></div>
       <div class="cell"><div class="eyebrow">Left On Benches</div>
         <div class="v">${n1(totalRegret)}</div><div class="s">league-wide, unplayed</div></div>
     </section>
@@ -120,7 +120,7 @@
           return `<div class="mu-cell">
             <div class="mu-side"><span class="n">${esc(w.name)}</span><span class="p">${n1(g.winner_points)}</span></div>
             <div class="mu-side lost"><span class="n">${esc(l.name)}</span><span class="p">${n1(g.loser_points)}</span></div>
-            <div class="margin">Margin ${n2(g.margin)} · ${esc(w.record)} / ${esc(l.record)}</div>
+            <div class="margin">Margin ${n2(g.margin)} · ${W.playoffs ? esc(g.round ? g.round[0].toUpperCase() + g.round.slice(1) : "") : `${esc(w.record)} / ${esc(l.record)}`}</div>
           </div>`;
         }).join("")}</div>
         <p style="margin:16px 0 0"><a class="see-all" href="${esc(cur.recap)}">

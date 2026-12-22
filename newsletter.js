@@ -61,7 +61,8 @@
     const t = T[r.team_id], s = t.season || {};
     const aw = byName[t.name] || [];
     const nx = opp[t.team_id], o = nx && T[nx.id];
-    const res = t.wins === 2 ? "win" : t.wins === 0 ? "loss" : "split";
+    const res = W.playoffs ? (t.won ? "win" : t.won === false ? "loss" : "split")
+      : t.wins === 2 ? "win" : t.wins === 0 ? "loss" : "split";
     return `<article class="nl-card" id="t${t.team_id}" data-team="${t.team_id}">
       <div class="nl-rank"><span class="nl-rn">${r.rank}</span>${mv(r.movement)}</div>
       <div class="nl-body">
