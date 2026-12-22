@@ -96,9 +96,20 @@ def main():
         for f in cur:
             w = int(re.search(r"wk(\d+)", f).group(1))
             box = json.load(open(f))
+            # after Week 14: bracket games count (flagged), consolation games are dropped, as for past seasons
+            rounds = {}
+            if w > 14:
+                pv = json.load(open(os.path.join(DATA, f"week{w}.json"))) if os.path.exists(os.path.join(DATA, f"week{w}.json")) else {}
+                rounds = {frozenset((g["winner"], g["loser"])): g.get("round") for g in pv.get("games", [])}
             for a, b in pairs.get(f"2026-wk{w:02d}", []):
+                kind = "reg"
+                if w > 14:
+                    r = rounds.get(frozenset((a, b)))
+                    if r in (None, "consolation"):
+                        continue
+                    kind = "final" if r == "final" else "third" if r == "third" else "playoff"
                 games.append({"y": 2026, "w": w, "a": mgr26[a], "b": mgr26[b], "an": names26[a], "bn": names26[b],
-                              "pa": box[a]["total"], "pb": box[b]["total"], "kind": "reg"})
+                              "pa": box[a]["total"], "pb": box[b]["total"], "kind": kind})
 
     active |= set(mgr26.values())          # this season's managers, new ones included
     games = [g for g in games if g["a"] not in SKIP and g["b"] not in SKIP and g["a"] != g["b"]]

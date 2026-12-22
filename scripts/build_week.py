@@ -36,6 +36,8 @@ ROOT = os.path.dirname(HERE)
 D = lambda *p: os.path.join(ROOT, "data", *p)
 sys.path.insert(0, HERE)
 
+# Weeks 15-17 are the playoffs: no median game, and Yahoo freezes records and points.
+REGULAR_WEEKS = 14
 SLOT_ORDER = ["QB", "RB", "WR", "TE", "W/R/T", "K", "DEF", "D"]
 IDP_POS = {"LB", "DB", "DE", "DT", "CB", "S"}
 MANAGERS = {
@@ -171,7 +173,8 @@ def site_feeds(weeks, latest, W):
         hi = max(B["teams"], key=lambda t: t["points"]); lo = min(B["teams"], key=lambda t: t["points"])
         close = min(B["games"], key=lambda g: g["margin"]); blow = max(B["games"], key=lambda g: g["margin"])
         feed.append({"id": f"w{wk}-scores", "kind": "scores", "timestamp": ts,
-                     "title": f"Week {wk} is final. Median {B['median']['value']:.2f}.",
+                     "title": (f"Week {wk} is final." if B.get("playoffs") else
+                               f"Week {wk} is final. Median {B['median']['value']:.2f}."),
                      "body": f"High: {hi['name']} {hi['points']:.2f}. Low: {lo['name']} {lo['points']:.2f}. "
                              f"Closest: {T[close['winner']]['name']} by {close['margin']:.2f}. "
                              f"Biggest: {T[blow['winner']]['name']} by {blow['margin']:.2f}."})
@@ -235,7 +238,11 @@ def main():
     proj = json.load(open(D("projections.json")))
     pairings = json.load(open(D("weeks", f"{season}-pairings.json")))
     tx_path = D("weeks", f"{season}-transactions.json")
-    adds = json.load(open(tx_path))["adds"] if os.path.exists(tx_path) else []
+    txf = json.load(open(tx_path)) if os.path.exists(tx_path) else {}
+    adds = txf.get("adds", [])
+    # Commissioner FAAB changes (budgets zeroed for teams out of the playoffs, say):
+    # {"week", "team_id", "amount" (+/- dollars), "note"}. Yahoo's balance includes them.
+    faab_adj = txf.get("adjustments", [])
 
     files = sorted(glob.glob(D("weeks", f"{season}-wk*-rosters.json")))
     weeks = sorted(int(re.search(r"wk(\d+)", f).group(1)) for f in files)
@@ -297,7 +304,9 @@ def main():
                 # moves is a live counter on Yahoo; a past week keeps the number it shipped with
                 "moves": meta.get("moves", 0) if wk == latest else (old_moves.get(tid) or 0),
                 "faab_left": 100 - sum(a["bid"] or 0 for a in adds
-                                       if a["team_id"] == tid and a["week"] <= wk),
+                                       if a["team_id"] == tid and a["week"] <= wk)
+                             + sum(a["amount"] for a in faab_adj
+                                   if a["team_id"] == tid and a["week"] <= wk),
                 "faab_spent_week": sum(a["bid"] or 0 for a in adds
                                        if a["team_id"] == tid and a["week"] == wk),
                 "adds_week": sum(1 for a in adds if a["team_id"] == tid and a["week"] == wk),
@@ -322,10 +331,19 @@ def main():
                 ps["team_id"] = tid
 
         # ── games, median, all-play, luck ───────────────────────
+        # Playoff weeks (after REGULAR_WEEKS): bracket and consolation games only, no median
+        # game, and nothing counts toward the season record or points (Yahoo freezes both).
+        playoffs = wk > REGULAR_WEEKS
+        rounds = {}
+        if playoffs:
+            pv = D("weeks", f"{season}-wk{wk:02d}-preview.json")
+            for g in (json.load(open(pv)).get("games", []) if os.path.exists(pv) else []):
+                rounds[frozenset((g["a"], g["b"]))] = g["round"]
         games = []
         for a, b in pairs:
             w, l = (a, b) if teams[a]["points"] > teams[b]["points"] else (b, a)
             games.append({"winner": w, "loser": l,
+                          **({"round": rounds.get(frozenset((a, b)), "consolation")} if playoffs else {}),
                           "winner_points": teams[w]["points"], "loser_points": teams[l]["points"],
                           "margin": round(teams[w]["points"] - teams[l]["points"], 2),
                           "note": notes.get("games", {}).get(int(w), "")})
@@ -337,6 +355,24 @@ def main():
             opp[g["winner"]], opp[g["loser"]] = g["loser"], g["winner"]
 
         for tid, t in teams.items():
+            if playoffs:
+                s = scores[tid]
+                apw = sum(1 for o, v in scores.items() if o != tid and s > v)
+                o_id = opp.get(tid)
+                h2h = any(g["winner"] == tid for g in games)
+                t.update(all_play=f"{apw}-{len(scores) - 1 - apw}", all_play_wins=apw,
+                         won=h2h if o_id else None, beat_median=s > median, vs_median=round(s - median, 2),
+                         wins=int(h2h), losses=int(bool(o_id) and not h2h),
+                         record=("W" if h2h else "L") if o_id else "Bye",
+                         luck=round(int(h2h) - apw / (len(scores) - 1), 3) if o_id else 0,
+                         opponent=o_id, points_against=scores[o_id] if o_id else None,
+                         game=(next(g.get("round") for g in games if tid in (g["winner"], g["loser"]))
+                               if o_id else None))
+                ow = int(t["optimal"] > scores[o_id]) if o_id else 0
+                t["optimal_wins"] = ow
+                t["optimal_record"] = (("W" if ow else "L") if o_id else "Bye")
+                t["lineup_tax"] = ow - int(h2h) if o_id else 0
+                continue
             s = scores[tid]
             apw = sum(1 for o, v in scores.items() if o != tid and s > v)
             h2h = any(g["winner"] == tid for g in games)
@@ -374,10 +410,10 @@ def main():
                            "record": f"{st['wins']}-{st['losses']}",
                            "points_for": st["pf"], "points_against": st["pa"],
                            "all_play": f"{st['ap_w']}-{st['ap_l']}",
-                           "h2h": f"{st['h2h_w']}-{wk - st['h2h_w']}",
-                           "vs_median": f"{st['med_w']}-{wk - st['med_w']}",
+                           "h2h": f"{st['h2h_w']}-{min(wk, REGULAR_WEEKS) - st['h2h_w']}",
+                           "vs_median": f"{st['med_w']}-{min(wk, REGULAR_WEEKS) - st['med_w']}",
                            "luck": st["luck"],
-                           "optimal_record": f"{st['opt_w']}-{2 * wk - st['opt_w']}",
+                           "optimal_record": f"{st['opt_w']}-{2 * min(wk, REGULAR_WEEKS) - st['opt_w']}",
                            "lineup_tax": st["opt_w"] - st["wins"],
                            "regret": st["regret"]}
 
@@ -448,9 +484,12 @@ def main():
 
         out = {
             "season": season, "week": wk,
+            "playoffs": playoffs,
             "built_at": datetime.now(timezone.utc).isoformat(),
             "league_average": round(sum(scores.values()) / len(scores), 2),
-            "median": {
+            # In the playoffs the median is only a reference line: nobody plays it.
+            "median": {"value": median, "beat": sum(1 for t in teams.values() if t["beat_median"]),
+                       "game": False} if playoffs else {
                 "value": median,
                 "beat": sum(1 for t in teams.values() if t["beat_median"]),
                 "closest_above": min((t for t in teams.values() if t["beat_median"]),
