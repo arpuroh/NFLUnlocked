@@ -56,11 +56,26 @@ def phi(x):
     return 0.5 * (1 + math.erf(x / math.sqrt(2)))
 
 
+REG = 14          # last regular-season week; the bracket is Weeks 15-17
+
+
 def main():
     cur = json.loads((DATA / "current.json").read_text())
-    last = cur["week"]
+    last = REG                                   # season lines are the regular season's, frozen
+    now = cur["week"]                            # latest week on file (14 before the playoffs)
+    nxt = now + 1                                # the week this page previews
+    played = [w for w in cur["weeks"] if w > REG]
+    WK = {w: json.loads((DATA / f"week{w}.json").read_text()) for w in played}
     W = json.loads((DATA / f"week{last}.json").read_text())
     prev = json.loads((DATA / "weeks" / f"{cur['season']}-wk{last + 1:02d}-preview.json").read_text())
+    pn = DATA / "weeks" / f"{cur['season']}-wk{nxt:02d}-preview.json"
+    prevN = json.loads(pn.read_text()) if nxt > last + 1 and pn.exists() else None
+    # results so far: (week, {a, b}) -> winner, and every playoff-week score
+    R, SC = {}, {}
+    for w, B in WK.items():
+        SC[w] = {t["team_id"]: t["points"] for t in B["teams"]}
+        for g in B["games"]:
+            R[(w, frozenset((g["winner"], g["loser"])))] = g["winner"]
     trophy = json.loads((DATA / "trophy.json").read_text())
     riv = json.loads((DATA / "rivalries.json").read_text())
     pairings = json.loads((DATA / "weeks" / f"{cur['season']}-pairings.json").read_text())
@@ -68,12 +83,15 @@ def main():
     tid = lambda key: key.split(".")[-1]
     T = {t["team_id"]: dict(t) for t in cur["teams"]}
     WT = {t["team_id"]: t for t in W["teams"]}
-    PR = {p["team_id"]: p for p in cur["power_rankings"]}
+    PR = {p["team_id"]: p for p in W["power_rankings"]}
+    CPR = {p["team_id"]: p for p in cur["power_rankings"]}
 
     # ── every weekly score
     S = defaultdict(dict)
     games = []
     for m in cur["matchups"]:
+        if m["week"] > last:
+            continue
         a, b = m["teams"]
         games.append({"week": m["week"], "a": tid(a["team_key"]), "pa": a["points"],
                       "b": tid(b["team_key"]), "pb": b["points"]})
@@ -103,6 +121,27 @@ def main():
         fixed[k] = round(proj[k] + sum(a["fix_proj"] - a["proj"] for a in al), 2)
     mu15 = {k: round(PROJ_W * fixed[k] + (1 - PROJ_W) * T[k]["form"], 2) if k in fixed else T[k]["form"] for k in T}
     form = {k: T[k]["form"] for k in T}
+    fixedN, muN = {}, {}
+    if prevN:
+        for k, v in prevN["projections"].items():
+            fixedN[k] = round(float(v) + sum(a["fix_proj"] - a["proj"] for a in prevN["alerts"].get(k, [])), 2)
+            muN[k] = round(PROJ_W * fixedN[k] + (1 - PROJ_W) * T[k]["form"], 2)
+
+    def mu(w, k):
+        if w == last + 1:
+            return mu15[k]
+        if w == nxt and k in muN:
+            return muN[k]
+        return form[k]
+
+    def play(w, a, b):
+        won = R.get((w, frozenset((a, b))))
+        if won:
+            return won
+        return a if g(mu(w, a)) > g(mu(w, b)) else b
+
+    def score(w, k):
+        return SC[w][k] if w in SC else g(mu(w, k))
 
     # ── simulate the bracket and the Sacco
     g = lambda mu: random.gauss(mu, SD)
@@ -113,23 +152,23 @@ def main():
     s1, s2, s3, s4, s5, s6 = (seed[i] for i in range(1, 7))
     b12, b13, b14 = seed[12], seed[13], seed[14]
     for _ in range(SIMS):
-        w45 = s4 if g(mu15[s4]) > g(mu15[s5]) else s5
-        w36 = s3 if g(mu15[s3]) > g(mu15[s6]) else s6
+        w45 = play(last + 1, s4, s5)
+        w36 = play(last + 1, s3, s6)
         qf_win[w45] += 1; qf_win[w36] += 1
         semi_opp[s1][w45] += 1; semi_opp[s2][w36] += 1
         for k in (s1, s2, w45, w36):
             semis[k] += 1
-        fa = s1 if g(form[s1]) > g(form[w45]) else w45
-        fb = s2 if g(form[s2]) > g(form[w36]) else w36
+        fa = play(last + 2, s1, w45)
+        fb = play(last + 2, s2, w36)
         final[fa] += 1; final[fb] += 1
         finals[tuple(sorted((fa, fb), key=lambda k: T[k]["seed"]))] += 1
-        champ = fa if g(form[fa]) > g(form[fb]) else fb
+        champ = play(last + 3, fa, fb)
         title[champ] += 1
-        # Sacco: 12 v 13 in week 15, the loser plays 14 over two weeks
-        loser = b12 if g(form[b12]) < g(form[b13]) else b13
+        # Sacco: 12 v 13 by score in week 15, the loser plays 14 on two-week total
+        loser = b12 if score(last + 1, b12) < score(last + 1, b13) else b13
         sacco_bowl[loser] += 1
-        a2 = g(form[loser]) + g(form[loser])
-        c2 = g(form[b14]) + g(form[b14])
+        a2 = score(last + 2, loser) + score(last + 3, loser)
+        c2 = score(last + 2, b14) + score(last + 3, b14)
         sacco[loser if a2 < c2 else b14] += 1
 
     # ── all-time context
@@ -163,7 +202,7 @@ def main():
             "h2h": s["h2h"], "vs_median": s["vs_median"], "all_play": s["all_play"],
             "optimal_record": s["optimal_record"], "lineup_tax": s["lineup_tax"], "regret": s["regret"],
             "luck": s["luck"], "pre_rank": w["pre_rank"], "power_rank": PR[k]["rank"],
-            "power_score": PR[k]["score"], "blurb": PR[k]["blurb"], "faab_left": t["faab_balance"],
+            "power_score": PR[k]["score"], "blurb": CPR[k]["blurb"], "faab_left": t["faab_balance"],
             "moves": t["moves"], "streak": t["streak"],
             "titles": p.get("titles", []), "runner_ups": p.get("runner_ups", []),
             "playoffs_before": p.get("playoffs", 0), "seasons_before": p.get("seasons", 0),
@@ -180,6 +219,10 @@ def main():
 
     import playoff_notes as N
 
+    def result(w, a, b):
+        won = R.get((w, frozenset((a, b))))
+        return {"a": SC[w][a], "b": SC[w][b], "winner": won} if won else None
+
     def qf(a, b):
         mu_a, mu_b = mu15[a], mu15[b]
         return {
@@ -187,16 +230,26 @@ def main():
             "proj_a": proj[a], "proj_b": proj[b], "fixed_a": fixed[a], "fixed_b": fixed[b],
             "p_a": round(100 * phi((mu_a - mu_b) / (SD * math.sqrt(2))), 1),
             "alerts_a": prev["alerts"].get(a, []), "alerts_b": prev["alerts"].get(b, []),
-            "series": series(a, b), "met": met(a, b),
+            "series": series(a, b), "met": met(a, b), "result": result(last + 1, a, b),
         }
 
     quarter = [qf(s4, s5), qf(s3, s6)]
     semi = []
     for top, (x, y) in ((s1, (s4, s5)), (s2, (s3, s6))):
-        semi.append({"round": "Semifinal", "week": last + 2, "top": top,
-                     "opps": [{"team_id": o, "p": pct(semi_opp[top][o]),
-                               "p_top": round(100 * phi((form[top] - form[o]) / (SD * math.sqrt(2))), 1),
-                               "series": series(top, o), "met": met(top, o)} for o in (x, y)]})
+        known = R.get((last + 1, frozenset((x, y))))
+        opps = []
+        for o in ((known,) if known else (x, y)):
+            w = last + 2
+            o_out = {"team_id": o, "p": pct(semi_opp[top][o]),
+                     "p_top": round(100 * phi((mu(w, top) - mu(w, o)) / (SD * math.sqrt(2))), 1),
+                     "series": series(top, o), "met": met(top, o)}
+            if known and prevN and nxt == w:
+                o_out.update(proj_top=prevN["projections"].get(top), proj_opp=prevN["projections"].get(o),
+                             fixed_top=fixedN.get(top), fixed_opp=fixedN.get(o),
+                             alerts_top=prevN["alerts"].get(top, []), alerts_opp=prevN["alerts"].get(o, []))
+            opps.append(o_out)
+        semi.append({"round": "Semifinal", "week": last + 2, "top": top, "opps": opps,
+                     "result": result(last + 2, top, known) if known else None})
     fin = [{"a": a, "b": b, "p": pct(n)} for (a, b), n in sorted(finals.items(), key=lambda x: -x[1])]
 
     # ── the season in numbers
@@ -221,13 +274,24 @@ def main():
         "league_avg": round(st.mean(p for p, _, _ in weekly), 2),
     }
 
-    ctx = {"T": by, "quarter": quarter, "semi": semi, "fin": fin, "numbers": numbers, "seed": seed}
+    sacco_scores = {w: {k: SC[w][k] for k in (b12, b13, b14)} for w in SC}
+    ctx = {"T": by, "quarter": quarter, "semi": semi, "fin": fin, "numbers": numbers, "seed": seed,
+           "SC": SC, "sacco_scores": sacco_scores}
     errors = []
     for name, block in N.blocks():
         for item in block:
             for c in item.get("checks", []):
-                if not c(ctx):
+                try:
+                    ok = c(ctx)
+                except Exception:
+                    ok = False
+                if not ok:
                     errors.append(f"{name}: {item.get('title') or item.get('text', '')[:60]}")
+    if errors and "--probe" in sys.argv:
+        for t in teams:
+            print(t["seed"], t["manager"], "semis", t["p_semis"], "final", t["p_final"], "title", t["p_title"],
+                  "bowl", t["p_sacco_bowl"], "sacco", t["p_sacco"], "form", t["form"], "last4", t["last4"])
+        print(json.dumps(semi, default=str)[:3000]); print(fin[:6]); print("\n".join(errors)); sys.exit(1)
     if errors:
         print("STALE PROSE — fix scripts/playoff_notes.py:")
         for e in errors:
@@ -236,18 +300,20 @@ def main():
     strip = lambda block: [{k: v for k, v in it.items() if k != "checks"} for it in block]
 
     out = {
-        "season": cur["season"], "week": last + 1, "after_week": last,
+        "season": cur["season"], "week": nxt, "after_week": now,
         "built_at": datetime.now(timezone.utc).isoformat(),
         "headline": N.HEADLINE, "kicker": N.KICKER, "lede": N.LEDE,
         "format": N.FORMAT, "dates": N.DATES,
         "method": (f"{SIMS:,} simulated brackets. A team's form is 65% its season average and 35% its last four weeks. "
-                   f"Week {last + 1} is 60% Yahoo's projection, after fixing the obvious holes (a starter projected for zero "
-                   "gets the best bench option or a waiver-line pickup), and 40% form; Weeks 16 and 17 are form only. "
-                   "Every score gets a 22-point spread, which is how much a 2026 team swings week to week. "
+                   f"Week {nxt} is 60% Yahoo's projection, after fixing the obvious holes (a starter projected for zero "
+                   "gets the best bench option or a waiver-line pickup), and 40% form; later weeks are form only. "
+                   + (f"Results through Week {now} are final. " if played else "")
+                   + "Every score gets a 22-point spread, which is how much a 2026 team swings week to week. "
                    "Yahoo projections and lineups as of Tuesday morning."),
         "teams": teams,
         "quarterfinals": quarter, "semifinals": semi, "finals": fin[:6],
-        "sacco": {"play_in": [seed[12], seed[13]], "waiting": seed[14], "note": N.SACCO},
+        "sacco": {"play_in": [seed[12], seed[13]], "waiting": seed[14], "note": N.SACCO,
+                  "scores": sacco_scores},
         "consolation": N.CONSOLATION,
         "favorites": strip(N.FAVORITES),
         "story": strip(N.STORY),
