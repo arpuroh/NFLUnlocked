@@ -1,7 +1,7 @@
 {
  "1": {
   "team_id": "1",
-  "total": 133.58,
+  "total": 134.08,
   "starters": [
    {
     "slot": "QB",
@@ -99,8 +99,8 @@
     "pos": "LB",
     "nflTeam": "Den",
     "proj": 8.03,
-    "pts": 9.5,
-    "stats": "5 Tack Solo, 7 Tack Ast, 1 Pass Def"
+    "pts": 10.0,
+    "stats": "5 Tack Solo, 8 Tack Ast, 1 Pass Def"
    }
   ],
   "bench": [

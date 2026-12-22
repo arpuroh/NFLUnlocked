@@ -1,7 +1,187 @@
 {
  "source": "football.fantasysports.yahoo.com/f1/675504/transactions?transactionsfilter=add (Eastern time)",
- "scraped": "2026-12-15",
+ "scraped": "2026-12-22",
  "adds": [
+  {
+   "when": "2026-12-20 09:41",
+   "week": 15,
+   "player": "Bam Knight",
+   "pos": "RB",
+   "nfl": "Ari",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-20 03:36",
+   "week": 15,
+   "player": "Jawhar Jordan",
+   "pos": "RB",
+   "nfl": "Hou",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-19 03:34",
+   "week": 15,
+   "player": "Will Reichard",
+   "pos": "K",
+   "nfl": "Min",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-17 20:54",
+   "week": 15,
+   "player": "Tommy Tremble",
+   "pos": "TE",
+   "nfl": "Car",
+   "team_id": "5",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-17 20:16",
+   "week": 15,
+   "player": "Dillon Thieneman",
+   "pos": "S",
+   "nfl": "Chi",
+   "team_id": "7",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-17 18:52",
+   "week": 15,
+   "player": "Romeo Doubs",
+   "pos": "WR",
+   "nfl": "NE",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-16 15:11",
+   "week": 15,
+   "player": "Jawhar Jordan",
+   "pos": "RB",
+   "nfl": "Hou",
+   "team_id": "4",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-16 09:06",
+   "week": 15,
+   "player": "Josh Williams",
+   "pos": "RB",
+   "nfl": "TB",
+   "team_id": "1",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-16 07:39",
+   "week": 15,
+   "player": "Laquon Treadwell",
+   "pos": "WR",
+   "nfl": "Ind",
+   "team_id": "7",
+   "type": "free agent",
+   "bid": null
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Evan McPherson",
+   "pos": "K",
+   "nfl": "Cin",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 0
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Baker Mayfield",
+   "pos": "QB",
+   "nfl": "TB",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Jets",
+   "pos": "DEF",
+   "nfl": "NYJ",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Ernest Jones IV",
+   "pos": "LB",
+   "nfl": "Sea",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Matthew Stafford",
+   "pos": "QB",
+   "nfl": "LAR",
+   "team_id": "5",
+   "type": "waiver",
+   "bid": 1
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Jonathon Brooks",
+   "pos": "RB",
+   "nfl": "Car",
+   "team_id": "6",
+   "type": "waiver",
+   "bid": 3
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Spencer Shrader",
+   "pos": "K",
+   "nfl": "Ind",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 3
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Ted Hurst III",
+   "pos": "WR",
+   "nfl": "TB",
+   "team_id": "2",
+   "type": "waiver",
+   "bid": 6
+  },
+  {
+   "when": "2026-12-16 03:52",
+   "week": 15,
+   "player": "Sean Tucker",
+   "pos": "RB",
+   "nfl": "TB",
+   "team_id": "1",
+   "type": "waiver",
+   "bid": 39
+  },
   {
    "when": "2026-12-14 16:41",
    "week": 14,
@@ -4791,6 +4971,44 @@
    "team_id": "3",
    "type": "free agent",
    "bid": null
+  }
+ ],
+ "adjustments": [
+  {
+   "week": 15,
+   "team_id": "7",
+   "amount": -40,
+   "note": "commissioner zeroed the budget (out of the playoffs)"
+  },
+  {
+   "week": 15,
+   "team_id": "9",
+   "amount": -4,
+   "note": "commissioner zeroed the budget (out of the playoffs)"
+  },
+  {
+   "week": 15,
+   "team_id": "11",
+   "amount": -90,
+   "note": "commissioner zeroed the budget (out of the playoffs)"
+  },
+  {
+   "week": 15,
+   "team_id": "12",
+   "amount": -26,
+   "note": "commissioner zeroed the budget (out of the playoffs)"
+  },
+  {
+   "week": 15,
+   "team_id": "13",
+   "amount": -8,
+   "note": "commissioner zeroed the budget (out of the playoffs)"
+  },
+  {
+   "week": 15,
+   "team_id": "14",
+   "amount": -9,
+   "note": "commissioner zeroed the budget (out of the playoffs)"
   }
  ]
 }
