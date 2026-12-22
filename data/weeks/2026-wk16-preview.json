@@ -1,0 +1,23 @@
+{
+ "season": 2026,
+ "week": 16,
+ "scraped_at": "2026-12-22T16:30:00Z",
+ "source": "Yahoo /f1/675504/matchup?week=16 for the two semifinals (projections and lineups), league home page for the consolation projections, read Tuesday morning",
+ "projections": {"2": 142.21, "5": 123.69, "10": 125.90, "1": 118.16, "12": 105.13, "9": 107.45, "3": 125.11, "14": 132.31, "4": 116.83, "6": 121.42, "8": 106.88, "11": 113.51},
+ "games": [
+  {"round": "semifinal", "a": "2", "b": "5", "seeds": [1, 4]},
+  {"round": "semifinal", "a": "10", "b": "1", "seeds": [2, 3]}
+ ],
+ "alerts": {
+  "10": [
+   {"kind": "zero", "slot": "TE", "name": "Darren Waller", "proj": 0.0, "status": "O", "fix": "Cade Otton", "fix_proj": 5.73}
+  ],
+  "1": [
+   {"kind": "swap", "slot": "QB", "name": "Anthony Richardson Sr.", "proj": 19.06, "fix": "Caleb Williams", "fix_proj": 19.18}
+  ],
+  "5": [
+   {"kind": "swap", "slot": "W/R/T", "name": "Deebo Samuel Sr.", "proj": 7.82, "fix": "Samaje Perine", "fix_proj": 9.95}
+  ],
+  "2": []
+ }
+}
