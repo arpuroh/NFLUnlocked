@@ -53,15 +53,20 @@
   function statbug() {
     const fav = [...D.teams].sort((a, b) => b.p_title - a.p_title)[0];
     // a lower seed favoured in its own quarterfinal
-    const up = D.quarterfinals.map((q) => {
+    const qOpen = D.quarterfinals.some((q) => !q.result);
+    const up = qOpen ? D.quarterfinals.filter((q) => !q.result).map((q) => {
       const [hi, lo] = T[q.a].seed < T[q.b].seed ? [T[q.a], T[q.b]] : [T[q.b], T[q.a]];
       return { hi, lo, p: lo.team_id === q.a ? q.p_a : 100 - q.p_a };
-    }).filter((x) => x.p > 50).sort((x, y) => y.p - x.p)[0];
+    }).filter((x) => x.p > 50).sort((x, y) => y.p - x.p)[0]
+      // after the quarterfinals: the best underdog shot in the semifinals
+      : D.semifinals.filter((s) => !s.result && s.opps.length === 1)
+        .map((s) => ({ hi: T[s.top], lo: T[s.opps[0].team_id], p: 100 - s.opps[0].p_top }))
+        .sort((x, y) => y.p - x.p)[0];
     const sac = [...D.teams].sort((a, b) => b.p_sacco - a.p_sacco)[0];
     return `<section class="statbug">
       <div class="cell"><div class="eyebrow">Title favourite</div><div class="v">${pc(fav.p_title)}</div><div class="s">${esc(fav.name)} (${esc(fav.manager)})</div></div>
       <div class="cell"><div class="eyebrow">The field</div><div class="v">${100 - Math.round(fav.p_title)}%</div><div class="s">Everybody else, combined</div></div>
-      ${up ? `<div class="cell"><div class="eyebrow">Upset alert · Week ${D.week}</div><div class="v red">${pc(up.p)}</div>
+      ${up ? `<div class="cell"><div class="eyebrow">${qOpen ? "Upset alert" : "Best underdog"} · Week ${D.week}</div><div class="v red">${pc(up.p)}</div>
         <div class="s">the ${up.lo.seed} seed (${esc(up.lo.manager)}) over the ${up.hi.seed} (${esc(up.hi.manager)})</div></div>` : ""}
       <div class="cell"><div class="eyebrow">Sacco favourite</div><div class="v red">${pc(sac.p_sacco)}</div><div class="s">${esc(sac.name)} (${esc(sac.manager)})</div></div>
     </section>`;
@@ -109,23 +114,33 @@
       <div class="po-round">Quarterfinal · Week ${q.week} · ${a.seed} v ${b.seed}</div>
       <div class="gm-line">
         ${side(a)}
-        <div><div class="gm-p"><span class="${fa ? "fav" : ""}">${pc(pa)}</span><span class="${fa ? "" : "fav"}">${pc(pb)}</span></div>
-          <div class="gm-bar${fa ? "" : " b"}"><i style="width:${Math.max(pa, pb)}%"></i></div>
+        <div>${q.result ? `<div class="gm-p"><span class="${q.result.winner === q.a ? "fav" : ""}">${f2(q.result.a)}</span><span class="${q.result.winner === q.b ? "fav" : ""}">${f2(q.result.b)}</span></div>
+          <div class="po-proj"><span>${pc(pa)}</span><small>Final · odds going in</small><span>${pc(pb)}</span></div>` : `<div class="gm-p"><span class="${fa ? "fav" : ""}">${pc(pa)}</span><span class="${fa ? "" : "fav"}">${pc(pb)}</span></div>
+          <div class="gm-bar${fa ? "" : " b"}"><i style="width:${Math.max(pa, pb)}%"></i></div>`}
           <div class="po-proj"><span>${f2(q.proj_a)}</span><small>Yahoo proj.</small><span>${f2(q.proj_b)}</span></div>
           ${q.fixed_a !== q.proj_a || q.fixed_b !== q.proj_b ? `<div class="po-proj fx"><span>${f2(q.fixed_a)}</span><small>lineups fixed</small><span>${f2(q.fixed_b)}</span></div>` : ""}
         </div>
         ${side(b, true)}
       </div>
       <p class="gm-note">${series(q.series, a.manager, b.manager)}${metLine(q.met, a.manager, b.manager)}</p>
-      ${al ? `<div class="po-alert"><div class="eyebrow red">Fix this before kickoff</div><ul>${al}</ul></div>` : ""}
+      ${al && !q.result ? `<div class="po-alert"><div class="eyebrow red">Fix this before kickoff</div><ul>${al}</ul></div>` : ""}
     </article>`;
   }
 
   function semi(s) {
     const top = T[s.top];
+    // once the quarterfinal is played the semifinal is a real game: render it like one
+    if (s.opps.length === 1) {
+      const o = s.opps[0], b = T[o.team_id];
+      if (o.proj_top != null) return quarter({
+        a: s.top, b: o.team_id, week: s.week, p_a: o.p_top, proj_a: o.proj_top, proj_b: o.proj_opp,
+        fixed_a: o.fixed_top, fixed_b: o.fixed_opp, alerts_a: o.alerts_top || [], alerts_b: o.alerts_opp || [],
+        series: o.series, met: o.met, result: s.result,
+      }).replace("Quarterfinal ·", "Semifinal ·");
+    }
     return `<article class="po-semi">
-      <div class="po-round">Semifinal · Week ${D.week + 1} · ${top.seed} seed</div>
-      <div class="po-semi-top">${logo(top, "")}<span><b>${seedTag(top)} ${esc(top.name)}</b><small>${esc(top.manager)} · ${rec(top)} · bye in Week ${D.week}</small></span></div>
+      <div class="po-round">Semifinal · Week ${s.week} · ${top.seed} seed</div>
+      <div class="po-semi-top">${logo(top, "")}<span><b>${seedTag(top)} ${esc(top.name)}</b><small>${esc(top.manager)} · ${rec(top)} · bye in Week ${D.quarterfinals[0].week}</small></span></div>
       <div class="po-vs">versus the winner of ${s.opps.map((o) => T[o.team_id].seed).join(" v ")}</div>
       ${s.opps.map((o) => {
         const t = T[o.team_id];
@@ -140,13 +155,13 @@
     return `<section class="rc-sec" id="bracket">
       <div class="sec-top"><h2 class="h-sec">The Bracket</h2><span class="note">No reseeding · byes for 1 and 2</span></div>
       <hr class="rule-h">
-      <p class="rc-lede">Win odds use this week's Yahoo projections, with the obvious lineup holes filled, blended with season form. Red is the favourite.</p>
+      <p class="rc-lede">Win odds use this week's Yahoo projections, with the obvious lineup holes filled, blended with season form. Red is the favourite. Played games show the final score.</p>
       <div class="po-cols">
-        <div><div class="eyebrow po-colh">Week ${D.week} · Quarterfinals</div>${D.quarterfinals.map(quarter).join("")}</div>
-        <div><div class="eyebrow po-colh">Week ${D.week + 1} · Semifinals</div>${D.semifinals.map(semi).join("")}</div>
+        <div><div class="eyebrow po-colh">Week ${D.quarterfinals[0].week} · Quarterfinals${D.quarterfinals.every((q) => q.result) ? " · final" : ""}</div>${D.quarterfinals.map(quarter).join("")}</div>
+        <div><div class="eyebrow po-colh">Week ${D.semifinals[0].week} · Semifinals</div>${D.semifinals.map(semi).join("")}</div>
       </div>
       <div class="po-final">
-        <div class="eyebrow po-colh">Week ${D.week + 2} · The Final · most likely matchups</div>
+        <div class="eyebrow po-colh">Week ${D.semifinals[0].week + 1} · The Final · most likely matchups</div>
         ${D.finals.map((f, i) => `<div class="po-fr${i ? "" : " lead"}"><span class="nm">${logo(T[f.a])}<b>${esc(T[f.a].manager)}</b></span><span class="v">v</span>
           <span class="nm">${logo(T[f.b])}<b>${esc(T[f.b].manager)}</b></span><i class="bar"><i style="width:${(f.p / D.finals[0].p * 100).toFixed(1)}%"></i></i><b class="num">${pc(f.p)}</b></div>`).join("")}
       </div>
@@ -267,10 +282,10 @@
       <hr class="rule-h">
       <p class="rc-lede">${esc(S.note)}</p>
       <div class="rc-tbl sc">
-        <div class="rc-tr hd"><span>Seed</span><span>Team</span><span>W-L</span><span>Week ${D.week}</span><span>In the final</span><span>Takes the Sacco</span></div>
+        <div class="rc-tr hd"><span>Seed</span><span>Team</span><span>W-L</span><span>Week ${D.quarterfinals[0].week}</span><span>In the final</span><span>Takes the Sacco</span></div>
         ${ids.map((k) => { const t = T[k]; return `<a class="rc-tr" href="${tlink(t)}"><span class="sd">${t.seed}</span>
           <span class="nm">${logo(t)}<span><b>${esc(t.name)}</b><small>${esc(t.manager)}</small></span></span>
-          <span class="num">${rec(t)}</span><span class="num">${k === S.waiting ? "waits" : "play-in"}</span>
+          <span class="num">${rec(t)}</span><span class="num">${(() => { const w = (S.scores || {})[D.quarterfinals[0].week]; return w && k !== S.waiting ? f2(w[k]) : k === S.waiting ? "waits" : "play-in"; })()}</span>
           <span class="num">${pc(t.p_sacco_bowl)}</span><span class="num red">${pc(t.p_sacco)}</span></a>`; }).join("")}
       </div>
     </section>`;
